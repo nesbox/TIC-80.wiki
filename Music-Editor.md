@@ -27,7 +27,7 @@ This mode may be familiar to users of previous TIC-80 versions, as well as those
 
 To enter a note, click on a cell (or move to it using the arrow keys) and press a key on the bottom row of the keyboard similar to the [SFX Editor](SFX-Editor). You can also enter notes from the next octave apart. Once a note is entered, it will play until the next note or note stop.
 
-A note break (or "stop") can be entered by pressing `A` or `SPACE`. Stops are indicated by blank values in the note region instead of dashes.
+A note break (or "stop") can be entered by pressing `A`. Stops are indicated by blank values in the note region instead of dashes.
 
 ### Notes
 A note on the track has three components: **note**, **SFX**, and **command**.
