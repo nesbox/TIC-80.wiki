@@ -400,4 +400,6 @@ Every cartridge has 1 KB of persistent memory.  This is useful for saving high-s
 
 This memory can also be retrieved and updating using the [pmem](pmem) function.  The pmem function divides this RAM into 256 individual 32-bit slots storing unsigned integers (from 0 to 4294967295).
 
+## Gamepad Mappings
 
+This memory stores the [keycodes](key#returns) of the [gamepad button mappings](key-map). Games can read this section of memory to determine what keyboard buttons are assigned to which gamepad buttons.
