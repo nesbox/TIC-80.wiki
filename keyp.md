@@ -13,7 +13,7 @@
 
 ## Description
 
-This function returns `true` if the given key is pressed but wasn't pressed in the previous frame. If no keycode is specified, it will return a Boolean value indicating if any key is pressed but wasn't in the previous frame. Refer to [btnp](btnp) for an explanation of the optional **hold** and **period** parameters.
+This function returns `true` if the given key is pressed but wasn't pressed in the previous frame. If no keycode is specified, it will return `true` if any key is pressed but wasn't in the previous frame. Refer to [btnp](btnp) for an explanation of the optional **hold** and **period** parameters.
 
 ## Example
 
