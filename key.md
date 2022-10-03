@@ -6,7 +6,7 @@
 * **code** : the key code to check (1..65), see the table below.
 
 ## Returns
-* **pressed** : a Boolean value which indicates whether or not the specified key is **currently** pressed.
+* **pressed** : a Boolean value which indicates whether or not the specified key is **currently** pressed. If no keycode is specified, it will return true if any key is being pressed.
 
 ```
 *** KEYCODES ***
