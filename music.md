@@ -7,7 +7,7 @@ _This function was enhanced in version 0.90._
 
 ...or to stop the music:
 
-`music`
+`music()`
 
 ## Parameters
 
