@@ -24,14 +24,14 @@ languages support compiling to WASM.
 Copying one of the built-in project templates we provide is the best way to get started. These templates include both a tiny sample project and library bindings for the TIC-80 API.
 
 
-- C ([help wanted](https://github.com/nesbox/TIC-80/issues/1784))
+- [C](https://github.com/nesbox/TIC-80/tree/main/templates/c)
 - C++ ([help wanted](https://github.com/nesbox/TIC-80/issues/1784))
-- D ([help wanted](https://github.com/nesbox/TIC-80/issues/1784))
+- [D](https://github.com/nesbox/TIC-80/tree/main/templates/d)
 - Go ([help wanted](https://github.com/nesbox/TIC-80/issues/1784))
 - NeLua ([help wanted](https://github.com/nesbox/TIC-80/issues/1784))
 - Nim ([help wanted](https://github.com/nesbox/TIC-80/issues/1784))
 - Odin ([help wanted](https://github.com/nesbox/TIC-80/issues/1784))
-- Rust ([help wanted](https://github.com/nesbox/TIC-80/issues/1784))
+- [Rust](https://github.com/nesbox/TIC-80/tree/main/templates/rust)
 - other? ([help wanted](https://github.com/nesbox/TIC-80/issues/1784))
 - [Zig](https://github.com/nesbox/TIC-80/tree/main/templates/zig)
 
