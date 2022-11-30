@@ -181,7 +181,7 @@ function TIC()
 	print("PRESS ANY KEY TO GLITCH!",54,64)
 end
 
-function scanline(row)
+function BDR(row)
 	if shake>0 then
 		poke(0x3FF9,math.random(-d,d))
 	end
