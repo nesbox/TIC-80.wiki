@@ -22,9 +22,9 @@
 **Built-in Editors**
 
 > [Console](Console)&nbsp;|
-[Code](Home#code-editor)&nbsp;|
+[Code](#code-editor)&nbsp;|
 [Sprites](Sprite-editor)&nbsp;|
-[Maps](Home#map-editor)&nbsp;|
+[Maps](#map-editor)&nbsp;|
 [SFX](SFX-editor)&nbsp;|
 [Music](Music-editor)&nbsp;|
 
