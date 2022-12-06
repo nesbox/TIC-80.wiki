@@ -22,9 +22,9 @@
 **Built-in Editors**
 
 > [Console](Console)&nbsp;|
-[Code](#code-editor)&nbsp;|
+[Code](https://github.com/nesbox/TIC-80/wiki#code-editor)&nbsp;|
 [Sprites](Sprite-editor)&nbsp;|
-[Maps](#map-editor)&nbsp;|
+[Maps](https://github.com/nesbox/TIC-80/wiki#map-editor)&nbsp;|
 [SFX](SFX-editor)&nbsp;|
 [Music](Music-editor)&nbsp;|
 
