@@ -22,6 +22,10 @@ Crostini does not know TIC-80's icon) and start creating games in a tiny compute
 
 # Known issues
 
+Please edit this page if you run into an issue ;)
+
+## Rendering
+
 ### Fullscreen breaks ChromeOS rendering
 
 Enabling full screen causes a problem with rendering ChromeOS. To fix this:
