@@ -1,8 +1,6 @@
-ChromeOS is meant for web apps, but can easily run desktop apps including TIC-80 through Crostini!
-
 Crostini is a Linux container with a minimal Debian setup as the operating system.
 
-Follow these steps to install TIC-80 on your Chromebook.
+Follow these steps to install TIC-80 on your Chromebook via Crostini.
 
 # Requirements
 
