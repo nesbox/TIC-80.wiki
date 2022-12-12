@@ -15,7 +15,7 @@ Click "Turn on" to enable Linux via Crostini. Follow the steps on the screen.
 
 When you get a terminal window, exit it.
 
-[Download TIC-80](https://github.com/nesbox/TIC-80/releases/download/latest/tic80-v1.0-linux.deb). Open the file you downloaded and click "Install".
+[Download TIC-80](https://github.com/nesbox/TIC-80/releases/latest/download/tic80-v1.0-linux.deb). Open the file you downloaded and click "Install".
 
 TIC-80 will be located in the **Linux apps** folder. Open it (it's indicated by a penguin icon because
 Crostini does not know TIC-80's icon) and start creating games in a tiny computer.
