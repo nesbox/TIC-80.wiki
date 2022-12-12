@@ -20,6 +20,12 @@ When you get a terminal window, exit it.
 TIC-80 will be located in the **Linux apps** folder. Open it (it's indicated by a penguin icon because
 Crostini does not know TIC-80's icon) and start creating games in a tiny computer.
 
+I recommend enabling **GPU rendering support for Crostini**, **Crostini IMEs**, and if you use the tablet mode, **OSK for Crostini**. All of these hidden support addons can be found in `chrome://flags`. Their names are:
+
+* Crostini GPU Support (`crostini-gpu-support`)
+* Crostini IME Support (`crostini-ime-support`)
+* Crostini Virtual Keyboard Support (`crostini-virtual-keyboard-support`)
+
 # Known issues
 
 Please edit this page if you run into an issue ;)
