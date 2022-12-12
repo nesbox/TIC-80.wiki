@@ -1,11 +1,11 @@
 Crostini is a Linux container with a minimal Debian setup as the operating system.
 
-Follow these steps to install TIC-80 on your Chromebook via Crostini.
+Follow these steps to install TIC-80 on your ChromeOS-based system via Crostini.
 
 # Requirements
 
-* A recent Chromebook (2020 or later)
-* If your Chromebook is managed, you might not be able to enable Crostini
+* A recent Chromebook/Chromebox/Chromebit/etc. (2020 or later)
+* If ChromeOS is managed, you might not be able to enable Crostini
 
 # Install
 
