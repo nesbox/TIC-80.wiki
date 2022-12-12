@@ -20,23 +20,41 @@ When you get a terminal window, exit it.
 TIC-80 will be located in the **Linux apps** folder. Open it (it's indicated by a penguin icon because
 Crostini does not know TIC-80's icon) and start creating games in a tiny computer.
 
-I recommend enabling **GPU rendering support for Crostini**, **Crostini IMEs**, and if you use the tablet mode, **OSK for Crostini**. All of these hidden support addons can be found in `chrome://flags`. Their names are:
+I recommend enabling these hidden support addons which can be found in `chrome://flags`. Search them up with their names or IDs:
 
-* Crostini GPU Support (`crostini-gpu-support`)
-* Crostini IME Support (`crostini-ime-support`)
-* Crostini Virtual Keyboard Support (`crostini-virtual-keyboard-support`)
+* Crostini GPU Support (`crostini-gpu-support`): Fixes a few issues with software-based graphics, such as wobbling.
+* Crostini IME Support (`crostini-ime-support`): Uses your keyboard method to type TIC-80 inputs, instead of the Linux kernel's default `en-US`.
+* Crostini Virtual Keyboard Support (`crostini-virtual-keyboard-support`): Only required if you use tablet mode or On-Screen Keyboard. Enables you to use the virtual keyboard to type TIC-80 inputs. This can be useful if you use tablet mode.
 
 # Known issues
 
 Please edit this page if you run into an issue ;)
 
+## Crostini
+
+### "Turn on" is greyed out
+
+The ChromeOS installed on your system cannot run Linux.
+
+**Bug in TIC-80?** No.
+**Bug in ChromeOS?** No.
+
 ## Rendering
 
 ### Fullscreen breaks ChromeOS rendering
 
-Enabling full screen causes a problem with rendering ChromeOS. To fix this:
-1. Press **Search**/**Launcher** and type "terminal", then press **Enter**
-2. Right-click the Terminal icon on the shelf, and click "Shut down Linux"
+Enabling full screen causes a problem with rendering ChromeOS.
+
+**Bug in TIC-80?** Yes.
+
+#### Possible fix
+
+This issue appears to be a bug in SDL2, causing incompatibility and breakages with fullscreen in virtual machines such as Crostini.
+
+The only known fix is to remove the TIC-80 configuration folder, forcefully resetting TIC-80:
+
+1. Press **Search**/**Launcher** and type "terminal", then press **Enter**.
+2. Right-click the Terminal icon on the shelf, and click "Shut down Linux". TIC-80 will close.
 3. Click "penguin" to start Linux.
 4. Wait until you get a shell prompt, then run the following command:
    
@@ -52,4 +70,4 @@ Enabling full screen causes a problem with rendering ChromeOS. To fix this:
    ```
    
    The command above will back up the current TIC-80 configuration to your Linux home directory.
-5. Close the terminal and run TIC-80 again.
+5. Close the terminal and run TIC-80 again. TIC-80 configuration will be recreated.
