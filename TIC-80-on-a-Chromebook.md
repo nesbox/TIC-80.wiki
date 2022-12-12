@@ -5,7 +5,7 @@ Follow these steps to install TIC-80 on your Chromebook via Crostini.
 # Requirements
 
 * A recent Chromebook (2020 or later)
-* If you're managed by a company, you might not be able to enable Crostini
+* If your Chromebook is managed, you might not be able to enable Crostini
 
 # Install
 
