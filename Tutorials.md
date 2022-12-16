@@ -42,3 +42,5 @@ If you have written a tutorial you'd like to share, please add it to the list be
 | [daves84 Nanobrd](https://github.com/nesbox/TIC-80/wiki/Nanobrd) | **Fennel** | [@parlortricks](https://gitlab.com/ParlorTricks) | <img src="https://gitlab.com/ParlorTricks/nanobrd/-/raw/main/nanobrd-opt.gif" width="240"> |
 | [daves84 Nanostack](https://github.com/nesbox/TIC-80/wiki/Nanostack) | **Fennel** | [@parlortricks](https://gitlab.com/ParlorTricks) | <img src="https://gitlab.com/ParlorTricks/nanostack/-/raw/main/nanostack-opt.gif" width="240"> |
 | [Console program example](https://github.com/nesbox/TIC-80/wiki/Console-program-example) | Lua | @dcaillia |  |
+| [Tiny Code Christmas 2022](https://tcc.lovebyte.party/) | Lua | [@lovebyteparty](https://graphics.social/@lovebyteparty) | <img src="https://tcc.lovebyte.party/day2.gif" width="240"> |
+
