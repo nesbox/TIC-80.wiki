@@ -90,7 +90,7 @@ This issue appears to be a bug in SDL2, causing incompatibility and breakages wi
 The only known fix is to remove the TIC-80 configuration folder, forcefully resetting TIC-80:
 
 1. Press **Search**/**Launcher** and type "terminal", then press **Enter**.
-2. Right-click the Terminal icon on the shelf, and click "Shut down Linux". TIC-80 will close.
+2. Click the Terminal icon on the shelf with two fingers (or hold it), and click "Shut down Linux". TIC-80 will close.
 3. Click "penguin" to start Linux.
 4. Wait until you get a shell prompt, then run the following command:
    
