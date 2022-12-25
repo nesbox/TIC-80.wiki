@@ -9,6 +9,8 @@ Follow these steps to install TIC-80 on your ChromeOS-based system via Crostini.
 
 # Install
 
+**NOTE: If updating TIC-80, do not follow these steps! Instead, follow [these steps](#updating).**
+
 1. Open the Settings application. Select "Advanced", then "Developers".
 2. Click "Turn on" to enable Linux via Crostini. Follow the steps on the screen.
 3. Be patient. When you get a terminal window, exit it.
