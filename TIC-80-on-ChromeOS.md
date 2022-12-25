@@ -53,6 +53,12 @@ I recommend enabling these hidden support addons which can be found in `chrome:/
    cp -r $HOME/ticbackup $HOME/.local/share/com.nesbox.tic
    ```
 
+5. Delete the backup:
+   
+   ```bash
+   rm -r $HOME/ticbackup
+   ```
+
 # Known issues
 
 Please edit this page if you run into an issue ;)
@@ -77,7 +83,7 @@ Enabling full screen causes a problem with rendering ChromeOS.
 
 #### Possible fix
 
-This issue appears to be a bug in SDL2, causing incompatibility and breakages with fullscreen in virtual machines such as Crostini.
+This issue appears to be a bug in SDL2, causing incompatibility and breakages with fullscreen in virtual machines that share VM windows with the host, such as Crostini.
 
 The only known fix is to remove the TIC-80 configuration folder, forcefully resetting TIC-80:
 
