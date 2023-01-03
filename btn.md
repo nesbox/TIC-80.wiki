@@ -1,6 +1,6 @@
 # btn
 
-- `btn([id]) -> is_pressed`
+- `btn(id) -> is_pressed`
 - `btn() -> GAMEPADS data` (see [RAM](RAM))
 
 ## Parameters
