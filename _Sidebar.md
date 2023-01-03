@@ -2,7 +2,7 @@
 
 **Platform**
 
-> [RAM](RAM)&nbsp;|
+> [RAM](RAM)&nbsp;&
   [VRAM](RAM)&nbsp;|
  [Display](display)&nbsp;|
  [Palettes](palette)&nbsp;|
