@@ -1,12 +1,14 @@
 # btn
 
-`btn([id]) -> pressed`
+- `btn([id]) -> is_pressed`
+- `btn() -> GAMEPADS data` (see [RAM](RAM))
 
 ## Parameters
 * **id** : id (0..31) of the key we want to interrogate (see the [key map](key-map) for reference)
 
 ## Returns
-* **pressed** : button is pressed (true/false)
+* **is_pressed** : button is pressed (true/false)
+* **GAMEPADS data** : 32-bit value that represents current state of all GAMEPAD button inputs
 
 ## Description
 This function allows you to read the status of TIC's controller buttons. It returns `true` if the button with the supplied **id** is currently in the pressed state and remains `true` for as long as the button is held down. To see if a button was _just_ pressed, use [btnp](btnp) instead.
