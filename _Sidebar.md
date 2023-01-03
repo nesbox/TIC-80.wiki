@@ -2,12 +2,13 @@
 
 **Platform**
 
-* [RAM & VRAM layout](RAM)
-* [Display](display)
-* [Palettes](palette)
-* [Bits per Pixel (BPP)](Bits-Per-Pixel)
-* [.TIC File Format](.tic-File-Format)
-* [Supported Languages](supported-languages)
+> [RAM](RAM)&nbsp;|
+  [VRAM](RAM)&nbsp;|
+ [Display](display)&nbsp;|
+ [Palettes](palette)&nbsp;|
+ [Bits per Pixel (BPP)](Bits-Per-Pixel) &nbsp;|
+ [.TIC Format](.tic-File-Format)&nbsp;|
+ [Supported Languages](supported-languages)
 
 **API**
 
