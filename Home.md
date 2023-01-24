@@ -64,6 +64,7 @@ TIC-80 Supports multiple scripting languages, including:
   * [Fennel](https://fennel-lang.org)
   * [Squirrel](http://www.squirrel-lang.org)
   * [Ruby](https://www.ruby-lang.org/en/)
+  * [Janet](https://janet-lang.org/)
 
 It's also easy to use an [external editor](external-editor) such as VS Code, Atom, etc. if that is your preference.
 
