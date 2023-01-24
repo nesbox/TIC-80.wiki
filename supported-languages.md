@@ -9,6 +9,7 @@ TIC-80 Supports multiple scripting languages, including:
 * [Ruby](https://www.ruby-lang.org/en/) (Ruby 2.x compatible [mRuby](https://mruby.org/docs/api/), specifically)
 * [Squirrel](http://www.squirrel-lang.org)
 * [Wren](http://wren.io/)
+* [Janet](https://janet-lang.org/)
 
 
 TIC-80 also supports compiled languages via
