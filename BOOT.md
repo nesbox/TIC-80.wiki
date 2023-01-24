@@ -69,3 +69,12 @@ function BOOT() {
 def BOOT
   # Put your stuff here
 end
+```
+
+```janet
+# script: janet
+(var t 0)
+(defn BOOT
+  # put your stuff here
+  (set t 10))
+```
