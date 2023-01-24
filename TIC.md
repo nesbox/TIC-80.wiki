@@ -61,3 +61,11 @@ function TIC() {
 def TIC
   # Put your stuff here
 end
+```
+
+```janet
+# script: janet
+(defn TIC 
+  # put your stuff here
+)
+```
