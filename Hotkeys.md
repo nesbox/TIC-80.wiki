@@ -29,3 +29,5 @@
     SHIFT+ENTER             play pattern from cursor position in the music editor
 
 With some 3rd party software it's also possible to [use these same keys on Android](Hotkeys-Android).
+
+Hotkeys for code editor emacs mode are described [here](https://github.com/nesbox/TIC-80/wiki/the-code#emacs-mode)
