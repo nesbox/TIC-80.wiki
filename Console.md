@@ -10,9 +10,7 @@
 
 ### Available Commands
 
-* `help` - Show available commands
-* `vram` - Show 16K [VRAM](RAM#vram) layout (0.80)
-* `ram` - Show 80K [RAM](RAM) layout
+* `help [<text> | version | welcome | spec | ram | vram | commands | api | keys | buttons | startup | terms | license]` - Show current version, welcome message, specs, 80K [RAM](RAM) layout, 16K [VRAM](RAM#vram) layout, list of available commands, api commands, keys, buttons and their corresponding codes, startup options, terms, license
 * `exit` / `quit` - Exit the application
 * `edit` - Switches to the code editor
 * `new <lua | moon | js | wren | fennel | ruby>` - Creates a new [Hello World cartridge](hello-world)
@@ -32,7 +30,6 @@
 * `import [code | map | screen | sprites | tiles]` - Import code/images from an external file
 * `cls` / `clear` - Clear screen
 * `demo` - Install demo carts
-* `version` - Show the current version (0.60.3)
 * `config [reset | default]` - Show **config.tic** file editor, use **reset** param to reset current configuration, use **default** to edit default cart template
 * `surf` - Open carts browser
 * `menu` - Show game menu where you can setup keyboard/gamepad buttons mapping (0.80)
