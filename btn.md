@@ -4,7 +4,7 @@
 - `btn() -> GAMEPADS data` (see [RAM](RAM))
 
 ## Parameters
-* **id** : id (0..31) of the key we want to interrogate (see the [key map](key-map) for reference)
+* **id** : id (0..31) of the key we want to interrogate (see the [key map](key-map) for reference) or type `help buttons` in console.
 
 ## Returns
 * **is_pressed** : button is pressed (true/false)
