@@ -4,7 +4,7 @@ Native versions of TIC support some arguments when called from the command line 
 
 Which version:
 
-- [Stable Release](#stable-release) (0.90)
+- [Stable Release](#stable-release) (1.0)
 - [Old Build](#old-build) (0.80)
 
 ## Stable Release
@@ -17,12 +17,17 @@ TIC-80 startup options:
 
     -h, --help        show this help message and exit
     --skip            skip startup animation
-    --nosound         disable sound output
+    --volume=<int>    global volume value [0-15]
+    --cli             console only output
     --fullscreen      enable fullscreen mode
+    --vsync           enable VSYNC
+    --soft            use software rendering
     --fs=<str>        path to the file system folder
     --scale=<int>     main window scale
     --cmd=<str>       run commands in the console
+    --keepcmd         re-execute commands on every run
     --version         print program version
+    --crt             enable CRT monitor effect
 ```
 
 #### Examples
