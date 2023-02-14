@@ -25,9 +25,9 @@
 * `cd` - Change directory
 * `mkdir` - Make directory
 * `folder` - Open working directory in OS (Windows, Linux, Mac OS)
-* `add` - Show file open dialog to add file to TIC
+* `add` - Show file open dialog to add file to TIC [browser version]
 * `del <file>` - Delete <file> from the filesystem
-* `get <file>` - Show file save dialog to download file
+* `get <file>` - Show file save dialog to download file [browser version]
 * `export [html | native | sprites | cover | map | sfx | music]` - Export cart to HTML or as a native build, export sprites or cover as image, or export sfx and music to wav files (0.80). Use `alone=1` to export the game without the editors **[PRO version]**
 * `import [code | map | screen | sprites | tiles]` - Import code/images from an external file
 * `cls` / `clear` - Clear screen
