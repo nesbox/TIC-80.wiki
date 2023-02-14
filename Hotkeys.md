@@ -1,6 +1,6 @@
 # Hotkeys
 
-    ESC                     switch console/editor
+    ESC                     switch console/editor or open menu while in game
     ALT+~                   show console
     ALT+1/F1                show code editor
     ALT+2/F2                show sprite editor
