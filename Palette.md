@@ -73,4 +73,4 @@ Or in a form that can be pasted into the palette editor:
 
 ![DB16](https://raw.githubusercontent.com/geoffb/dawnbringer-palettes/master/DB16/db16.png)
 
-Some [very old cartridges](TIC-File-Format#palette-0x0c) may still use this palette for backwards compatibility.
+Some [very old cartridges](../.tic-File-Format#palette) may still use this palette for backwards compatibility.
