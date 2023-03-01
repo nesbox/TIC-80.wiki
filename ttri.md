@@ -28,7 +28,7 @@ This function draws a triangle filled with texture from either `SPRITES` or `MAP
 
 This function does **not** perform perspective correction, so it is not generally suitable for 3D graphics (except in some constrained scenarios). In particular, if the vertices in the triangle have different 3D depth, you may see some distortion.
 
-## Example
+## Examples
 
 ``` lua
 -- title:  triangle demo
