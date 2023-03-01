@@ -10,7 +10,7 @@ TIC-80 Supports multiple scripting languages, including:
 * [Squirrel](http://www.squirrel-lang.org)
 * [Wren](http://wren.io/)
 * [Janet](https://janet-lang.org/)
-* [Scheme](https://www.scheme.org/)
+* [Scheme](https://www.scheme.org/) ([s7](https://ccrma.stanford.edu/software/s7/s7.html))
 
 
 TIC-80 also supports compiled languages via
