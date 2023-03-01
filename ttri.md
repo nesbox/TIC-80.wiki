@@ -4,10 +4,10 @@
 
 ## Parameters
 
-* **x1, y1** : the screen [coordinates](coordinate) of the first corner
+* **x1, y1** : the screen [coordinates](coordinates) of the first corner
 * **x2, y2** : the screen coordinates of the second corner
 * **x3, y3** : the screen coordinates of the third corner
-* **u1, v1** : the UV coordinates of the first corner
+* **u1, v1** : the [UV coordinates](#a-note-on-uv-coordinates) of the first corner
 * **u2, v2** : the UV coordinates of the second corner
 * **u3, v3** : the UV coordinates of the third corner
 * **texsrc** : if 0 (default), the triangle's texture is read from `SPRITES` RAM. If 1, the texture comes from the `MAP` RAM.
