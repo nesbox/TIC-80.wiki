@@ -67,3 +67,5 @@ function TIC()
 end
 ```
 [UV show](https://tic80.com/play?cart=554)
+
+![demo 3D](https://user-images.githubusercontent.com/1101448/160176923-acfbc5fe-2dbf-422b-b958-8667b5c19972.gif)
