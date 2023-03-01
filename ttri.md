@@ -1,6 +1,6 @@
 # ttri
 
-`ttri(x1, y1, x2, y2, x3, y3, u1, v1, u2, v2, u3, v3, [use_map=false], [trans=-1], z1=0, z2=0, z3=0)`
+`ttri(x1, y1, x2, y2, x3, y3, u1, v1, u2, v2, u3, v3, [texsrc=0], [chromakey=-1], z1=0, z2=0, z3=0)`
 
 ## Parameters
 
@@ -10,12 +10,13 @@
 * **u1, v1** : the UV coordinates of the first corner
 * **u2, v2** : the UV coordinates of the second corner
 * **u3, v3** : the UV coordinates of the third corner
-* **use_map** : if false (default), the triangle's texture is read from `SPRITES` RAM. If true, the texture comes from the `MAP` RAM.
-* **trans** : index (or array of indexes 0.80) of the color(s) that will be used as transparent
+* **texsrc** : if 0 (default), the triangle's texture is read from `SPRITES` RAM. If 1, the texture comes from the `MAP` RAM.
+* **chromakey** : index (or array of indexes 0.80) of the color(s) that will be used as transparent
 * **z1, z2, z3** : depth parameters for texture correction
 
 ### A note on UV Coordinates
 
+The letters "U" and "V" denote the axes of the 2D texture because "X", "Y" are already used.
 These can be thought of as the window inside `SPRITES` or `MAP` RAM. Note that the sprite sheet or map in this case is treated as a single large image, with U and V addressing its pixels directly, rather than by sprite ID. So for example the top left corner of sprite #2 would be located at `u=16` (horizontal), `v=0` (vertical).
 
 
