@@ -1449,3 +1449,29 @@ function texrect(x1,y1,x2,y2,u1,v1,u2,v2,usemap,colorkey)
   textri(x1,y1,x2,y1,x2,y2,u1,v1,u2,v1,u2,v2,usemap,colorkey)
 end
 ```
+
+Similar function in Janet, but uses width and height values.
+
+```janet
+(defn trect [x y w h ux uy uw uh &opt use-map trans]
+  "Draw a textured rectangle using 2 textured tiangles"
+  (default use-map false)
+  (default trans -1)
+
+  (let [[x1 y1] [x       y]
+        [x2 y2] [(+ x w) y]
+        [x3 y3] [x       (+ y h)]
+        [x4 y4] [(+ x w) (+ y h)]
+
+        [u1 v1] [ux        uy]
+        [u2 v2] [(+ ux uw) uy]
+        [u3 v3] [ux        (+ uy uh)]
+        [u4 v4] [(+ ux uw) (+ uy uh)]]
+
+    (tic80/ttri x1 y1 x2 y2 x3 y3
+                u1 v1 u2 v2 u3 v3
+                use-map trans)
+    (tic80/ttri x2 y2 x3 y3 x4 y4
+                u2 v2 u3 v3 u4 v4
+                use-map trans)))
+```
