@@ -208,6 +208,31 @@ function pal(c0,c1) {
 }
 ```
 
+Slightly different approach in Janet which uses a macro and can handle any number of swaps.
+
+```janet
+(defmacro with-pallete-swap [pallete & body]
+  """
+  Swap the color pallete during the given body.
+  Pallete is a dict of {from to} color ids.
+  """
+  (with-syms [$from $to]
+    ~(do
+       # apply the theme
+       (loop [[,$from ,$to] :pairs ,pallete]
+         (tic80/poke4 (+ (* 0x3FF0 2) ,$from) ,$to))
+
+       ,;body
+
+       # remove theme
+       (loop [[,$from ,$to] :pairs ,pallete]
+         (tic80/poke4 (+ (* 0x3FF0 2) ,$from) ,$from)))))
+
+(with-pallete-swap {0 1
+                    2 3}
+  (tic80/map 0 0 8 8))
+``` 
+
 ## Screen wave and sky gradient
 ``` lua
 -- title: screen wave and sky gradient snippet
