@@ -1138,7 +1138,7 @@ You can set a channels global volume for both the left and right side. Check out
   """
   (default right-volume left-volume)
    
-  # NOTE: need to multiple the hex by 2 to convert from byte to nibble space.
+  # NOTE: need to multiply the hex by 2 to convert from byte to nibble space.
   (tic80/poke4      (* 2 (+ 0x14000 channel))  left-volume)
   (tic80/poke4 (+ 1 (* 2 (+ 0x14000 channel))) right-volume))
 ```
