@@ -39,6 +39,7 @@
 ## Sound / Music
 
 - [Mute one channel of a music track](#mute-one-channel-of-a-music-track)
+- [Set stereo volume for a channel](#set-stereo-volume-for-a-channel)
 
 ## Input
 
@@ -1124,6 +1125,22 @@ function mutechannel(track, channel) --tracks 0-8, channels 1-4
 		poke4(adr+offset+1-channel%2,0) --the other nibble (4bit) can be emptied
 	end
 end
+```
+
+## Set stereo volume for a channel
+You can set a channels global volume for both the left and right side. Check out [the RAM mapping here](https://github.com/nesbox/TIC-80/wiki/RAM#stereo-volume)
+
+```janet
+(defn set-stereo-volume [channel left-volume &opt right-volume]
+  """
+  Set stereo volume (0 - 15) for a channel (0 - 3).
+  If one volume provided, will use for both left and right.
+  """
+  (default right-volume left-volume)
+   
+  # NOTE: need to multiple the hex by 2 to convert from byte to nibble space.
+  (tic80/poke4      (* 2 (+ 0x14000 channel))  left-volume)
+  (tic80/poke4 (+ 1 (* 2 (+ 0x14000 channel))) right-volume))
 ```
 
 ## Sample RGB Color RAM Address
