@@ -9,6 +9,7 @@ The following is a list of tools that can be used outside of TIC-80 to assist wi
 These can be very handy if you're migrating to TIC-80 from other virtual fantasy consoles and you already have some cartridges.
 
 - [p8totic](https://bztsrc.gitlab.io/p8totic/) - an all-in-one, web based PICO-8 to TIC-80 cartridge converter. Supports `.p8` and `.p8.png` formats and saves in `.tic` format. This tries to convert everything properly, so not just the assets, but the Lua code (syntax and API calls) too.
+- [Pic-2-Tic](https://github.com/archaicvirus/Pic-2-Tic) A web based image converter, used to convert images into either chunks of 8x8px sprites, or an array of palette indices for drawing pixel by pixel.
 
 ## Bundling
 
