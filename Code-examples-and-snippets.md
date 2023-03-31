@@ -41,6 +41,7 @@
 
 - [Mute one channel of a music track](#mute-one-channel-of-a-music-track)
 - [Set stereo volume for a channel](#set-stereo-volume-for-a-channel)
+- [Set sound register volume for a channel](#set-sound-register-volume-for-a-channel)
 
 ## Input
 
@@ -1169,6 +1170,23 @@ You can set a channels global volume for both the left and right side. Check out
   (tic80/poke4 (+ 1 (* 2 (+ 0x14000 channel))) right-volume))
 ```
 
+## Set sound register volume for a channel
+You can also update the volume of channel in the sound register, which happens independent of the sfx() volume parameter and Mxy commands in the tracker. Here's a function that lets you set the volume as a percentage of its current value. 
+
+```janet
+(defn set-channel-register-volume [channel volume-percent]
+  """
+  Set the volume percentage (0 to 1) for a channel (from 0 to 3) in the
+  sound register. This effects the SFX volume envelope, and is independent
+  of the sfx() volume parameter and Mxy commands in the tracker.
+
+  for more -->  https://github.com/nesbox/TIC-80/wiki/RAM#sound-registers
+  """
+  (let [mem-location (+ 3 (* 2 (+ 0x0FF9C (* 18 channel))))
+        volume (tic80/peek4 mem-location)
+        new-volume (math/round (* volume volume-percent))]
+    (tic80/poke4 mem-location new-volume)))
+```
 ## Sample RGB Color RAM Address
 Go to page here [RGB Address Page](https://github.com/nesbox/TIC-80/wiki/Sample-RGB-Color-RAM-Address)
 
