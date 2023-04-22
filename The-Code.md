@@ -44,6 +44,7 @@ You can use any of the other scripting languages that TIC-80 supports by adding 
 * For [Fennel](https://fennel-lang.org) support `;; script: fennel` tag
 * For [Wren](http://wren.io/) support `// script: wren` tag
 * For [Squirrel](http://squirrel-lang.org/) support `// script: squirrel` tag
+* For [Janet](https://janet-lang.org/index.html) support `# script: janet` tag
 
 #### `input` tag
 
