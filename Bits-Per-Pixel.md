@@ -62,6 +62,32 @@ Use this address VRAM: `0x3FFC` - _Blit Segment_
 ![image](https://user-images.githubusercontent.com/71924055/95569395-28e33e80-0a43-11eb-8284-210934cce7f7.png)
 
 
+### Usage Example
+***
+If you want to use 1 BPP setting for a sprite, first define functions to set BPP:
+
+```lua
+function set1bpp()
+    poke4(2 * 0x3ffc, 8) -- 0b1000
+end
+
+function set4bpp()
+    poke4(2 * 0x3ffc, 2) -- 0b0010
+end
+```
+
+Call the 1 BPP function, draw your sprites, reset the drawing to 4 BPP when you are done with 1 BPP:
+
+```lua
+set1bpp()
+spr(1217,x,y,0)
+set4bpp()
+```
+
+![alt](https://cdn.discordapp.com/attachments/918492878450343979/1104698329922818158/image.png)
+
+This also works with font(); you can use 1bpp mode to draw your spritesheet, then simply call set1bpp() before calling font().
+
 ### Links
 ***
 [More information on Bits Per Pixel](https://www.tutorialspoint.com/dip/concept_of_bits_per_pixel.htm)
