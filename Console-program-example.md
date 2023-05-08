@@ -1,7 +1,7 @@
 Using co-routines we can make a console simulation, accepting user input.
  
 
-```
+```lua
 -- example imperative console program
 
 function program()
