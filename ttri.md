@@ -33,7 +33,7 @@ This function does **not** perform perspective correction, so it is not generall
 ``` lua
 -- title:  triangle demo
 -- author: MonstersGoBoom
--- desc:   wiki demo for textri
+-- desc:   wiki demo for ttri
 -- script: lua
 -- input:  gamepad
 
