@@ -18,3 +18,4 @@ This function returns the index of the tile at the specified map coordinates, th
 
 * [map](map)
 * [mset](mset)
+* [Using mset() and mget() functions](https://github.com/nesbox/TIC-80/wiki/Using-mset()-and-mget()-functions)
