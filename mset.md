@@ -17,3 +17,4 @@ This function writes the specified background tile **tile_id** into the map at t
 * [mget](mget)
 * [sync](sync)
 * [MAP](ram#map)
+* [Using mset() and mget() functions](https://github.com/nesbox/TIC-80/wiki/Using-mset()-and-mget()-functions)
