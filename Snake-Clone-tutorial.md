@@ -1,6 +1,6 @@
 You can play the completed project for this tutorial in browser here:
 
-# http://tic.computer/play?cart=152
+# https://tic80.com/play?cart=152
 
 A snake clone is the first game that truly made me think outside the box. I needed a simple solution to what seemed like a difficult problem. In the classic snake game, every link of the snake follows the path of the snake’s head, moving at a constant rate, where the snake only changes direction when the player tells him to. When the snake finds a piece of food, he grows one link on his body. In this tutorial we'll attempt to mimic the original snake game mechanics as close as possible. If you're new to Lua and game programming in general, I suggest reading some beginner tutorials before following along. This is meant more as a mechanics tutorial than an introduction.
 Setting things up
