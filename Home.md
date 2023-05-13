@@ -155,6 +155,8 @@ There is a fork of TIC-80 that supports game scripting with the Brainfuck langua
 
 There is a fork of TIC-80 that supports exercises within Lua (with multiple unit tests, progress save, and other features) to help with teaching programming and game development. This university project was renamed 'FEUP-8' and can be found here [afonsojramos/feup-8](https://github.com/afonsojramos/feup-8/).
 
+There is a fork of TIC-80 made for byte jams and byte battle sessions where you have an `fft()` function available returning you fast fourier transformation values responding to the audio playing on your desktop. It can be found here [glastonbridge/TIC-80](https://github.com/glastonbridge/TIC-80).
+
 
 ## Translators
 
