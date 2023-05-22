@@ -22,8 +22,8 @@ Callbacks are functions that your game defines and that TIC-80 calls automatical
 -- frame begins (at 60 frames per second)
 
    TIC()
-   BDR(0..143)
    OVR()
+   BDR(0..143)
 
 -- frame ends
 ```
