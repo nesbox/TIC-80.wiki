@@ -48,9 +48,12 @@ end
 
 function TIC()
   cls(8)
-  print("OVR() example", 85, 3)
-  print("Press up or down to move the sprite", 22, 10)
+  print("OVR() example", 85, 3, 12)
+  print("Press up or down to move the sprite", 22, 10, 12)
   if btn(0) then y=y-1 end
   if btn(1) then y=y+1 end
 end
 ```
+
+![screen14](https://github.com/nesbox/TIC-80/assets/26139286/ef584270-1649-4fa8-be76-ee185856e495)
+
