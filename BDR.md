@@ -72,3 +72,5 @@ function TIC()
  palette = 0
 end
 ```
+![screen10](https://github.com/nesbox/TIC-80/assets/26139286/8bb0e64b-f05b-48d3-a82a-354f854b6643)
+
