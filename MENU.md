@@ -1,5 +1,5 @@
 You can define Game Menu items using the `-- menu: ITEM1 ITEM2 ITEM3` metatag and handle them in the `MENU(index)` callback.  
-Note that first MENU indexing starts at 0.
+Note that MENU indexing starts at 0.
 
 ```
 -- menu: ITEM1 ITEM2 ITEM3
