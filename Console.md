@@ -27,7 +27,7 @@
 * `del <file>` - Delete <file> from the filesystem
 * `get <file>` - Show file save dialog to download file [browser version]
 * `export [html | native | sprites | cover | map | sfx | music]` - Export cart to HTML or as a native build, export sprites or cover as image, or export sfx and music to wav files (0.80). Use `alone=1` to export the game without the editors **[PRO version]**
-* `import [code | map | screen | sprites | tiles]` - Import code/images from an external file
+* `import [code | map | screen | sprites | tiles]` - Import code/images from an external file. 
 * `cls` / `clear` - Clear screen
 * `demo` - Install demo carts
 * `config [reset | default]` - Show **config.tic** file editor, use **reset** param to reset current configuration, use **default** to edit default cart template
@@ -46,3 +46,10 @@ Hello World
 > eval trace(2+2)
 4
 ```
+
+### Importing images
+While importing images, colors are merged to the closest color of the palette.  
+For example, with default palette, this image:  
+![easter](https://github.com/nesbox/TIC-80/assets/26139286/a317730e-0f5d-44c0-8ef3-5790314f0d42)  
+becomes:  
+![screen16](https://github.com/nesbox/TIC-80/assets/26139286/b88b3c49-146a-48ba-bdae-5584fd6b82b0)
