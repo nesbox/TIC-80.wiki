@@ -11,6 +11,7 @@ These can be very handy if you're migrating to TIC-80 from other virtual fantasy
 - [p8totic](https://bztsrc.gitlab.io/p8totic/) - an all-in-one, web based PICO-8 to TIC-80 cartridge converter. Supports `.p8` and `.p8.png` formats and saves in `.tic` format. This tries to convert everything properly, so not just the assets, but the Lua code (syntax and API calls) too.
 - [Pic-2-Tic](https://github.com/archaicvirus/Pic-2-Tic) A web based image converter, used to convert user-uploaded images into TIC-80 format and apply various color palettes. Outputs to the user's clipboard, so they can paste into their game file. Included palettes are TIC-80 default, PICO-8, Ms Windows/ IBM OS/2, Apple Macintosh. User can also paste in a custom palette, or customize a new palette directly in the app.
 - [TIC-MIDI](https://github.com/wojciech-graj/TIC-MIDI) A CLI tool to convert MIDI files to TIC-80 music tracks.
+- [Image Converter for TIC-80](https://github.com/src3453/Image-Converter-for-TIC-80) An image converter that can convert images with 16 or more colors.
 
 ## Bundling
 
