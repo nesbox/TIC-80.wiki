@@ -11,6 +11,7 @@
 - [TIC-80-Lua-Libs](#TIC-80-Lua-Libs)
 - [tic-bundle](#tic-bundle)
 - [TIC-Vectors](#TIC-Vectors)
+- [UniTIC 3D engine](#UniTIC)
 
 ## PSLIB
 All kind of particles  
@@ -55,3 +56,6 @@ Simple CLI tool for bundling ~~JavaScript~~ code for TIC-80. Initially written f
 
 ## TIC-Vectors
 Small vector math [library](https://github.com/ElNico56/TIC-Vectors)
+
+## UniTIC
+[UniTIC](https://github.com/hanamileh-DEV/Unitic_3D_engine) is a 3D graphics engine for your games and projects created in TIC-80.
