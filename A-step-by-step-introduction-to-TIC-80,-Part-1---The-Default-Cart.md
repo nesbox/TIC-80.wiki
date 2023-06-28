@@ -135,12 +135,12 @@ if something then
     dostuff()
 end
 ```
-We could extend it with `else if` and `else`:
+We could extend it with `elseif` and `else`:
 
 ```
 if something then
     doStuff()
-else if something_else then
+elseif something_else then
     doOtherStuff()
 else
     doCompletelyAnotherStuff()
