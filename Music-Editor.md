@@ -31,7 +31,7 @@ Commands are parameterized by using the X and Y values in the column to the righ
 
 * `Jxy`: Jump to frame/beat
    * Jumps to frame (pattern) x, beat (row) y.
-   * `J00` jumps to the beginning of the song, remove the rule before exporting.
+   * `J00` jumps to the beginning of the song, so if you use it, remember to remove the rule before exporting the music track.
 
 * `Sxy`: Instead of playing the specified note immediately, slide from the previous note to current note in xy ticks (in hex).
    * First, play a note without using this command. On the next beat, add a new note that uses this command. This is the note you want to slide to!
