@@ -18,7 +18,39 @@ A note break (or "stop") can be inserted by right-clicking on a row in the curre
 ### Commands
 The commands in the command column are available when an active pattern is selected in the frame column. The commands are: **M**aster volume, **C**hord play, **J**ump to frame/beat, **S**lide, **Pitch** shift, **V**ibrato, and **D**elay trigger.
 
-Commands are parameterized by using the X and Y values in the column to the right. Only a single command can be applied in each row.
+Commands are parameterized by using the X and Y values in the column to the right, in hexadecimal. Only a single command can be applied in each row.
+
+* `Mxy`: Master volume
+  * x and y values change the volume of the current note: left (x) and right (y) channel from 0 to f.
+  * `Mff` plays the note on full volume on both channels, `Mf0` only on left channel.
+
+* `Cxy`: Chord play
+   * Chord plays three notes quickly in succession: the note specified by the note column, and `note + x` and `note + y`. The values of x and y are in semitones from 0 to f.
+   * `C37`, with the note `C-3`, plays the notes `C-3`, `D#3` and `G-3`, a C minor chord!
+   * The command stays on, so remember to reset it afterwards with `C00`.
+
+* `Jxy`: Jump to frame/beat
+   * Jumps to frame (pattern) x, beat (row) y.
+   * `J00` jumps to the beginning of the song, remove the rule before exporting.
+
+* `Sxy`: Instead of playing the specified note immediately, slide from the previous note to current note in xy ticks (in hex).
+   * First, play a note without using this command. On the next beat, add a new note that uses this command. This is the note you want to slide to!
+   * `S1f` takes 31 ticks to slide to the note.
+   * After using the command, remember to reset it afterwards with S00.
+
+* `Pxy`: Pitch shift
+   * Apply a small change to the pitch of the current note.
+   * `P80` makes no changes,
+   * `P84` changes the pitch a bit upwards,
+   * `P7C` the same amount downwards.
+
+* `Vxy`: Vibrato
+   * x is period and y is depth (amount) of the effect. (`x=1` has no effect!).
+   * `V2f` creates a very fast and very noticeable effect,
+   * `Vf1` a very slow and not that noticeable effect.
+
+* `Dxy`: Delay trigger
+   * Delays playing the current note by xy ticks.
 
 ## Tracker Mode
 ![Music Editor Screen Capture - Piano Mode](https://i.imgur.com/EARkaE1.png)
