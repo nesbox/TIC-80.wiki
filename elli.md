@@ -21,7 +21,7 @@ See also:
 
 ## Example
 
-```
+```lua
 -- title:  ellipse example
 -- author: paul59
 -- script: lua
