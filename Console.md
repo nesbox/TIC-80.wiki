@@ -30,7 +30,7 @@
 * `import [code | map | screen | sprites | tiles]` - Import code/images from an external file. 
 * `cls` / `clear` - Clear screen
 * `demo` - Install demo carts
-* `config [reset | default]` - Show **config.tic** file editor when used without argument, use **reset** param to reset current configuration, use **default** to edit default cart template
+* `config [reset | default]` - Show **config.tic** file editor when used without parameter, use **reset** param to reset current configuration, use **default** to edit default cart template
 * `surf` - Open carts browser
 * `menu` - Show game menu where you can setup keyboard/gamepad buttons mapping (0.80)
 
