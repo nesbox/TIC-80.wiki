@@ -28,6 +28,7 @@
     F8                      take a screenshot
     F9                      start/stop GIF video recording
     SHIFT+ENTER             play pattern from cursor position in the music editor
+    CTRL+P/N                move to previous/next line
 
 The F1-F5 hotkeys for editors work in the menu: press ESC+F1 to go from game to code editor.
 
