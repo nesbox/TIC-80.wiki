@@ -41,3 +41,8 @@ AUTO_DELIMITERS=false,
 UI_SCALE=4
 ```
 Sets the size of the TIC80 window.
+
+```lua
+SOFTWARE_RENDERING=false
+```
+Switch from SDLGPU to SDL2 rendering which may be more stable but does not allow to use CRT effect. Linked to issue [#1566](https://github.com/nesbox/TIC-80/issues/1566).
