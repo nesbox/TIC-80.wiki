@@ -41,6 +41,7 @@ Other
 * [External Tools](tools)
 * [Build Instructions &rarr;](https://github.com/nesbox/TIC-80#build-instructions)
 * [Changelog &rarr;](https://github.com/nesbox/TIC-80/releases)
+* [Configuration file](https://github.com/nesbox/TIC-80/wiki/System-configuration-cartridge-config.tic)
 
 
 
