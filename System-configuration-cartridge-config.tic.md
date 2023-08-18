@@ -33,7 +33,7 @@ ALT_FONT=false,
 MATCH_DELIMITERS=true,
 AUTO_DELIMITERS=false,
 ```
-`MATCH_DELIMITERS` allows to highlight delimiters matching the one under the cursor.
+`MATCH_DELIMITERS` allows to highlight delimiters matching the one under the cursor.  
 `AUTO_DELIMITERS` allows to autocomplete delimiters. When a `(` is written, the corresponding `)` is added, etc.
 
 ## Others
