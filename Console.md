@@ -13,7 +13,7 @@
 * `help [<text> | version | welcome | spec | ram | vram | commands | api | keys | buttons | startup | terms | license]` - Show current version, welcome message, specs, 80K [RAM](RAM) layout, 16K [VRAM](RAM#vram) layout, list of available commands, api commands, keys, buttons and their corresponding codes, startup options, terms, license
 * `exit` / `quit` - Exit the application
 * `edit` - Switches to the code editor
-* `new <lua | moon | js | wren | fennel | ruby>` - Creates a new [Hello World cartridge](hello-world)
+* `new  < lua | ruby | js | moon | fennel | scheme | squirrel | wren | wasm | janet | python >` - Creates a new [Hello World cartridge](hello-world)
 * `load <cart> [sprites | map | cover | code | sfx | music | palette]` - Load cartridge <cart> from the local filesystem (there's no need to type the .tic extension). You can also load just the data (sprites, map etc) from another cart
 * `save <cart>` - Save cartridge <cart> to the local filesystem, use `.lua .rb .js .moon .fnl .nut .wren .wasmp` cart extension to save it in text format **[PRO version]**. Use `.png` to save it in a png cartridge.
 * `run` - Run current project
