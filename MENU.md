@@ -1,48 +1,26 @@
 You can define Game Menu items using the `-- menu: ITEM1 ITEM2 ITEM3` metatag and handle them in the `MENU(index)` callback.  
-Note that MENU indexing starts at 0. 
+Note that MENU indexing starts at 0.  
+To add **spacebar** in the item name, use Tab (`-- menu: ITEM<Tab>1 ITEM<Tab>2 ITEM<Tab>3`) like in code below:
 
-**_Note:_** If you want to add spacebar in the item name, use Tab.
+```lua
+-- menu: ITEM	1 ITEM	2 ITEM	3
 
-```
--- menu: ITEM1 ITEM2 ITEM3
-
-function ITEM1()trace("1")end
-function ITEM2()trace("2")end
-function ITEM3()trace("3")end
+function ITEM1()trace("Item 1")end
+function ITEM2()trace("Item 2")end
+function ITEM3()trace("Item 3")end
 
 GameMenu={ITEM1,ITEM2,ITEM3}
 
 function MENU(i)
-  GameMenu[i+1]()
+ GameMenu[i+1]()
+end
+
+function TIC()
+	cls(13)
+	print("HELLO WORLD!",84,84)
 end
 ```
 
-Below is an example of how to use this with Fennel
+GIF below showing the above code
 
-```fennel
-;; author: parlortircks
-;; script:  fennel
-;; strict:  true
-;; menu: ITEM1 ITEM2 ITEM3
-
-(fn ITEM1 []
-  (trace "ITEM1"))
-	
-(fn ITEM2 []
-  (trace "ITEM2"))
-	
-(fn ITEM3 []
-  (trace "ITEM3"))
-
-(local GameMenu [ITEM1 ITEM2 ITEM3])
-
-(fn _G.MENU [i]
-  ((. GameMenu (+ i 1))))
-
-(fn _G.TIC []
-  (cls))
-```
-
-GIF below showing the above **Fennel** code
-
-![](https://gitlab.com/ParlorTricks/image-hosting/-/raw/main/tic80_MENU.gif)
+![video13](https://github.com/nesbox/TIC-80/assets/26139286/a0f07e2c-180a-4219-9a9a-317d934d5678)
