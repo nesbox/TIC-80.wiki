@@ -16,4 +16,13 @@ A number at top left shows the selected sprite index. On the far left is a brush
 * **Rotate** allows you to rotate a tile 90 degrees clockwise.
 * **Erase** clears the entire tile.
 
-Below the tool set is a color selector with 16 colors. Starting the system or a new cart initializes the palette to the default [palette](Palette). You can access advanced mode by clicking on the top left button in the window. This advanced mode will display new options, such as a RGB editor button on the right of the palette colors, a color depth selector at the bottom and the set flags triggers.
+Below the tool set is a color selector with 16 colors. Starting the system or a new cart initializes the palette to the default [palette](Palette).
+
+## Advanced mode
+
+You can access advanced mode by clicking on the top left button in the window. This advanced mode will display new options, such as
+* the set **flags** triggers on the right. Each sprite has eight flags which can be used to store information or signal different conditions. For example, flag 0 might be used to indicate that the sprite is invisible, flag 6 might indicate that the sprite should be drawn scaled, etc. To read the value of sprite flags, see [fget](https://github.com/nesbox/TIC-80/wiki/fget).
+* a RGB editor button on the right of the palette colors.
+* a [color depth selector](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel) at the bottom. This allows to extend the sprites area by reducing the number of colors available.
+
+![video22](https://github.com/nesbox/TIC-80/assets/26139286/d4725197-d165-4a27-b8f5-7938ee883c41)
