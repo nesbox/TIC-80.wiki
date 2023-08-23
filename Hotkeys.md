@@ -32,6 +32,8 @@
 
 The F1-F5 hotkeys for editors work in the menu: press ESC+F1 to go from game to code editor.
 
+More ways to assign cover image [here](https://github.com/nesbox/TIC-80/wiki/Cover-image).
+
 With some 3rd party software it's also possible to [use these same keys on Android](Hotkeys-Android).
 
 Hotkeys for code editor emacs mode are described [here](https://github.com/nesbox/TIC-80/wiki/the-code#emacs-mode)
