@@ -25,4 +25,5 @@ You can access advanced mode by clicking on the top left button in the window. T
 * a RGB editor button on the right of the palette colors.
 * a [color depth selector](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel) at the bottom. This allows to extend the sprites area by reducing the number of colors available.
 
-![video22](https://github.com/nesbox/TIC-80/assets/26139286/d4725197-d165-4a27-b8f5-7938ee883c41)
+![video24](https://github.com/nesbox/TIC-80/assets/26139286/72a9f766-be94-41f1-93be-b514e98ffec6)
+
