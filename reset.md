@@ -1,5 +1,3 @@
-# reset
-
 _This was added to the API in version 0.60._
 
 `reset()`
