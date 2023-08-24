@@ -5,29 +5,29 @@
 ## Available Commands
 | Command | Description                                       | Usage                                                       |
 |------|-----------------------------------------------|-------------------------------------------------------------------|
-| `help` | Show current version, welcome message, specs, 80K [RAM](RAM) layout, 16K [VRAM](RAM#vram) layout, list of available commands, api commands, keys, buttons and their corresponding codes, startup options, terms, license | `help [<text> \| version \| welcome \| spec \| ram \| vram \| commands \| api \| keys \| buttons \| startup \| terms \| license]` |
-| `exit` / `quit` | Exit the application | `exit` / `quit` |
-| `edit` | Switches to the code editor | `edit` |
-| `new` | Creates a new [Hello World cartridge](hello-world) | `new  < lua \| ruby \| js \| moon \| fennel \| scheme \| squirrel \| wren \| wasm \| janet \| python >` |
-| `load` | Load cartridge <cart> from the local filesystem (there's no need to type the .tic extension). You can also load just the data (sprites, map etc) from another cart | `load <cart> [sprites \| map \| cover \| code \| sfx \| music \| palette]` |
+| `help` | Show current version, welcome message, specs, 80K [RAM](RAM) layout, 16K [VRAM](RAM#vram) layout, list of available commands, api commands, keys, buttons and their corresponding codes, startup options, terms, license. | `help [<text> \| version \| welcome \| spec \| ram \| vram \| commands \| api \| keys \| buttons \| startup \| terms \| license]` |
+| `exit` / `quit` | Exit the application. | `exit` / `quit` |
+| `edit` | Switches to the code editor. | `edit` |
+| `new` | Creates a new [Hello World cartridge](hello-world). | `new  < lua \| ruby \| js \| moon \| fennel \| scheme \| squirrel \| wren \| wasm \| janet \| python >` |
+| `load` | Load cartridge <cart> from the local filesystem (there's no need to type the .tic extension). You can also load just the data (sprites, map etc) from another cart. | `load <cart> [sprites \| map \| cover \| code \| sfx \| music \| palette]` |
 | `save` | Save cartridge <cart> to the local filesystem, use `.lua .rb .js .moon .fnl .nut .wren .wasmp` cart extension to save it in text format **[PRO version]**. Use `.png` to save it in a png cartridge. | `save <cart>` |
-| `run` | Run current project | `run` |
-| `resume` | Resume last loaded project | `resume` |
-| `eval` / `=` | run code | `eval` / `=` |
-| `dir` / `ls` | Show list of local files | `dir` / `ls` |
-| `cd` | Change directory | `cd` |
-| `mkdir` | Make directory | `mkdir` |
-| `folder` | Open working directory in OS (Windows, Linux, Mac OS) | `folder` |
-| `add` | Show file open dialog to add file to TIC [browser version] | `add` |
-| `del` | Delete <file> from the filesystem | `del <file>` |
-| `get` | Show file save dialog to download file [browser version] | `get <file>` |
-| `export` | Export cart to HTML or as a native build, export sprites or cover as image, or export sfx and music to wav files (0.80). Use `alone=1` to export the game without the editors **[PRO version]** | `export [html \| native \| sprites \| cover \| map \| sfx \| music]` |
-| `import` | Import code/images from an external file.  | `import [code \| map \| screen \| sprites \| tiles]` |
-| `cls` / `clear` | Clear screen | `cls` / `clear` |
-| `demo` | Install demo carts | `demo` |
-| `config` | Show **[config.tic](https://github.com/nesbox/TIC-80/wiki/System-configuration-cartridge-config.tic)** file editor when used without parameter, use **reset** param to reset current configuration, use **default** to edit default cart template | `config [reset \| default]` |
-| `surf` | Open carts browser | `surf` |
-| `menu` | Show menu where you can setup keyboard/gamepad buttons mapping (0.80) | `menu` |
+| `run` | Run current project. | `run` |
+| `resume` | Resume last loaded project. | `resume` |
+| `eval` / `=` | Run code. See [Evaluating Code](#evaluating-code). | `eval` / `=` |
+| `dir` / `ls` | Show list of local files. | `dir` / `ls` |
+| `cd` | Change directory. | `cd` |
+| `mkdir` | Make directory. | `mkdir` |
+| `folder` | Open working directory in OS (Windows, Linux, Mac OS). | `folder` |
+| `add` | Show file open dialog to add file to TIC [browser version]. | `add` |
+| `del` | Delete <file> from the filesystem. | `del <file>` |
+| `get` | Show file save dialog to download file [browser version]. | `get <file>` |
+| `export` | Export cart to HTML or as a native build, export sprites or cover as image, or export sfx and music to wav files (0.80). Use `alone=1` to export the game without the editors **[PRO version]**. | `export [html \| native \| sprites \| cover \| map \| sfx \| music]` |
+| `import` | Import code/images from an external file. See [Importing Images](#importing-images). | `import [code \| map \| screen \| sprites \| tiles]` |
+| `cls` / `clear` | Clear screen. | `cls` / `clear` |
+| `demo` | Install demo carts. | `demo` |
+| `config` | Show **[config.tic](https://github.com/nesbox/TIC-80/wiki/System-configuration-cartridge-config.tic)** file editor when used without parameter, use **reset** param to reset current configuration, use **default** to edit default cart template. | `config [reset \| default]` |
+| `surf` | Open carts browser. | `surf` |
+| `menu` | Show menu where you can setup keyboard/gamepad buttons mapping (0.80). | `menu` |
 
 For those operating systems that support it, tab completion and command history is available in the console.
 
@@ -46,7 +46,7 @@ Hello World
 2
 ```
 
-## Importing images
+## Importing Images
 While importing images, colors are merged to the closest color of the palette.  
 For example, with default palette, this image:  
 ![easter](https://github.com/nesbox/TIC-80/assets/26139286/a317730e-0f5d-44c0-8ef3-5790314f0d42)  
