@@ -1,5 +1,3 @@
-# circb
-
 `circb (x, y, radius, color)`
 
 ## Parameters
