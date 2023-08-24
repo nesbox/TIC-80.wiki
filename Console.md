@@ -1,12 +1,6 @@
 # Console
 
-**Table of Contents**
-- [Available Commands](#available-commands)
-- [Evaluating Code](#evaluating-code)
-- [Importing Images](#importing-images)
----
-
-![Console Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/console.gif)
+![console_example](https://github.com/nesbox/TIC-80/assets/26139286/64797a31-06a0-499e-a315-9f049e0fa9a4)
 
 ### Available Commands
 
