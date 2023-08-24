@@ -27,7 +27,7 @@
 | `demo` | Install demo carts | `demo` |
 | `config` | Show **[config.tic](https://github.com/nesbox/TIC-80/wiki/System-configuration-cartridge-config.tic)** file editor when used without parameter, use **reset** param to reset current configuration, use **default** to edit default cart template | `config [reset \| default]` |
 | `surf` | Open carts browser | `surf` |
-| `menu` | Show game menu where you can setup keyboard/gamepad buttons mapping (0.80)
+| `menu` | Show menu where you can setup keyboard/gamepad buttons mapping (0.80) | `menu` |
 
 For those operating systems that support it, tab completion and command history is available in the console.
 
