@@ -1,5 +1,3 @@
-# Libraries
-
 - [PSLIB](#pslib)
 - [UI Library TICuare](#ui-library-ticuare)
 - [Collision Detection](#collision-detection)
