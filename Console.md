@@ -38,13 +38,16 @@ For those operating systems that support it, tab completion and command history 
 
 ### Evaluating Code
 
-You can also evaluate code from the console using [eval](eval). To log the results use [trace](trace).
+You can also evaluate code from the console using [eval](eval). To log the results use [trace](trace).  
+**Note** that you need to run a cart first to launch the virtual machine, otherwise you'll get an empty string whatever you do.
 
 ```
 > eval trace("Hello World")
 Hello World
-> eval trace(2+2)
-4
+> eval t=8
+
+> eval trace(t*2)
+16
 ```
 
 ### Importing images
