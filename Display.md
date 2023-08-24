@@ -1,5 +1,3 @@
-# Display
-
 - [Coordinate System](#coordinate-system)
 - [Border Color](#border-color)
 
