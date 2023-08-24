@@ -1,5 +1,3 @@
-# music
-
 _This function was enhanced in version 0.90._
 
 
