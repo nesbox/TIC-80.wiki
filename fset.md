@@ -1,5 +1,3 @@
-# fset
-
 _This API was added in version 0.80._
 
 `fset(sprite_id, flag, bool)`
