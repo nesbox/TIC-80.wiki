@@ -40,7 +40,7 @@ For those operating systems that support it, tab completion and command history 
 
 Example of `eval` usage.  
 To log the results use [trace](trace).  
-**Note** that you need to run a cart first to launch the virtual machine, otherwise you'll get an empty string whatever you do.
+*Note* that you need to run a cart first to launch the virtual machine, otherwise you'll get an empty string whatever you do.
 
 ```
 > eval trace("Hello World")
