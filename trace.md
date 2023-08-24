@@ -1,5 +1,3 @@
-# trace
-
 `trace(message, [color=15])`
 
 ## Parameters
