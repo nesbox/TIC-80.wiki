@@ -1,4 +1,3 @@
-## rectb
 `rectb(x, y, width, height, color)`
 
 ## Parameters
