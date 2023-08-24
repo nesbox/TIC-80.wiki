@@ -1,5 +1,3 @@
-# elli
-
 _This was added to the API in version 0.90._
 
 `elli(x, y, a, b, color)`
