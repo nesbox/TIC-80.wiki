@@ -57,3 +57,4 @@ For example, with default palette, this image:
 ![easter](https://github.com/nesbox/TIC-80/assets/26139286/a317730e-0f5d-44c0-8ef3-5790314f0d42)  
 becomes:  
 ![screen16](https://github.com/nesbox/TIC-80/assets/26139286/b88b3c49-146a-48ba-bdae-5584fd6b82b0)
+Note that if the palette is all black (like default bank1) the imported image will be all black.
