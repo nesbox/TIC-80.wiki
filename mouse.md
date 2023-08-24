@@ -1,5 +1,3 @@
-# mouse
-
 `mouse() -> x, y, left, middle, right, scrollx, scrolly`
 
 ## Returns
