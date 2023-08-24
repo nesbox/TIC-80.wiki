@@ -3,6 +3,10 @@ The Hello World cartridge is the default cart created by the `new` command.
 ## Code
 ### Lua
 ```lua
+t=0
+x=96
+y=24
+
 function TIC()
 
 	if btn(0) then y=y-1 end
