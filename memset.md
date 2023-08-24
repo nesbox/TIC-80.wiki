@@ -1,5 +1,3 @@
-# memset
-
 `memset(addr, value, length)`
 
 ## Parameters
