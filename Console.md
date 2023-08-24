@@ -1,9 +1,9 @@
 # Console
 
-- [Console](#console)
-    - [Available Commands](#available-commands)
-    - [Evaluating Code](#evaluating-code)
-
+**Table of Contents**
+- [Available Commands](#available-commands)
+- [Evaluating Code](#evaluating-code)
+- [Importing Images](#importing-images)
 ---
 
 ![Console Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/console.gif)
