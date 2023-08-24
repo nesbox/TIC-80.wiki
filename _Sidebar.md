@@ -35,6 +35,7 @@
 
 Other
 
+* [Beginners' Tips](https://github.com/nesbox/TIC-80/wiki/Beginners'-Tips)
 * [Tutorials](tutorials)
 * [Code snippets](code-examples-and-snippets)
 * [Libraries](libraries)
