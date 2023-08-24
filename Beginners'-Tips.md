@@ -9,6 +9,7 @@ Here are some essential console commands:
 `save mycart`       Save and name the cart as "mycart" (Hotkey: CTRL+S).
 `run`               Run the cart (Hotkey: CTRL+R/ENTER).
 `folder`            Open the working directory.
+`surf`              Open carts browser.
 `eval`              Execute provided code.
 ```
 
