@@ -1,4 +1,3 @@
-# cls
 `cls([color=0])`
 
 ## Parameters
