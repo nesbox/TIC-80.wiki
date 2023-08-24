@@ -1,5 +1,3 @@
-# Supported Languages
-
 TIC-80 Supports multiple scripting languages, including:
 
 * [Fennel](https://fennel-lang.org)
