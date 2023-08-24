@@ -1,5 +1,3 @@
-# pmem
-
 `pmem(index) -> val32` Retrieve value from persistent memory
 
 `pmem(index, val32) -> prior_val32` Save new value to persistent memory, retrieve prior value.
