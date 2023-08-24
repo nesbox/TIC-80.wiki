@@ -1,5 +1,3 @@
-# memcpy
-
 `memcpy(to, from, length)`
 
 ## Parameters
