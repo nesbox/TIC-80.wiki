@@ -1,5 +1,3 @@
-# rect
-
 `rect(x, y, width, height, color)`
 
 ## Parameters
