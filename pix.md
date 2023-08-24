@@ -1,5 +1,3 @@
-# pix
-
 `pix(x, y, color)` Draw a pixel in the specified color
 
 `pix(x, y) -> color` Retrieve a pixel's color
