@@ -1,4 +1,4 @@
-The Hello World cartridge is the default cart.
+The Hello World cartridge is the default cart created by the `new` command.
 
 ## Code
 ### Lua
