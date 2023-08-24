@@ -1,5 +1,3 @@
-# keyp
-
 `keyp([code, [hold period]]) -> pressed`
 
 ## Parameters
