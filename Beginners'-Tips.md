@@ -38,7 +38,7 @@ end
 ```
 
 ### Debugging
-Use [Trace](https://github.com/nesbox/TIC-80/wiki/trace) in your code for debugging:
+Use [trace](https://github.com/nesbox/TIC-80/wiki/trace) in your code for debugging:
 ```lua
 trace("x = "..x) -- Prints the value of x to the console
 ```
