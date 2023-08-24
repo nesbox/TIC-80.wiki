@@ -13,6 +13,7 @@
     CTRL+R/ENTER            run current project
     CTRL+X/C/V              cut/copy/paste in the editors
     CTRL+S                  save cart
+    CTRL+Q                  quit the application
     ARROWS                  navigate in sprite editor, move map in map editor, navigate music tracker
     []                      choose previous/next palette color in the sprite editor
     -/=                     change brush size in the sprite editor
