@@ -1,4 +1,3 @@
-# Beginners' Tips
 The purpose of this web page is to guide beginners toward the right tools and information, making it accessible for those discovering programming while also offering valuable insights for developers.  
 Please note that this is not a tutorial; for a step-by-step approach, you can refer to [this tutorial](https://github.com/nesbox/TIC-80/wiki/A-step-by-step-introduction-to-TIC-80,-Part-1---The-Default-Cart) or explore [other tutorials](https://github.com/nesbox/TIC-80/wiki/tutorials).
 
