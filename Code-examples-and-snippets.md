@@ -605,7 +605,7 @@ end
 
 ## Draw ellipse function on Moonscript
 made by [harraps](https://itch.io/profile/harraps)
-``` lua
+```moonscript
 -- script: moon
 --function to draw an ellipse
 --x,y : position of the ellipse
@@ -638,7 +638,7 @@ ell=(x,y,A,B,ang,col)->
 
 ## Draw Bézier curves on Moonscript
 made by [harraps](https://itch.io/profile/harraps)
-```
+```moonscript
 -- title:  bezier
 -- desc:   function to draw Bezier curves
 -- script: moon
@@ -792,7 +792,7 @@ end
 
 ## BrainF**k on Moonscript
 made by [harraps](https://itch.io/profile/harraps)
-``` lua
+```moonscript
 -- script: moon
 -- title:  brainfuck interpreter
 -- author: by oSchyns
