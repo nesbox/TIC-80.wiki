@@ -1,5 +1,3 @@
-# mget
-
 `mget(x, y) -> tile_id`
 
 ## Parameters
