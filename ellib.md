@@ -1,5 +1,3 @@
-# ellib
-
 _This was added to the API in version 0.90._
 
 `ellib(x, y, a, b, color)`
