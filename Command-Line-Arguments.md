@@ -1,5 +1,3 @@
-# Command Line Arguments
-
 Native versions of TIC support some arguments when called from the command line or other programs (such as an external editor). Absolute and relative file paths are supported.
 
 Which version:
