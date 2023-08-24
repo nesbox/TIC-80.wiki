@@ -2,7 +2,7 @@
 
 ![console_example](https://github.com/nesbox/TIC-80/assets/26139286/64797a31-06a0-499e-a315-9f049e0fa9a4)
 
-### Available Commands
+## Available Commands
 | Command                                       | Description                                                       |
 |-----------------------------------------------|-------------------------------------------------------------------|
 | `help [<text> \| version \| welcome \| spec \| ram \| vram \| commands \| api \| keys \| buttons \| startup \| terms \| license]` | Show current version, welcome message, specs, 80K [RAM](RAM) layout, 16K [VRAM](RAM#vram) layout, list of available commands, api commands, keys, buttons and their corresponding codes, startup options, terms, license |
@@ -31,7 +31,7 @@
 
 For those operating systems that support it, tab completion and command history is available in the console.
 
-### Evaluating Code
+## Evaluating Code
 
 Example of `eval` usage.  
 To log the results use [trace](trace).  
@@ -46,7 +46,7 @@ Hello World
 2
 ```
 
-### Importing images
+## Importing images
 While importing images, colors are merged to the closest color of the palette.  
 For example, with default palette, this image:  
 ![easter](https://github.com/nesbox/TIC-80/assets/26139286/a317730e-0f5d-44c0-8ef3-5790314f0d42)  
