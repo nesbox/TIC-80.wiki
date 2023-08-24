@@ -1,5 +1,3 @@
-# key
-
 - `key(code) -> is_pressed`
 - `key() -> is_any_pressed`
 
