@@ -46,8 +46,8 @@ You can also evaluate code from the console using [eval](eval). To log the resul
 Hello World
 > eval t=8
 
-> eval trace(t*2)
-16
+> eval trace(t%3)
+2
 ```
 
 ### Importing images
