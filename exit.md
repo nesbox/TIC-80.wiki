@@ -1,5 +1,3 @@
-# exit
-
 `exit()`
 
 This function causes program execution to be terminated **after** the current `TIC` function ends. The entire function is executed, including any code that follows `exit()`. When the program ends you are returned to the [console](console).
