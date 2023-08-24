@@ -1,5 +1,3 @@
-# btnp
-
 - `btnp(id, [hold], [period]) -> is_pressed`
 - `btnp() -> GAMEPADS data`
 
