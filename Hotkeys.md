@@ -1,5 +1,3 @@
-# Hotkeys
-
     ESC                     switch console/editor or open menu while in game
     ESC+F1                  switch to editor while in game
     ALT+~                   show console
