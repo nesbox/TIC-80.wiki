@@ -17,6 +17,8 @@ Calling `clip()` with no parameters will reset the drawing area to the entire sc
 
 ## Example
 
+![clip_demo](https://github.com/nesbox/TIC-80/assets/26139286/ab89b05a-2b2d-4f73-834f-66a21de0272c)
+
 ``` lua
 -- clip example
 -- author: paul59
@@ -59,5 +61,3 @@ function TIC()
 
 end
 ```
-
-![clip_demo](https://github.com/nesbox/TIC-80/assets/26139286/ab89b05a-2b2d-4f73-834f-66a21de0272c)
