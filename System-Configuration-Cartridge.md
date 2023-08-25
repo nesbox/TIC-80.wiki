@@ -1,13 +1,15 @@
-# Console commands
+TIC-80 can be modified by editing the configuration file. Save the file to apply modifications.
+
+# Console Commands
 ```
 `config`         Open config.tic file in the code editor.
 `config reset`   Reset config.tic to the default values.
 ```
 
-![config_demo](https://github.com/nesbox/TIC-80/assets/26139286/09d8e5fd-912b-4e2d-bd91-c352f83605a6)
+![config_demo](https://github.com/nesbox/TIC-80/assets/26139286/c4870ea9-efa1-4586-a853-125040cc499c)
 
 # Parameters
-## Color parameters
+## Color Parameters
 ```lua
 BG     =15, --background
 FG     =12, --foreground ie text
@@ -21,14 +23,14 @@ SELECT =14,
 CURSOR =2,
 ```
 
-## Font parameters
+## Font Parameters
 ```lua
 SHADOW =true,
 ALT_FONT=false,
 ```
 `ALT_FONT=true` sets the small font in the code editor as default.
 
-## Delimiters parameters
+## Delimiters Parameters
 ```lua
 MATCH_DELIMITERS=true,
 AUTO_DELIMITERS=false,
@@ -53,3 +55,8 @@ You can also change TIC-80 sound effects and sprites like the cursor.
 ![config_editors_demo](https://github.com/nesbox/TIC-80/assets/26139286/b28b77fe-17ae-45ef-b366-d7dbb533555e)
 
 Note: To change a game specific cursor use [poke](https://github.com/nesbox/TIC-80/wiki/poke) in your code instead.
+
+#### Custom Tab Character
+If you are using indentation-sensitive languages like python, you might want the tab and space characters to be different. You can do so by modifying #265 of the configuration file.
+
+![custom_tab](https://github.com/nesbox/TIC-80/assets/26139286/e5c51cf3-a3ad-445d-86da-3a8590a96176)
