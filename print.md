@@ -130,4 +130,9 @@ function TIC()
  t=t+1
 end
 ```
+## Extended print function
+[Extended print function](https://tic80.com/play?cart=2967) that automatically go to line, align text in various ways, allow to use special characters, etc.
+Translation tools and extended print are independent.
+
+![extended_print_demo](https://github.com/nesbox/TIC-80/assets/26139286/e94e96b6-2ae1-4764-84ba-5a63da5f9650)
 
