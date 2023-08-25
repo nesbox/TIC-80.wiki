@@ -37,6 +37,7 @@ The **channel** parameter indicates which of the four channels (0 to 3) to use.
 
 local t=0
 function TIC()
+        cls()
 	t=t+1
 	-- play note 14 (D in octave 2)
 	-- every half second with a duration of 
