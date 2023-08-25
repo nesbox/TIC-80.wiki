@@ -27,3 +27,7 @@ function TIC()
 	trace('This text is blue',8)
 end
 ```
+
+GIF example:
+
+![trace_debugging_example](https://github.com/nesbox/TIC-80/assets/26139286/a0d2129e-89af-42f6-b3a1-44d460a20c15)
