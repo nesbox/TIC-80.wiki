@@ -10,3 +10,13 @@ Note that you can use [external tools](https://github.com/nesbox/TIC-80/wiki/Too
 
 ### From an other cart
 Open your cart in TIC-80 and then load the cover of an other cart with `load other_cart.tic screen`.
+
+### About import/load
+While importing images or loading from an other cart, colors are merged to the closest color of the palette.  
+For example, with default palette, this image:  
+
+![easter](https://github.com/nesbox/TIC-80/assets/26139286/a317730e-0f5d-44c0-8ef3-5790314f0d42)  
+
+becomes:  
+
+![screen16](https://github.com/nesbox/TIC-80/assets/26139286/b88b3c49-146a-48ba-bdae-5584fd6b82b0)
