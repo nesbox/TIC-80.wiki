@@ -67,3 +67,7 @@ end
 [UV show](https://tic80.com/play?cart=554)
 
 ![demo 3D](https://user-images.githubusercontent.com/1101448/160176923-acfbc5fe-2dbf-422b-b958-8667b5c19972.gif)
+
+- Sprite x,y,z rotation with ttri [here](https://github.com/nesbox/TIC-80/wiki/Code-examples-and-snippets#ttri-xyz-rotation)
+
+![ttri_rotation_demo](https://github.com/nesbox/TIC-80/assets/26139286/24464fa0-82ed-42de-a3c1-4433e5ff1b4e)
