@@ -31,7 +31,36 @@ end
 
 ## Example
 
+Glitch effect using BDR:
+
+![BDR_glich_effect](https://github.com/nesbox/TIC-80/assets/26139286/e453e621-ef63-4049-ba69-4e44d9c3bc1b)
+
+```lua
+-- 'Change screen offset in every scanline' demo
+-- author: Vadim
+shake=0
+d=4
+function TIC()
+	if btnp()~=0 then shake=30 end
+	if shake>0 then
+		poke(0x3FF9+1,math.random(-d,d))
+		shake=shake-1
+		if shake==0 then memset(0x3FF9,0,2) end
+	end
+	cls(12)
+	print("PRESS ANY KEY TO GLITCH!",54,64)
+end
+
+function BDR(row)
+	if shake>0 then
+		poke(0x3FF9,math.random(-d,d))
+	end
+end
+```
+------
 The following example displays all 256 possible shades of gray. This can be done with any color.
+
+![screen10](https://github.com/nesbox/TIC-80/assets/26139286/8bb0e64b-f05b-48d3-a82a-354f854b6643)
 
 ``` lua
 -- title:  256 shades of gray
@@ -70,5 +99,3 @@ function TIC()
  palette = 0
 end
 ```
-![screen10](https://github.com/nesbox/TIC-80/assets/26139286/8bb0e64b-f05b-48d3-a82a-354f854b6643)
-
