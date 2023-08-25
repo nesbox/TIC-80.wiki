@@ -10,7 +10,7 @@
  [`.tic` Format](.tic-File-Format)&nbsp;|
  [Supported Languages](supported-languages)
 
-* [Configuration File](https://github.com/nesbox/TIC-80/wiki/System-configuration-cartridge-config.tic)
+* [Configuration File](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge)
 * [Cover Image](https://github.com/nesbox/TIC-80/wiki/Cover-image)
 
 **API**
