@@ -4,9 +4,11 @@ If you have written a tutorial you'd like to share, please add it to the list be
 ## Beginners Tutorials
 | Tutorial | Language | Author | Screenshot |
 |:---:|:---:|:---:|:---:|
+| [Video Beginner Tutorial](https://www.youtube.com/playlist?list=PL5VlvsnKT2RptXohkDdgXvmCfdchRZ4hl) | **Lua** | [Potato Imaginator](https://www.youtube.com/@PotatoImaginator/about) |
 | [Video platformer tutorial](https://www.youtube.com/watch?v=NgMCUacP1tA&list=PLOUbntoMeucFBoxH6-AkpyHA2DJ5oBSPB) | **Lua** | [Tamara O'Malley](https://www.youtube.com/@tamaraomalley5866/featured) | |
 | [A Step-by-step Introduction to TIC-80, Part 1: The Default Cart](https://github.com/nesbox/TIC-80/wiki/A-step-by-step-introduction-to-TIC-80,-Part-1---The-Default-Cart) | **Lua** | [Borb](https://www.twitter.com/oggborbis) |<img src="https://user-images.githubusercontent.com/19384640/46820546-1fa93380-cd8f-11e8-85f7-2f7dcb6169a0.gif" width="240"> |
 | [A step by step introduction to TIC 80, Part 2: Workflow](https://github.com/nesbox/TIC-80/wiki/A-step-by-step-introduction-to-TIC-80,-Part-2---Workflow) | - | [Borb](https://www.twitter.com/borbware) |
+| [An Introduction to Programming with Lua, TIC-80, and Animations](https://medium.com/@potatoimaginator/jumpstart-your-coding-journey-an-introduction-to-programming-with-lua-tic-80-and-animations-efa2a297ade9) | **Lua** | [Potato Imaginator](https://www.youtube.com/@PotatoImaginator/about) |
 | [Intro to Game Programming in TIC-80](https://github.com/nesbox/tic.computer/wiki/Intro-to-Game-Programming-in-TIC-80) | **Lua** | [@BearThorne](https://github.com/bearthorne) |<img src="https://user-images.githubusercontent.com/1007007/31355054-07d94320-ad39-11e7-987e-3f78ab5d686c.png" width="240"> |
 | [Tiny Code Christmas 2022](https://tcc.lovebyte.party/) | Lua | [@lovebyteparty](https://graphics.social/@lovebyteparty) | <img src="https://tcc.lovebyte.party/day2.gif" width="240"> |
 
