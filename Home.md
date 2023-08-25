@@ -52,7 +52,7 @@ The Console provides a command line interface to many common commands such as ch
 
 ## Code Editor
 
-![Code Editor Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/code.gif)
+![demo_code_editor_v1 1](https://github.com/nesbox/TIC-80/assets/26139286/a6663f6a-3ba6-41e9-932e-a62896906f75)
 
 TIC-80 includes a powerful built-in code editor to assist with game development. It's entirely possible to design, code, and maintain a game without ever leaving the TIC-80 environment.
 
