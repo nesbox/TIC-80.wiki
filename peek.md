@@ -107,7 +107,7 @@ peek2(3 * 4 + 5)
 
 ### peek / poke
 
-![Example](https://imgur.com/TPRc4a7.png)
+![peek_demo](https://github.com/nesbox/TIC-80/assets/26139286/76ba2f62-aa99-4003-80c1-6fe55491c3a6)
 
 ``` lua
 -- lua demo peek/poke
