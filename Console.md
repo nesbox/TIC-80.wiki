@@ -1,5 +1,3 @@
-# Console
-
 ![console_example](https://github.com/nesbox/TIC-80/assets/26139286/64797a31-06a0-499e-a315-9f049e0fa9a4)
 
 ## Available Commands
