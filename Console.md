@@ -9,7 +9,7 @@
 | `exit` / `quit` | Exit the application. | `exit` / `quit` |
 | `edit` | Switches to the code editor. | `edit` |
 | `new` | Creates a new [Hello World cartridge](hello-world). | `new  < lua \| ruby \| js \| moon \| fennel \| scheme \| squirrel \| wren \| wasm \| janet \| python >` |
-| `load` | Load cartridge <cart> from the local filesystem (there's no need to type the .tic extension). You can also load just the data (sprites, map etc) from another cart. | `load <cart> [sprites \| map \| cover \| code \| sfx \| music \| palette]` |
+| `load` | Load cartridge <cart> from the local filesystem (there's no need to type the .tic extension). You can also load just the data (sprites, map etc) from another cart. | `load <cart> [ code \| tiles \| sprites \| map \| sfx \| music \| palette \| flags \| screen ]` |
 | `save` | Save cartridge <cart> to the local filesystem, use `.lua .rb .js .moon .fnl .nut .wren .wasmp` cart extension to save it in text format **[PRO version]**. Use `.png` to save it in a png cartridge. | `save <cart>` |
 | `run` | Run current project. | `run` |
 | `resume` | Resume last loaded project. | `resume` |
