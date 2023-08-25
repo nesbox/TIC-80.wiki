@@ -19,7 +19,7 @@ For example, with default palette, this image:
 
 becomes:  
 
-![screen16](https://github.com/nesbox/TIC-80/assets/26139286/b88b3c49-146a-48ba-bdae-5584fd6b82b0)
+![import_screenshot](https://github.com/nesbox/TIC-80/assets/26139286/2f9ec2fe-5ca7-4592-b429-e25b0a555094)
 
 ## Export Cover Image
 If you want to check the cover image of a cartridge before uploading to the website, load the cartridge and do `export screen my_cover`.
