@@ -18,6 +18,7 @@ See also:
 - [ellib](ellib) - draw only the boundary of the ellipse
 
 ## Example
+![ellipse](https://github.com/nesbox/TIC-80/assets/26139286/16ca556a-5b71-4c31-bc65-4fdfcc070adb)
 
 ```lua
 -- title:  ellipse example
@@ -38,12 +39,11 @@ function TIC()
 	if btn(3) and hrad>MIN then hrad=hrad-1 end
 
 	cls(0)
-	print('Use the cursor keys to adjust size',24,2)
+	print('Use the cursor keys to adjust size',24,2,13)
 	--draw filled ellipse
 	elli(CX,CY,hrad,vrad,RED)
 	--draw outline ellipse
 	--swap the horizontal and vertical radii
 	ellib(CX,CY,vrad,hrad,GREEN)
-
 end
 ```
