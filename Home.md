@@ -75,7 +75,7 @@ Before getting started you may want to [learn a bit more about the code](the-cod
 
 ## Sprite Editor
 
-![Sprite Editor Demo](https://raw.githubusercontent.com/wiki/nesbox/tic.computer/images/sprite.gif)
+![demo_sprite_editor_v1 1](https://github.com/nesbox/TIC-80/assets/26139286/e18336a1-0574-4b34-9846-11f6e34e34ef)
 
 The Sprite Editor allows editing of two 128x128 pixel sprite sheets, one for the foreground and one for the background.  The terms 'sprite' and 'tile' are sometimes used interchangeably, although 'tile' usually refers to background sprites that make up a game's map.
 
