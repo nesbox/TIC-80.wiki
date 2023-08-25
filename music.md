@@ -19,7 +19,7 @@ _This function was enhanced in version 0.90._
 
 ## Description
 
-This function starts playing a **track** created in the [Music Editor](Home#music-editor).
+This function starts playing a **track** created in the [Music Editor](https://github.com/nesbox/TIC-80/wiki/Music-Editor).
 
 ### Tip
 
