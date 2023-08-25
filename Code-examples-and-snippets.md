@@ -169,6 +169,9 @@ end
 With MoonScript you can use the `+=` and `-=` operators.
 
 ## Glitch
+
+![BDR_glich_effect](https://github.com/nesbox/TIC-80/assets/26139286/f9fa415f-0383-4a76-8e4b-0a81443c36d1)
+
 ``` lua
 -- 'Change screen offset in every scanline' demo
 -- author: Vadim
