@@ -10,6 +10,9 @@
  [`.tic` Format](.tic-File-Format)&nbsp;|
  [Supported Languages](supported-languages)
 
+* [Configuration file](https://github.com/nesbox/TIC-80/wiki/System-configuration-cartridge-config.tic)
+* [Cover image](https://github.com/nesbox/TIC-80/wiki/Cover-image)
+
 **API**
 
 > [Callbacks](API#callbacks)&nbsp;|
@@ -42,8 +45,6 @@ Other
 * [External Tools](tools)
 * [Build Instructions &rarr;](https://github.com/nesbox/TIC-80#build-instructions)
 * [Changelog &rarr;](https://github.com/nesbox/TIC-80/releases)
-* [Configuration file](https://github.com/nesbox/TIC-80/wiki/System-configuration-cartridge-config.tic)
-* [Cover image](https://github.com/nesbox/TIC-80/wiki/Cover-image)
 
 
 ---
