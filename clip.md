@@ -22,13 +22,23 @@ Calling `clip()` with no parameters will reset the drawing area to the entire sc
 -- author: paul59
 -- script: lua
 
+t=0
+x=96
+y=24
 local BLACK=0
-local BLUE=8
+local BLUE=13
 local c=false
 
 function TIC()
-	cls(BLACK)
+
+	if btn(0) then y=y-1 end
+	if btn(1) then y=y+1 end
+	if btn(2) then x=x-1 end
+	if btn(3) then x=x+1 end
+	cls(BLUE)
+
 	if c then
+		cls(BLACK)
 		-- limit drawing to a 100 pixel wide/high
 		-- region, with top left at 60,20
 		clip(60,20,100,100)
@@ -39,10 +49,15 @@ function TIC()
 		-- reset to entire screen
 		clip()
 	end
-	print("Press 'Up' To Toggle",60,0)
-	print("Clipping",90,20)
+
+	spr(1+t%60//30*2,x,y,14,3,0,0,2,2)
+	print("Press 'Up' To",76,84)
+	print("Toggle Clipping",72,94)
 	if btnp(0) then c=not c end
 
-end
+	t=t+1
 
+end
 ```
+
+![clip_demo](https://github.com/nesbox/TIC-80/assets/26139286/ab89b05a-2b2d-4f73-834f-66a21de0272c)
