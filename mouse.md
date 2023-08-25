@@ -17,6 +17,8 @@ This function returns the mouse coordinates, a boolean value for the state of ea
 
 ## Example
 
+![mouse_example1](https://github.com/nesbox/TIC-80/assets/26139286/c997c8d4-9969-48d1-8063-7ec355fe9b99)
+
 ```lua
 -- title:  mouse position and buttons
 -- author: paul59
