@@ -30,6 +30,7 @@
 - [Rainbow color](#rainbow-color-function)
 - [Texrect](#texrect)
 - [Draw hanging cable between 2 points](#draw-hanging-cable)
+- [ttri x,y,z Rotation](#ttri-xyz-rotation)
 
 ## Animation / Effects
 
@@ -1551,3 +1552,130 @@ function draw_cable(p1, p2, color)
 end
 ```
 ![draw_cable_demo](https://user-images.githubusercontent.com/25288625/223610492-e3f85f35-8ab2-407d-8fd1-49cd489057f4.gif)
+
+## ttri x,y,z Rotation
+```lua
+-- title: Rotating Square Sprite
+-- author: Skeptim and ChatGPT
+-- desc: Demonstrating rotation of a square sprite using two triangles
+-- script: lua
+
+local sin = math.sin
+local cos = math.cos
+
+-- Initialize variables
+local x, y, z = 120, 68, 0       -- Position
+local angx, angy, angz = 0, 0, 0  -- Rotation angles
+local u1, v1 = 8, 0               -- UV coordinates for corner 1, top left
+local u2, v2 = 24, 0              -- UV coordinates for corner 2, top right
+local u3, v3 = 24, 16              -- UV coordinates for corner 3, bottom right
+local u4, v4 = 8, 16              -- UV coordinates for corner 4, bottom left
+local scale = 4                   -- Scale factor
+
+local function square_sprite_rotation(x, y, z, angx, angy, angz, chromakey, scale, u1, v1, u2, v2, u3, v3, u4, v4)
+    
+    -- Calculate rotation matrices
+    local sinX, cosX = sin(angx), cos(angx)
+    local sinY, cosY = sin(angy), cos(angy)
+    local sinZ, cosZ = sin(angz), cos(angz)
+    
+    -- Define the vertices of the first triangle
+    local vertices1 = {
+        { x = -8 * scale, y = -8 * scale, z = 0 },
+        { x = 8 * scale, y = -8 * scale, z = 0 },
+        { x = -8 * scale, y = 8 * scale, z = 0 }
+    }
+    
+    -- Apply rotation matrices to the vertices of the first triangle
+    for _, vertex in ipairs(vertices1) do
+        local x, y, z = vertex.x, vertex.y, vertex.z
+        
+        -- Apply rotation around x-axis
+        local newY = y * cosX - z * sinX
+        local newZ = y * sinX + z * cosX
+        y, z = newY, newZ
+        
+        -- Apply rotation around y-axis
+        local newX = x * cosY + z * sinY
+        newZ = -x * sinY + z * cosY
+        x, z = newX, newZ
+        
+        -- Apply rotation around z-axis
+        newX = x * cosZ - y * sinZ
+        newY = x * sinZ + y * cosZ
+        x, y = newX, newY
+        
+        vertex.x, vertex.y, vertex.z = x, y, z
+    end
+    
+    -- Define the vertices of the second triangle (symmetric to the first triangle)
+    local vertices2 = {
+        { x = 8 * scale, y = -8 * scale, z = 0 },
+        { x = -8 * scale, y = 8 * scale, z = 0 },
+        { x = 8 * scale, y = 8 * scale, z = 0 }
+    }
+    
+    -- Apply rotation matrices to the vertices of the second triangle
+    for _, vertex in ipairs(vertices2) do
+        local x, y, z = vertex.x, vertex.y, vertex.z
+        
+        -- Apply rotation around x-axis
+        local newY = y * cosX - z * sinX
+        local newZ = y * sinX + z * cosX
+        y, z = newY, newZ
+        
+        -- Apply rotation around y-axis
+        local newX = x * cosY + z * sinY
+        newZ = -x * sinY + z * cosY
+        x, z = newX, newZ
+        
+        -- Apply rotation around z-axis
+        newX = x * cosZ - y * sinZ
+        newY = x * sinZ + y * cosZ
+        x, y = newX, newY
+        
+        vertex.x, vertex.y, vertex.z = x, y, z
+    end
+    
+    -- Draw the rotated triangles to form a square sprite using ttri
+    local v1_1, v2_1, v3_1 = vertices1[1], vertices1[2], vertices1[3]
+    local v1_2, v2_2, v3_2 = vertices2[1], vertices2[2], vertices2[3]
+    
+    -- Draw first triangle
+    ttri(
+        v1_1.x + x, v1_1.y + y,
+        v2_1.x + x, v2_1.y + y,
+        v3_1.x + x, v3_1.y + y,
+        u1, v1,
+        u2, v2,
+        u4, v4,
+        0, 14,
+        v1_1.z, v2_1.z, v3_1.z
+    )
+    
+    -- Draw second triangle
+    ttri(
+        v1_2.x + x, v1_2.y + y,
+        v2_2.x + x, v2_2.y + y,
+        v3_2.x + x, v3_2.y + y,
+        u2, v2,
+        u4, v4,
+        u3, v3,
+        0, 14,
+        v1_2.z, v2_2.z, v3_2.z
+    )
+end
+
+function TIC()
+    cls(1)
+    square_sprite_rotation(x, y, z, angx, angy, angz, 14, scale, u1, v1, u2, v2, u3, v3, u4, v4)
+    
+    -- Update rotation angles based on input
+    if btn(0) then angx = angx + 0.1 end
+    if btn(1) then angy = angy + 0.1 end
+    if btn(2) then angz = angz + 0.1 end
+    if btn(3) then scale = scale + 0.1 end
+end
+```
+
+![ttri_rotation_demo](https://github.com/nesbox/TIC-80/assets/26139286/f913f385-6ff0-438b-976f-b0862d218014)
