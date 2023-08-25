@@ -1,6 +1,11 @@
 You can define Game Menu items using the `-- menu: ITEM1 ITEM2 ITEM3` metatag and handle them in the `MENU(index)` callback.  
 Note that MENU indexing starts at 0.  
-To add **spacebar** in the item name, use Tab (`-- menu: ITEM<Tab>1 ITEM<Tab>2 ITEM<Tab>3`) like in code below:
+
+To add **spacebar** in the item name, use Tab (`-- menu: ITEM<Tab>1 ITEM<Tab>2 ITEM<Tab>3`) like in example below.
+
+## Example
+
+![menu_demo](https://github.com/nesbox/TIC-80/assets/26139286/e11644f5-66b2-473a-8fdb-cdb13fbb329c)
 
 ```lua
 -- menu: ITEM	1 ITEM	2 ITEM	3
@@ -20,7 +25,3 @@ function TIC()
 	print("HELLO WORLD!",84,84)
 end
 ```
-
-GIF below showing the above code
-
-![video13](https://github.com/nesbox/TIC-80/assets/26139286/a0f07e2c-180a-4219-9a9a-317d934d5678)
