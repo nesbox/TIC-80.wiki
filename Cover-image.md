@@ -1,17 +1,17 @@
 It is necessary for your cart to have a cover image before being uploaded to the TIC-80 website.  
 
 # Add a cover image
-### From the game
+## From the game
 Run the game, press F7 to take a screenshot which will be your cover image, and then save.
 
-### From an external image
+## From an external image
 If you have an image you want to use as cover image, let's say `file.png` in your TIC-80 folder, then in the console use `import screen file.png` command.  
 Note that you can use [external tools](https://github.com/nesbox/TIC-80/wiki/Tools) to convert a high resolution image to TIC-80 format.
 
-### From an other cart
+## From an other cart
 Open your cart in TIC-80 and then load the cover of an other cart with `load other_cart.tic screen`.
 
-### About import/load
+## About import/load
 While importing images or loading from an other cart, colors are merged to the closest color of the palette.  
 For example, with default palette, this image:  
 
@@ -20,3 +20,6 @@ For example, with default palette, this image:
 becomes:  
 
 ![screen16](https://github.com/nesbox/TIC-80/assets/26139286/b88b3c49-146a-48ba-bdae-5584fd6b82b0)
+
+## Export Cover Image
+If you want to check the cover image of a cartridge before uploading to the website, do `export screen my_cover`.
