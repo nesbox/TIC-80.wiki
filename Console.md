@@ -20,7 +20,7 @@
 | `folder` | Open working directory in OS (Windows, Linux, Mac OS). | `folder` |
 | `add` | Show file open dialog to add file to TIC [browser version]. | `add` |
 | `del` | Delete <file> from the filesystem. | `del <file>` |
-| `get` | Show file save dialog to download file [browser version]. | `get <file>` |
+| `get` | Show file save dialog to download file [browser version]. Save the cart first if you don't find the file. | `get <file>` |
 | `export` | Export cart to HTML or as a native build, export sprites or cover as image, or export sfx and music to wav files (0.80). Use `alone=1` to export the game without the editors **[PRO version]**. | `export [ win \| winxp \| linux \| rpi \| mac \| html \| binary \| tiles \| sprites \| map \| mapimg \| sfx \| music \| screen \| help \|...] <file> [bank=0 vbank=0 id=0 ...]` |
 | `import` | Import code/images from an external file. See [Importing Images](#importing-images). | `import [ binary \| tiles \| sprites \| map \| code \| screen \| ...] <file> [bank=0 x=0 y=0 w=0 h=0 vbank=0 ...]` |
 | `cls` / `clear` | Clear screen. | `cls` / `clear` |
