@@ -1522,6 +1522,9 @@ Similar function in Janet, but uses width and height values.
 ```
 
 ## Draw Hanging Cable
+
+![draw_cable_demo](https://user-images.githubusercontent.com/25288625/223610492-e3f85f35-8ab2-407d-8fd1-49cd489057f4.gif)
+
 ```lua
 -- script: lua
 -- author: ArchaicVirus
@@ -1551,9 +1554,11 @@ function draw_cable(p1, p2, color)
   end
 end
 ```
-![draw_cable_demo](https://user-images.githubusercontent.com/25288625/223610492-e3f85f35-8ab2-407d-8fd1-49cd489057f4.gif)
 
 ## ttri x,y,z Rotation
+
+![ttri_rotation_demo](https://github.com/nesbox/TIC-80/assets/26139286/f913f385-6ff0-438b-976f-b0862d218014)
+
 ```lua
 -- title: Rotating Square Sprite
 -- author: Skeptim and ChatGPT
@@ -1677,5 +1682,3 @@ function TIC()
     if btn(3) then scale = scale + 0.1 end
 end
 ```
-
-![ttri_rotation_demo](https://github.com/nesbox/TIC-80/assets/26139286/f913f385-6ff0-438b-976f-b0862d218014)
