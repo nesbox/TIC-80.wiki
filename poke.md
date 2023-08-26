@@ -140,5 +140,5 @@ end
 ## Other Examples
 Many examples of poke usage in [code snippets](https://github.com/nesbox/TIC-80/wiki/code-examples-and-snippets).  
 Change mouse cursor in [issue #116](https://github.com/nesbox/TIC-80/issues/116#issuecomment-300217670).  
-Change TIC-80 [border color](https://github.com/nesbox/TIC-80/wiki/display#border-color).
+Change TIC-80 [border color](https://github.com/nesbox/TIC-80/wiki/display#border-color).  
 Shake screen in [issue #33](https://github.com/nesbox/TIC-80/issues/33#issuecomment-276959190).  
