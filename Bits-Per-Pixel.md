@@ -11,7 +11,7 @@ BPP Values:
 * 1 Bit - Palette of 2 colors (including transparency), 1024 sprites and 1024 tiles.
 
 ## Usage Example
-***
+
 If you want to use 1 BPP setting for a sprite, first define functions to set BPP:
 
 ```lua
@@ -112,6 +112,6 @@ Use this address VRAM: `0x3FFC` - [Blit Segment](https://github.com/nesbox/TIC-8
 1111 1bpp FG Page 3
 ```
 
-### Links
+## Links
 [More information on Bits Per Pixel.](https://www.tutorialspoint.com/dip/concept_of_bits_per_pixel.htm)
 
