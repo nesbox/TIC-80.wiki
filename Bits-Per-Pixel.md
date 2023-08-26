@@ -36,7 +36,7 @@ This also works with font(); you can use 1bpp mode to draw your spritesheet, the
 
 ## Example Cart
 
-Find the example cart with the sprites on [tic80.com](https://tic80.com/play?cart=3515). This is the cart used to make [above GIF](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel/_edit#bpp-bits-per-pixel).  
+Find the example cart with the sprites on [tic80.com](https://tic80.com/play?cart=3515). This is the cart used to make [above GIF](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel/#bpp-bits-per-pixel).  
 
 ```lua
 -- script:  lua
