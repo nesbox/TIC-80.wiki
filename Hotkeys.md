@@ -26,7 +26,7 @@ ALT+5/F5                Show music editor.
 CTRL+PGUP/PGDOWN        Switch to previous/next editor mode.
 ```
 
-The F1-F5 hotkeys for editors work in the menu: press ESC+F1 to go from game to code editor.
+All the F1-F5 hotkeys for editors work in the menu: ESC+F2, ESC+F3, ESC+F4, ESC+F5 switch to sprite, map, sfx, music editors respectively while in game.
 
 ### Code Editor
 ```
@@ -82,6 +82,7 @@ S,D,G,H,J               Play notes corresponding to sharps and flats (home row o
 A                       Insert note break (or "stop").
 ```
 
+-----------------
 With some 3rd party software it's also possible to [use these same keys on Android](https://github.com/nesbox/TIC-80/wiki/Hotkeys-Android).
 
 Hotkeys for code editor emacs mode are described [here](https://github.com/nesbox/TIC-80/wiki/the-code#emacs-mode).
