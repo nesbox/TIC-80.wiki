@@ -8,7 +8,7 @@
 
 This function clears/fills the entire screen using **color**. If no parameter is passed, index 0 of the palette is used.
 
-The function is often called inside TIC(), clearing the screen before each frame, but this is not mandatory.  If you're drawing to the entire screen each frame (for example with sprites, the map or primitive shapes) there is no need to clear the screen beforehand.
+The function is often called inside TIC(), clearing the screen before each frame, but this is not mandatory.  If you're drawing to the entire screen each frame (for example with sprites, the map or primitive shapes) there is no need to clear the screen beforehand however it can result in [annoying artifacts](https://github.com/nesbox/TIC-80/issues/1911).
 
 _Tip:_ You can create some interesting effects by not calling cls(), allowing frames to stack on top of each other - or using it repeatedly to "flash" the screen when some special event occurs.
 
