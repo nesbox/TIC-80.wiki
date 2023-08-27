@@ -81,6 +81,21 @@ CTRL+F                  Follow.
 Z,X,C,V,B,N,M           Play notes corresponding to one octave (bottom row of QWERTY layout) in tracker mode.
 S,D,G,H,J               Play notes corresponding to sharps and flats (home row of QWERTY layout) in tracker mode.
 A                       Insert note break (or "stop").
+DELELTE                 Delete selection / selected row.
+BACKSPACE               Delete the row above.
+INSERT                  Insert rows below.
+CTRL+F1                 Decrease notes by Semitone.
+CTRL+F2                 Increase notes by Semitone.
+CTRL+F3                 Decrease octaves.
+CTRL+F4                 Increase octaves.
+CTRL+RIGHT              Jump forward one frame.
+CTRL+LEFT               Jump backward one frame.
+TAB                     Go to next channel.
+SHIFT+TAB               Go to previous channel.
++                       Next pattern.
+-                       Previous pattern.
+CTRL+UP                 Next instrument.
+CTRL+DOWN               Previous instrument.
 ```
 
 <img src="https://i.imgur.com/nG6D9vK.png" width="580">   
