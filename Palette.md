@@ -1,8 +1,8 @@
-All TIC-80 games use a palette of 16 colors drawn from 24-bit colorspace (16 million possible colors).  The TIC-80 default palette for all new cartridges is [SWEETIE-16](https://lospec.com/palette-list/sweetie-16).  The game's starting palette can be modified using the [Sprite Editor](sprite-editor) in advanced mode.
+All TIC-80 games use a palette of 16 colors drawn from 24-bit colorspace (16 million possible colors).  The TIC-80 default palette for all new cartridges is [SWEETIE-16](https://lospec.com/palette-list/sweetie-16).  The game's starting palette can be modified using the [Sprite Editor](sprite-editor#advanced-mode) in advanced mode.
 
 ### Altering the Palette at Runtime
 
-You can alter the palette at runtime using the [poke](poke) command and poking into the `PALETTE` area of [VRAM](ram).  You can replace the whole palette this way, or just a single color.
+You can [alter the palette](https://github.com/nesbox/TIC-80/wiki/Sample-RGB-Color-RAM-Address) at runtime using the [poke](poke) command and poking into the `PALETTE` area of [VRAM](ram).  You can replace the whole palette this way, or just a single color.
 
 ### Swapping Palette Colors
 
@@ -21,15 +21,18 @@ See also [PALETTE MAP](RAM#PALETTE-MAP).
 
 ### More than 16 Colors
 
-By combining [poke](poke) and [SCN](SCN) creatively you can potentially display up to 2,176 colors on screen simultaneously (16 colors x 136 scanlines).  As always, each scanline is still restricted to 16 colors.
+By combining [poke](poke) and [BDR](BDR) creatively you can potentially display up to 2,176 colors on screen simultaneously (16 colors x 136 scanlines).  As always, each scanline is still restricted to 16 colors.
 
 Example
 
-- [Sky gradient](Sky-gradient)
+- [Grey gradient](https://github.com/nesbox/TIC-80/wiki/BDR#example-256-colors)
+- [Color gradient](https://github.com/nesbox/TIC-80/wiki/OVR#example)
 
 ### Changing Colors in the Code Editor
 
-Colors used in the code editor can be configured using the console [configuration file](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge).
+Colors used in the code editor can be configured using the [configuration file](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge).
+
+![config_color](https://github.com/nesbox/TIC-80/assets/26139286/392ea49d-d0ff-424c-a192-076448732435)
 
 See also:
 
@@ -71,4 +74,4 @@ Or in a form that can be pasted into the palette editor:
 
 ![DB16](https://raw.githubusercontent.com/geoffb/dawnbringer-palettes/master/DB16/db16.png)
 
-Some [very old cartridges](../.tic-File-Format#palette) may still use this palette for backwards compatibility.
+Some old cartridges may still use this palette for backwards compatibility.
