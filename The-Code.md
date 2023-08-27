@@ -1,4 +1,4 @@
-### Cartridge Metadata
+# Cartridge Metadata
 
 Metadata is simply a small block of tagged comments that provides additional information to TIC-80.  It's good practice to declare metadata at the  very top of your source code.
 
@@ -27,15 +27,15 @@ The full list of metadata tag:
 -- saveid: MyAwesomeGame                  -- Allows save data to be shared within multiple games on a copy of TIC.
 ```
 
-#### `title` and `author` tags
+### `title` and `author` tags
 
 The `title` and `author` tags (as well as a cover image) are **required** for uploading to the official website.
 
-#### `desc` tags
+### `desc` tags
 
 Should include a short description of your game.
 
-#### `script` tag
+### `script` tag
 
 You can use any of the other scripting languages that TIC-80 supports by adding one the following to the metadata:
 
@@ -46,27 +46,26 @@ You can use any of the other scripting languages that TIC-80 supports by adding 
 * For [Squirrel](http://squirrel-lang.org/) support `// script: squirrel` tag
 * For [Janet](https://janet-lang.org/index.html) support `# script: janet` tag
 
-#### `input` tag
+### `input` tag
 
 To enable [mouse input](mouse-input) only (and disable gamepad/keyboard input) add the `-- input: mouse` tag.
 
-#### `saveid` tag
+### `saveid` tag
 
 It's highly recommended if using [pmem](pmem) to use a unique `saveid`.  This will allow your cartridge's
 persistent memory to persist even if you are still continuing to edit the code.  Otherwise a `saveid`
 will be generated for you based on a MD5 hash of your code.
 
 
-### The TIC-80 API
+# The TIC-80 API
 
-Please see [API Reference](API) for a full list of built-in functions or to download
-a quick function reference cheat sheet.
+Please see [API Reference](API) for a full list of built-in functions or to download a quick function reference cheat sheet.
 
-### Using an External Editor
+# Using an External Editor
 
-Remember, it's also easy to use an [external editor](external-editor) to write your code.
+Remember, it's also easy to use an [external editor](external-editor) to write your code (PRO feature).
 
-### Emacs Mode
+# Emacs Mode
 
 The code editor has an "Emacs Mode" which can be turned on from the Code Editor option sub-menu. [Emacs](https://www.gnu.org/software/emacs/) is a very powerful code editor, which boast good productivity through a large set of keyboard bindings (among other things). The emacs mode thus brings in some of the most commonly used key bindings from emacs to the TIC-80 code editor. Here is a list of the bindings that are supported:
 | Key Binding | Functionality |
@@ -97,7 +96,7 @@ The code editor has an "Emacs Mode" which can be turned on from the Code Editor 
 | alt-g       | Goto line |
 | alt-s       | Search code |
 
-### Structured Edition
+# Structured Edition
 Structured edition is an edition mode, available only for lisp-like languages like Scheme, Janet and Fennel. It helps the user to keep the program well written by automatically balancing the parenthesis and editing code at an [S-Expression](https://en.wikipedia.org/wiki/S-expression) level. It will be harder to delete parenthesis until the expression is emptied first, to help keep the balance. Here are some key bindings available in structured edition languages:
 
 | Key Binding | Functionality | 
