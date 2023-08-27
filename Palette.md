@@ -3,7 +3,7 @@ The game's starting palette can be modified using the [Sprite Editor](sprite-edi
 
 ![Palette_demo](https://github.com/nesbox/TIC-80/assets/26139286/3662f1ce-9192-40a0-ad23-47cfd8b07dd3)
 
-# Altering the Palette at Runtime
+# Alter Palette at Runtime
 
 You can [alter the palette](https://github.com/nesbox/TIC-80/wiki/Sample-RGB-Color-RAM-Address) at runtime using the [poke](poke) command and poking into the `PALETTE` area of [VRAM](ram).  You can replace the whole palette this way, or just a single color.
 
@@ -31,7 +31,12 @@ Example
 - [Grey gradient](https://github.com/nesbox/TIC-80/wiki/BDR#example-256-colors)
 - [Color gradient](https://github.com/nesbox/TIC-80/wiki/OVR#example)
 
-# Changing Colors in the Code Editor
+# Custom Default Palette
+
+If you don't like the default palette and would like to use a custom palette for all your projects, you can modify the default cart and its palette too, using `config default` command.
+Do not forget to save.
+
+# Custom Colors in Code Editor
 
 Colors used in the code editor can be configured using the [configuration file](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge).
 
