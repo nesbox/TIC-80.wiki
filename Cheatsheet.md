@@ -148,5 +148,5 @@ screen  = 1<<7 -- 128 (as of 0.90)
 `vbank bank` (bank is `0` or `1`)
 
 ## Other Cheatsheets
-- [PDF but outdated by ZenithSal](https://github.com/nesbox/TIC-80/files/12447661/tic-80_cheatsheet.pdf)
 - [TIC-80 Manual & Cheat Sheet by Skye Waddell](https://skyelynwaddell.github.io/tic80-manual-cheatsheet/)
+- [PDF but outdated by ZenithSal](https://github.com/nesbox/TIC-80/files/12447661/tic-80_cheatsheet.pdf)
