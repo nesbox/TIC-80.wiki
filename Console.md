@@ -32,7 +32,7 @@
 | Command | Description                                       | Usage                                                       |
 |------|-----------------------------------------------|-------------------------------------------------------------------|
 | `help` | Show current version, welcome message, specs, 80K [RAM](RAM) layout, 16K [VRAM](RAM#vram) layout, list of available commands, api commands, keys, buttons and their corresponding codes, startup options, terms, license. | `help [<text> \| version \| welcome \| spec \| ram \| vram \| commands \| api \| keys \| buttons \| startup \| terms \| license]` |
-| `config` | Show **[config](https://github.com/nesbox/TIC-80/wiki/System-configuration-cartridge-config.tic)** file editor when used without parameter, use **reset** param to reset current configuration, use **default** to edit default cart template. | `config [reset \| default]` |
+| `config` | Show **[config](https://github.com/nesbox/TIC-80/wiki/System-configuration-cartridge-config.tic)** file editor when used without parameter, use **reset** param to reset current configuration, use **default** to [edit default cart template](https://github.com/nesbox/TIC-80/wiki/palette#custom-default-palette). | `config [reset \| default]` |
 | `menu` | Show menu where you can setup keyboard/gamepad buttons mapping (0.80). | `menu` |
 | `surf` | Open carts browser. | `surf` |
 | `cls` / `clear` | Clear screen. | `cls` / `clear` |
