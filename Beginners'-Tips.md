@@ -1,6 +1,11 @@
 The purpose of this web page is to guide beginners toward the right tools and information, making it accessible for those discovering programming while also offering valuable insights for developers.  
 Please note that this is not a tutorial; for a step-by-step approach, you can refer to [this tutorial](https://github.com/nesbox/TIC-80/wiki/A-step-by-step-introduction-to-TIC-80,-Part-1---The-Default-Cart) or explore [other tutorials](https://github.com/nesbox/TIC-80/wiki/tutorials).
 
+## Display
+TIC-80 has a native screen resolution of 240 pixels wide by 136 pixels tall. The screen origin is at top-left, with x coordinates running left to right and y coordinates from top to bottom.
+
+![Display_axes](https://github.com/nesbox/TIC-80/assets/26139286/617db129-ce13-4521-872a-fbecb146b2bb)
+
 ## Console Commands
 Here are some essential console commands:
 
@@ -68,9 +73,6 @@ You can start by learning about [print](https://github.com/nesbox/TIC-80/wiki/pr
 
 ### Questions
 If you have specific questions, you can find assistance on the [discord](https://discord.gg/HwZDw7n4dN), which is an active community, or on [itch.io](https://nesbox.itch.io/tic80/community) and [github](https://github.com/nesbox/TIC-80/discussions).
-
-### Carts
-You can discover numerous carts and upload your own on [tic80.com](https://tic80.com/). Before uploading, remember to add a [cover image](https://github.com/nesbox/TIC-80/wiki/Cover-image).
 
 ### Lua
 To quickly grasp the basics of Lua, [this tutorial](https://tylerneylon.com/a/learn-lua/) serves as an excellent introduction, if you already know programming.
