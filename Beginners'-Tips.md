@@ -15,7 +15,7 @@ Here are some essential console commands:
 
 [Find more console commands here.](https://github.com/nesbox/TIC-80/wiki/Console)
 
-### Example of `eval` Usage
+#### Example of `eval` Usage
 To log the results use [trace](trace):
 
 ![video9](https://github.com/nesbox/TIC-80/assets/26139286/4772f0c2-f5b9-4d4c-ada7-4ee0aed585d9)
@@ -38,7 +38,7 @@ function TIC()
 end
 ```
 
-### Debugging
+#### Debugging
 Use [trace](https://github.com/nesbox/TIC-80/wiki/trace) in your code for debugging:
 ```lua
 trace("x = "..x) -- Prints the value of x to the console
@@ -74,3 +74,6 @@ You can discover numerous carts and upload your own on [tic80.com](https://tic80
 
 ### Lua
 To quickly grasp the basics of Lua, [this tutorial](https://tylerneylon.com/a/learn-lua/) serves as an excellent introduction, if you already know programming.
+
+### Cheatsheet
+Here is a [cheatsheet by Skye Waddell](https://skyelynwaddell.github.io/tic80-manual-cheatsheet/).
