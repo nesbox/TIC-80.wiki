@@ -33,7 +33,7 @@ function BDR(line)
   --[[
     Gradient background
   ]]
-  local color=(0xff*line/SCANLINES)//32*32
+  local color=(0xff*line/SCANLINES)
   poke(PALETTE_ADDR+3*CHANGE_COL, color)
 end
 
@@ -47,7 +47,7 @@ function OVR()
 end
 
 function TIC()
-  cls(8)
+  cls(CHANGE_COL)
   print("OVR() example", 85, 3, 12)
   print("Press up or down to move the sprite", 22, 10, 12)
   if btn(0) then y=y-1 end
@@ -55,5 +55,4 @@ function TIC()
 end
 ```
 
-![screen14](https://github.com/nesbox/TIC-80/assets/26139286/ef584270-1649-4fa8-be76-ee185856e495)
-
+![OVR_BDR_demo](https://github.com/nesbox/TIC-80/assets/26139286/a5756c32-a5e8-40b4-babf-da2ef6ff4019)
