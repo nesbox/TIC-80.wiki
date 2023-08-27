@@ -29,7 +29,7 @@ end
 +-----------+----------------+
 ```
 
-## Example
+## Example Glitch
 
 Glitch effect using BDR:
 
@@ -57,7 +57,7 @@ function BDR(row)
 	end
 end
 ```
-------
+### Example 256 Colors
 The following example displays all 256 possible shades of gray. This can be done with any color.
 
 ![screen10](https://github.com/nesbox/TIC-80/assets/26139286/8bb0e64b-f05b-48d3-a82a-354f854b6643)
