@@ -43,12 +43,7 @@ To see a demo or start a new project in your scripting language of choice just s
 ```
 new wren
 ```
-
-or
-
-```
-help new
-```
+Type `help new` to print arguments for each language.
 
 for some on-screen guidance.
 
