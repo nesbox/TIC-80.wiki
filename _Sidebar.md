@@ -26,7 +26,7 @@
 **Built-in Editors**
 
 > [Console](Console)&nbsp;|
-[Code](https://github.com/nesbox/TIC-80/wiki#code-editor)&nbsp;|
+[Code](https://github.com/nesbox/TIC-80/wiki/the-code)&nbsp;|
 [Sprites](Sprite-editor)&nbsp;|
 [Maps](https://github.com/nesbox/TIC-80/wiki#map-editor)&nbsp;|
 [SFX](SFX-editor)&nbsp;|
