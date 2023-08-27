@@ -31,8 +31,39 @@ See also:
 
 - [peek](peek) - Read from a memory address
 
+## Examples
+- [Edit the palette.](https://github.com/nesbox/TIC-80/wiki/Sample-RGB-Color-RAM-Address)
+- [Change mouse cursor.](https://github.com/nesbox/TIC-80/issues/116#issuecomment-300217670)
+- [Change TIC-80 border color.](https://github.com/nesbox/TIC-80/wiki/display#border-color)  
+- [Change number of bits per pixels.](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel)
+- [Sky gradient.](https://github.com/nesbox/TIC-80/wiki/Sky-gradient)
 
-## Example
+#### Glitch effect
+![BDR_glich_effect](https://github.com/nesbox/TIC-80/assets/26139286/f9fa415f-0383-4a76-8e4b-0a81443c36d1)
+
+``` lua
+-- 'Change screen offset in every scanline' demo
+-- author: Vadim
+shake=0
+d=4
+function TIC()
+	if btnp()~=0 then shake=30 end
+	if shake>0 then
+		poke(0x3FF9+1,math.random(-d,d))
+		shake=shake-1
+		if shake==0 then memset(0x3FF9,0,2) end
+	end
+	cls(12)
+	print("PRESS ANY KEY TO GLITCH!",54,64)
+end
+
+function BDR(row)
+	if shake>0 then
+		poke(0x3FF9,math.random(-d,d))
+	end
+end
+```
+#### Video noise
 
 ![Example 1](https://imgur.com/AOUr7qX.gif)
 
@@ -59,7 +90,7 @@ poke(0xFF80+10,(f&0XFF00)>>8)
 end
 ```
 
-## Example poke (2 player mode)
+#### Video noise 2 player mode
 
 ![Example 2](https://imgur.com/gcrReEf.gif)
 
@@ -137,8 +168,4 @@ end
 end
 ```
 
-## Other Examples
-Many examples of poke usage in [code snippets](https://github.com/nesbox/TIC-80/wiki/code-examples-and-snippets).  
-Change mouse cursor in [issue #116](https://github.com/nesbox/TIC-80/issues/116#issuecomment-300217670).  
-Change TIC-80 [border color](https://github.com/nesbox/TIC-80/wiki/display#border-color).  
-Shake screen in [issue #33](https://github.com/nesbox/TIC-80/issues/33#issuecomment-276959190).  
+Other examples of poke usage in [code snippets](https://github.com/nesbox/TIC-80/wiki/code-examples-and-snippets).  
