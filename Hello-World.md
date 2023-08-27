@@ -21,7 +21,7 @@ function TIC()
 end
 ```
 
-## Sprite animation
+## Sprite Animation Explanation
 The first argument of the `spr` function corresponds to the sprites indices. The formula  `1+t%60//30*2` switches from one sprite to the other to animate the character.  
 
 Let's explain it:  
@@ -42,3 +42,6 @@ So mechanically `t%60` increases with t from 0 to 59 and then restart at 0 when 
 ```
 So `t%60//30` will be 0 when `t%60`<30 and 1 else.  
 Therefore `1+t%60//30*2` switches between 1 and 3.
+
+## Edit Hello World Template
+The default Hello World cartridge template can be modified using `config default` command. That can be used to use a custom palette for all your projects. Do not forget to save.
