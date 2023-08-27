@@ -71,6 +71,8 @@ Explore TIC-80 on the [wiki](https://github.com/nesbox/TIC-80/wiki), along with 
 
 You can start by learning about [print](https://github.com/nesbox/TIC-80/wiki/print), [spr](https://github.com/nesbox/TIC-80/wiki/spr), and [btn](https://github.com/nesbox/TIC-80/wiki/btn) to understand the [Hello World cartridge](https://github.com/nesbox/TIC-80/wiki/hello-world).
 
+If you struggle to find something on the wiki use github search bar choosing "Wikis" filter.
+
 ### Questions
 If you have specific questions, you can find assistance on the [discord](https://discord.gg/HwZDw7n4dN), which is an active community, or on [itch.io](https://nesbox.itch.io/tic80/community) and [github](https://github.com/nesbox/TIC-80/discussions).
 
