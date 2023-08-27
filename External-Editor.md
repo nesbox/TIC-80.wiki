@@ -1,5 +1,3 @@
-# External Editor
-
 ### Version 0.80 and later (PRO feature)
 
 As of version 0.80, you can save (and load) your game directly as a Lua (or other script) file rather than a *.tic cart, for example:
