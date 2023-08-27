@@ -42,6 +42,7 @@ function TIC()
     -- Render graphics, characters, objects, backgrounds, etc.
 end
 ```
+Note: Not clearing the screen at every frame can result in [annoying artifacts](https://github.com/nesbox/TIC-80/issues/1911).
 
 #### Debugging
 Use [trace](https://github.com/nesbox/TIC-80/wiki/trace) in your code for debugging:
