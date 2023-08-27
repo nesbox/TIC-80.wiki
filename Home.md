@@ -56,7 +56,7 @@ The Console provides a command line interface to many common commands such as ch
 
 TIC-80 includes a powerful built-in code editor to assist with game development. It's entirely possible to design, code, and maintain a game without ever leaving the TIC-80 environment.
 
-TIC-80 Supports multiple scripting languages, including:
+TIC-80 Supports [multiple scripting languages](https://github.com/nesbox/TIC-80/wiki/supported-languages), including:
   * [Lua](https://www.lua.org)
   * [Moonscript](https://moonscript.org)
   * [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
@@ -147,7 +147,7 @@ These can be downloaded from our [nightly builds](https://nightly.link/nesbox/TI
 To help support TIC-80 development, we have a [PRO Version](https://nesbox.itch.io/tic80).
 This version has a few additional features and can be purchased from [our Itch.io page](https://nesbox.itch.io/tic80).
 
-Users who can't afford to buy the PRO version can easily build it from the source code. (`cmake .. -DBUILD_PRO=On`)
+Users who can't afford to buy the PRO version can easily [build](https://github.com/nesbox/TIC-80#build-instructions) it from the source code. (`cmake .. -DBUILD_PRO=On`)
 
 
 ## Forks
