@@ -1,11 +1,13 @@
 On this page you will find various tutorials by the community for TIC-80.  
 If you have written a tutorial you'd like to share, please add it to the list below.
 
+
 ## Beginners Tutorials
 | Tutorial | Language | Author | Screenshot |
 |:---:|:---:|:---:|:---:|
-| [Video Beginner Tutorial](https://www.youtube.com/playlist?list=PL5VlvsnKT2RptXohkDdgXvmCfdchRZ4hl) | **Lua** | [Potato Imaginator](https://www.youtube.com/@PotatoImaginator/about) |
+| [Video Beginner Tutorial](https://www.youtube.com/playlist?list=PL5VlvsnKT2RptXohkDdgXvmCfdchRZ4hl) | **Lua** | [Potato Imaginator](https://www.youtube.com/@PotatoImaginator/about) | <img src="https://github.com/nesbox/TIC-80/assets/26139286/3ae0c823-07a8-4531-b6fa-b3e3ef8e4b81" width="240"> |
 | [Video platformer tutorial](https://www.youtube.com/watch?v=NgMCUacP1tA&list=PLOUbntoMeucFBoxH6-AkpyHA2DJ5oBSPB) | **Lua** | [Tamara O'Malley](https://www.youtube.com/@tamaraomalley5866/featured) | |
+| [Learn To Code Space Invaders (Video)](https://bytesnbits.co.uk/space-invaders-coding-course-introduction/) | **Lua** | [Bytes N Bits](https://www.youtube.com/@BytesNBits/featured) | <img src="https://github.com/nesbox/TIC-80/assets/26139286/8ee088b1-7b8c-4ccc-bd03-81896cee1a00" width="190">  |
 | [A Step-by-step Introduction to TIC-80, Part 1: The Default Cart](https://github.com/nesbox/TIC-80/wiki/A-step-by-step-introduction-to-TIC-80,-Part-1---The-Default-Cart) | **Lua** | [Borb](https://www.twitter.com/oggborbis) |<img src="https://user-images.githubusercontent.com/19384640/46820546-1fa93380-cd8f-11e8-85f7-2f7dcb6169a0.gif" width="240"> |
 | [A step by step introduction to TIC 80, Part 2: Workflow](https://github.com/nesbox/TIC-80/wiki/A-step-by-step-introduction-to-TIC-80,-Part-2---Workflow) | - | [Borb](https://www.twitter.com/borbware) |
 | [An Introduction to Programming with Lua, TIC-80, and Animations](https://medium.com/@potatoimaginator/jumpstart-your-coding-journey-an-introduction-to-programming-with-lua-tic-80-and-animations-efa2a297ade9) | **Lua** | [Potato Imaginator](https://www.youtube.com/@PotatoImaginator/about) |
@@ -54,3 +56,6 @@ If you have written a tutorial you'd like to share, please add it to the list be
 | [Platform Engine](https://github.com/nesbox/TIC-80/wiki/Platform-Engine) | **Lua** | [@morokiane](https://github.com/morokiane) | <img src="https://tic80.com/cart/f07cd4757e1bcdf30f44174c391572af/cover.gif" width="240"> |
 | [daves84 Nanobrd](https://github.com/nesbox/TIC-80/wiki/Nanobrd) | **Fennel** | [@parlortricks](https://gitlab.com/ParlorTricks) | <img src="https://gitlab.com/ParlorTricks/nanobrd/-/raw/main/nanobrd-opt.gif" width="240"> |
 | [daves84 Nanostack](https://github.com/nesbox/TIC-80/wiki/Nanostack) | **Fennel** | [@parlortricks](https://gitlab.com/ParlorTricks) | <img src="https://gitlab.com/ParlorTricks/nanostack/-/raw/main/nanostack-opt.gif" width="240"> |
+| [Learn To Code Asteroids (Video)](https://bytesnbits.co.uk/asteroids/) | **Lua** | [Bytes N Bits](https://www.youtube.com/@BytesNBits/featured) | <img src="https://github.com/nesbox/TIC-80/assets/26139286/f83a93f6-15d9-45a6-9d5c-43a806490443" width="190"> |
+| [Learn To Code Space Invaders (Video)](https://bytesnbits.co.uk/space-invaders-coding-course-introduction/) | **Lua** | [Bytes N Bits](https://www.youtube.com/@BytesNBits/featured) | <img src="https://github.com/nesbox/TIC-80/assets/26139286/8ee088b1-7b8c-4ccc-bd03-81896cee1a00" width="190">  |
+
