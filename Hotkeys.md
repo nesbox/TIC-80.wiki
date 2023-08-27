@@ -72,8 +72,6 @@ Z,X,C,V,B,N,M           Play notes corresponding to one octave (bottom row of QW
 S,D,G,H,J               Play notes corresponding to sharps and flats (home row of QWERTY layout).
 ```
 
-<img src="https://i.imgur.com/nG6D9vK.png" width="580">
-
 ### Music Editor
 ```
 SHIFT+ENTER             Play pattern from cursor position in the music editor.
@@ -84,6 +82,11 @@ Z,X,C,V,B,N,M           Play notes corresponding to one octave (bottom row of QW
 S,D,G,H,J               Play notes corresponding to sharps and flats (home row of QWERTY layout) in tracker mode.
 A                       Insert note break (or "stop").
 ```
+
+<img src="https://i.imgur.com/nG6D9vK.png" width="580">   
+
+--------------------
+
 With some 3rd party software it's also possible to [use these same keys on Android](https://github.com/nesbox/TIC-80/wiki/Hotkeys-Android).
 
 # Keybind Modes
