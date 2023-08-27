@@ -53,7 +53,7 @@ SCROLL                  Canvas zoom.
 5                       Flip horizontally.
 6                       Flip vertically.
 7                       Rotate.
-8                       Erase.
+8/DELETE                Erase.
 ```
 ### Map Editor
 ```
