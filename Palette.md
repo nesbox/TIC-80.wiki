@@ -1,5 +1,7 @@
 All TIC-80 games use a palette of 16 colors drawn from 24-bit colorspace (16 million possible colors).  The TIC-80 default palette for all new cartridges is [SWEETIE-16](https://lospec.com/palette-list/sweetie-16).  The game's starting palette can be modified using the [Sprite Editor](sprite-editor#advanced-mode) in advanced mode.
 
+![Palette_demo](https://github.com/nesbox/TIC-80/assets/26139286/3662f1ce-9192-40a0-ad23-47cfd8b07dd3)
+
 ### Altering the Palette at Runtime
 
 You can [alter the palette](https://github.com/nesbox/TIC-80/wiki/Sample-RGB-Color-RAM-Address) at runtime using the [poke](poke) command and poking into the `PALETTE` area of [VRAM](ram).  You can replace the whole palette this way, or just a single color.
