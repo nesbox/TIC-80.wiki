@@ -33,11 +33,11 @@ You need to specify the language you use by adding one the following to the meta
 Learn more about metadata tags on [the code](https://github.com/nesbox/TIC-80/wiki/the-code) page.
 
 
-### Starting a new compiled from source project
+## Starting New Compiled from Source Project
 
 - See [WASM Support](wasm).
 
-### Starting new scripting project
+## Starting New Scripting Project
 To see a demo or start a new project in your scripting language of choice just start up TIC-80 and from the console type `new [lang]`, for example for a Wren project just type:
 
 ```
@@ -52,3 +52,10 @@ help new
 
 for some on-screen guidance.
 
+## Structured Edition
+Structured edition is an edition mode, available only for lisp-like languages like Scheme, Janet and Fennel. It helps the user to keep the program well written by automatically balancing the parenthesis and editing code at an [S-Expression](https://en.wikipedia.org/wiki/S-expression) level. It will be harder to delete parenthesis until the expression is emptied first, to help keep the balance. Here are some key bindings available in structured edition languages:
+
+| Key Binding | Functionality | 
+|-------------|---------------|
+| ctl-down or alt-S | S-Expify (add parenthesis around word or s-expression) |
+| ctl-up | Extirp from S-Expression (remove word or s-expression from enclosing s-expression)
