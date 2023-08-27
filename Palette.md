@@ -33,7 +33,7 @@ Example
 
 # Custom Default Palette
 
-If you don't like the default palette and would like to use a custom palette for all your projects, you can modify the default cart and its palette too, using `config default` command.
+If you don't like the default palette and would like to use a custom palette for all your projects, you can modify the default cart template and therefore its palette, using `config default` command.
 Do not forget to save.
 
 # Custom Colors in Code Editor
