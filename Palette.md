@@ -29,7 +29,7 @@ Example
 
 ### Changing Colors in the Code Editor
 
-Colors used in the code editor can be configured using the console [config](console) command.
+Colors used in the code editor can be configured using the console [configuration file](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge).
 
 See also:
 
