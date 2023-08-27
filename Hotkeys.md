@@ -81,8 +81,151 @@ Z,X,C,V,B,N,M           Play notes corresponding to one octave (bottom row of QW
 S,D,G,H,J               Play notes corresponding to sharps and flats (home row of QWERTY layout) in tracker mode.
 A                       Insert note break (or "stop").
 ```
-
------------------
 With some 3rd party software it's also possible to [use these same keys on Android](https://github.com/nesbox/TIC-80/wiki/Hotkeys-Android).
 
-Hotkeys for code editor emacs mode are described [here](https://github.com/nesbox/TIC-80/wiki/the-code#emacs-mode).
+# Keybind Modes
+Keybind modes bring some of the most commonly used key bindings from Emacs or VI to the TIC-80 code editor. They can be turned on from the menu.
+
+![Keybind_Modes_option](https://github.com/nesbox/TIC-80/assets/26139286/e7c0bc55-2f1e-435b-bab4-dcc08da1b4a4)
+
+## Emacs Mode
+[Emacs](https://www.gnu.org/software/emacs/) is a very powerful code editor, which boast good productivity through a large set of keyboard bindings (among other things). Here is a list of the bindings that are supported:
+| Key Binding | Functionality |
+|-------------|---------------|
+| ctl-a       | Begining of line |
+| ctl-e       | End of line |
+| ctl-n       | Next line |
+| ctl-p       | Previous line |
+| ctl-f       | Forward char |
+| ctl-b       | Backward char |
+| alt-f       | Forward word |
+| alt-b       | Backward word |
+| ctl-d       | Delete char |
+| alt-d       | Delete word |
+| ctl-k       | Delete line |
+| alt-k       | Duplicate line |
+| ctl-j       | Newline |
+| ctl-w       | Cut Selection |
+| alt-w       | Copy Selection |
+| ctl-y       | Paste |
+| ctl-/       | Undo |
+| alt-/       | Redo (unconventional) |
+| alt-;       | Comment line |
+| ctl-space   | Toggle mark (keyboard driven selection) |
+| alt-n       | Page down |
+| alt-v       | Page up |
+| ctl-l       | Cycle center line (center, top, bottom) |
+| alt-g       | Goto line |
+| alt-s       | Search code |
+
+## VI Mode
+[VI](https://en.wikipedia.org/wiki/Vi) is a powerful and efficient command-line text editor known for its precise control and seamless navigation. Here is a list of the bindings that are supported:
+
+#### Motion Keys
+Work in both normal and select mode.
+
+    h - left one column
+    k - up one row
+    j - down one row
+    l - right one column
+    (arrow keys also work)
+
+    g - start of file
+    G - end of file
+
+    0,Home - start of line
+    $,End - end of line
+
+    ctrl+u,pageup - up one screen
+    ctrl+d,pagedown - down one screen
+    K - up half screen
+    J - down half screen
+
+    b - back one word
+    w - forward one word
+
+    ^ - first non-whitespace character on line
+
+    { - next empty line above current position
+    } - next empty line below current position
+
+    % - jump to matching delimiter
+
+    f - seek forward in line to next character typed
+    F - seek backward in line to next character typed
+
+    ; - seek forward in line to next character under cursor
+    : - seek backwards in line to next character under cursor
+
+
+#### Insert Mode
+    escape - switch to normal mode
+    typing letters inserts text
+
+#### Normal Mode
+    
+    escape - exit editor to console
+
+    i - enter insert mode
+    a - move right one column and enter insert mode 
+    o - insert a new line below current line and enter insert mode on that line
+    O - insert a new line above current line and enter insert mode on that line
+    space - create a new line under the current line
+    shift+space - create a new line above the current line
+    v - enter select mode (visual mode from vi)
+    / - find
+    n - go to next occurance of found word
+    N - go to previous occurance of found word
+    # - go to next occurance of word under cursor
+    r - find and replace
+    u - undo
+    U - redo
+    p - paste, will place multi line blocks of code on line below
+    P - paste, will place multi line blocks of code above current line
+
+    1-9 - goto line, just type the line number and it will take you there
+
+    [ - go to function definition if it can be found
+    ? - open code outline
+
+    m - mark current line
+    M - open bookmark list
+    , - goto previous bookmark
+    . - goto next bookmark
+
+    z - recenter screen
+
+    -(minus) - comment line
+    x - delete character under cursor
+    ~ - toggle case of character under cursor
+
+    d - cut current line
+    y - copy current line
+
+    W - save project
+    R - run game
+
+    c - delete word under cursor and enter insert mode
+        if over a delimiter or quotation, delete contents contained and enter insert mode
+    C - delete until the end of the line and enter insert mode
+
+    > - indent line
+    < - dedent line
+
+    alt + f - toggle font size
+    alt + s - toggle font shadow
+
+#### Select Mode
+
+    escape - switch to normal mode
+    -(minus) - comment block
+    y - copy block
+    d - cut block
+    p - paste over block
+    c - delete block and enter insert mode
+    > - indent block
+    < - dedent block
+    / - find populating current selection
+    r - find and replace within block
+    ~ - toggle case in block
+
