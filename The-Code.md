@@ -59,8 +59,22 @@ will be generated for you based on a MD5 hash of your code.
 
 # The TIC-80 API
 
+At the core of every game is a loop that updates the game and renders new frames. In TIC-80, this is managed by the `TIC()` function:
+
+```lua
+-- # Code outside TIC() runs once at program start.
+-- Declare variables, functions, initialize
+
+function TIC()
+    -- # Code inside TIC() runs ~60 times per second.
+    -- Handle inputs, update game state
+
+    cls() -- Clear the screen
+    -- Render graphics, characters, objects, backgrounds, etc.
+end
+```
 Please see [API Reference](API) for a full list of built-in functions or to download a quick function reference cheat sheet.
 
 # Using an External Editor
 
-Remember, it's also easy to use an [external editor](external-editor) to write your code (PRO feature).
+The PRO version allows to use an [external editor](external-editor) to write your code.
