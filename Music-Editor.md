@@ -78,22 +78,28 @@ Most keyboard shortcuts are usable in both modes in the Music Editor, as well as
 ![Music Editor Hotkeys](https://i.imgur.com/nG6D9vK.png)
 
 ```
-Del | Delete selection / selected row
-Backspace | Delete the row above
-Insert | Insert rows below
-Ctrl+F1 | Decrease notes by Semitone
-Ctrl+F2 | Increase notes by Semitone
-Ctrl+F3 | Decrease octaves
-Ctrl+F4 | Increase octaves
-Space | Play current track
-Ctrl+Right | Jump forward one frame
-Ctrl+Left | Jump backward one frame
-Tab | Go to next channel
-Shift+Tab | Go to previous channel
-+ | Next pattern
-- | Previous pattern
-Ctrl+Up | Next instrument
-Ctrl+Down | Previous instrument
+SHIFT+ENTER             Play pattern from cursor position in the music editor.
+ENTER                   Play frame.
+SPACE                   Play track.
+CTRL+F                  Follow.
+Z,X,C,V,B,N,M           Play notes corresponding to one octave (bottom row of QWERTY layout) in tracker mode.
+S,D,G,H,J               Play notes corresponding to sharps and flats (home row of QWERTY layout) in tracker mode.
+A                       Insert note break (or "stop").
+DELELTE                 Delete selection / selected row.
+BACKSPACE               Delete the row above.
+INSERT                  Insert rows below.
+CTRL+F1                 Decrease notes by Semitone.
+CTRL+F2                 Increase notes by Semitone.
+CTRL+F3                 Decrease octaves.
+CTRL+F4                 Increase octaves.
+CTRL+RIGHT              Jump forward one frame.
+CTRL+LEFT               Jump backward one frame.
+TAB                     Go to next channel.
+SHIFT+TAB               Go to previous channel.
++                       Next pattern.
+-                       Previous pattern.
+CTRL+UP                 Next instrument.
+CTRL+DOWN               Previous instrument.
 ```
 
 ## Crash course tracking music in TIC-80
