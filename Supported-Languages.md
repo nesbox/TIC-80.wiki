@@ -21,6 +21,16 @@ our [WASM support](wasm).  If your compiled language of choice can compile to We
 
 ### Starting new scripting project
 
+You can use any of the other scripting languages that TIC-80 supports by adding one the following to the metadata:
+
+* For [Moonscript](https://github.com/leafo/moonscript) support `-- script: moon` tag
+* For [Javascript (ES5)](javascript) support `// script: js` tag
+* For [Fennel](https://fennel-lang.org) support `;; script: fennel` tag
+* For [Wren](http://wren.io/) support `// script: wren` tag
+* For [Squirrel](http://squirrel-lang.org/) support `// script: squirrel` tag
+* For [Janet](https://janet-lang.org/index.html) support `# script: janet` tag
+
+
 To see a demo or start a new project in your scripting language of choice just start up TIC-80 and from the console type `new [lang]`, for example for a Wren project just type:
 
 ```
