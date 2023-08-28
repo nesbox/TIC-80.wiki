@@ -39,6 +39,7 @@ CTRL+B                  Show bookmark list.
 CTRL+O                  Show code outline.
 CTRL+TAB                Indent line.
 CTRL+SHIFT+TAB          Unindent line.
+CTRL+/                  Comment/Uncomment line.
 ```
 ### Sprite Editor
 ```
