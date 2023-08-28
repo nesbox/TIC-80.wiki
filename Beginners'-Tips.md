@@ -1,4 +1,4 @@
-People learn in different ways, and some enjoy finding things out on their own. This page has the most important information everyone needs to begin well, not more.  
+People learn in different ways, and some enjoy finding things out on their own. This page aims to have the most important information everyone needs to begin well, not more.  
 
 ## Display
 TIC-80 has a native screen resolution of 240 pixels wide by 136 pixels tall. The screen origin is at top-left, with x coordinates running left to right and y coordinates from top to bottom.
@@ -22,7 +22,10 @@ Here are some essential console commands:
 #### Example of `eval` Usage
 To log the results use [trace](trace):
 
-![video9](https://github.com/nesbox/TIC-80/assets/26139286/4772f0c2-f5b9-4d4c-ada7-4ee0aed585d9)
+```bash
+>eval trace("Floor division of 32 by 10 is "..32//10)
+Floor division of 32 by 10 is 3
+```
 
 *Note*: Run a cart first to launch the virtual machine; otherwise, `eval` will output an empty string no matter what you do.
 
@@ -77,7 +80,8 @@ If you struggle to find something on the wiki use github search bar with "Wikis"
 If you have specific questions, you can find assistance on the [discord](https://discord.gg/HwZDw7n4dN), which is an active community, or on [itch.io](https://nesbox.itch.io/tic80/community) and [github](https://github.com/nesbox/TIC-80/discussions).
 
 ### Lua
-To quickly grasp the basics of Lua, [this tutorial](https://tylerneylon.com/a/learn-lua/) serves as an excellent introduction, if you already know programming.
+To quickly grasp the basics of Lua, [this tutorial](https://tylerneylon.com/a/learn-lua/) serves as an excellent introduction, if you already know programming.  
+Note: `%` is modulo and `//` floor division.
 
 ### Cheatsheet
 Here is a [cheatsheet by Skye Waddell](https://skyelynwaddell.github.io/tic80-manual-cheatsheet/).
