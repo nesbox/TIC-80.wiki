@@ -10,7 +10,7 @@
 
 ## Description
 
-The map consists of cells of 8x8 pixels, each of which can be filled with a tile using the [map editor](https://github.com/nesbox/TIC-80/wiki#map-editor).
+The map consists of cells of 8x8 pixels, each of which can be filled with a tile using the [map editor](https://github.com/nesbox/TIC-80/wiki/Map-Editor).
 
 The map can be up to 240 cells wide by 136 deep. This function will draw the desired area of the map to a specified screen position. For example, `map(5,5,12,10,0,0)` will draw a 12x10 section of the map, starting from map co-ordinates (5,5) to screen position (0,0). `map()` without any parameters will draw a 30x17 map section (a full screen) to screen position (0,0).
 
