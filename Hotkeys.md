@@ -97,6 +97,7 @@ SHIFT+TAB               Go to previous channel.
 -                       Previous pattern.
 CTRL+UP                 Next instrument.
 CTRL+DOWN               Previous instrument.
+F5                      Switch piano/tracker mode.
 ```
 
 <img src="https://i.imgur.com/nG6D9vK.png" width="580">   
