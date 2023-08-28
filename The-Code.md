@@ -27,15 +27,15 @@ The full list of metadata tag:
 -- saveid: MyAwesomeGame                  -- Allows save data to be shared within multiple games on a copy of TIC.
 ```
 
-### `title` and `author` tags
+### The `title` and `author` tags
 
 The `title` and `author` tags (as well as a cover image) are **required** for uploading to the official website.
 
-### `desc` tags
+### The `desc` tags
 
 Should include a short description of your game.
 
-### `script` tag
+### The `script` tag
 
 You can use any of the other scripting languages that TIC-80 supports by adding one the following to the metadata:
 
@@ -46,16 +46,19 @@ You can use any of the other scripting languages that TIC-80 supports by adding 
 * For [Squirrel](http://squirrel-lang.org/) support `// script: squirrel` tag
 * For [Janet](https://janet-lang.org/index.html) support `# script: janet` tag
 
-### `input` tag
+### The `input` tag
 
 To enable [mouse input](mouse-input) only (and disable gamepad/keyboard input) add the `-- input: mouse` tag.
 
-### `saveid` tag
+### The `saveid` tag
 
 It's highly recommended if using [pmem](pmem) to use a unique `saveid`.  This will allow your cartridge's
 persistent memory to persist even if you are still continuing to edit the code.  Otherwise a `saveid`
 will be generated for you based on a MD5 hash of your code.
 
+### The Fennel `strict` tag
+
+[TODO](https://github.com/nesbox/TIC-80/pull/1653)
 
 # The TIC-80 API
 
