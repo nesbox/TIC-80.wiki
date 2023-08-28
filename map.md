@@ -45,9 +45,13 @@ end
 ```lua
 -- title:  Remap demo
 -- author: AnastasiaDunbar, Lua translation by StinkerB06
+-- desc:   Draw a map with animated waterfall
 
---Note that `yourWaterfallTile`, `speed` and `frames` aren't defined here.
---This is up to you. The value of `speed` should be greater than 0 but less than or equal to 1.
+--Note that `yourWaterfallTile` and `frames` aren't defined here. This is up to you.
+yourWaterfallTile= --Index of the waterfall tile in sprite editor.
+speed= -- The value of `speed` should be greater than 0 but less than or equal to 1.
+frames= -- Number of frames/tiles in the waterfall animation. The animation tiles indices should follow yourWaterfallTile.
+
 gameTicks=0
 function remap(tile,x,y)
 	local outTile,flip,rotate=tile,0,0
@@ -88,6 +92,8 @@ function TIC()
 	spr(1,plr.x-cam.x,plr.y-cam.y)--draw player after map
 end
 ```
+
+![demo_camera_map](https://github.com/nesbox/TIC-80/assets/26139286/1065ecdc-7001-4236-a0a4-2d557b27bfc9)
 
 ``` lua
 -- title:  scroll depending on boundaries following camera 
