@@ -57,7 +57,7 @@ SCROLL                  Canvas zoom.
 ```
 ### Map Editor
 ```
-SHIFT                   Show spritesheet.
+SHIFT                   Show tilesheet.
 `                       Show/hide grid.
 TAB/SCROLL              Switch to full world map.
 1                       Select draw.
