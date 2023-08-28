@@ -27,7 +27,7 @@ To log the results use [trace](trace):
 Floor division of 32 by 10 is 3
 ```
 
-*Note*: Run a cart first to launch the virtual machine; otherwise, `eval` will output an empty string no matter what you do.
+**Note**: Run a cart first to launch the virtual machine; otherwise, `eval` will output an empty string no matter what you do.
 
 ## Code
 At the core of every game is a loop that updates the game and renders new frames. In TIC-80, this is managed by the `TIC()` function:
@@ -44,7 +44,7 @@ function TIC()
     -- Render graphics, characters, objects, backgrounds, etc.
 end
 ```
-Note: Not clearing the screen at every frame can result in [annoying artifacts](https://github.com/nesbox/TIC-80/issues/1911).
+**Note**: Not clearing the screen at every frame can result in [annoying artifacts](https://github.com/nesbox/TIC-80/issues/1911).
 
 #### Debugging
 Use [trace](https://github.com/nesbox/TIC-80/wiki/trace) in your code for debugging:
@@ -81,7 +81,7 @@ If you have specific questions, you can find assistance on the [discord](https:/
 
 ### Lua
 To quickly grasp the basics of Lua, [this tutorial](https://tylerneylon.com/a/learn-lua/) serves as an excellent introduction, if you already know programming.  
-Note: `%` is modulo and `//` floor division.
+**Note**: `%` is modulo and `//` floor division.
 
 ### Cheatsheet
 Here is a [cheatsheet by Skye Waddell](https://skyelynwaddell.github.io/tic80-manual-cheatsheet/).
