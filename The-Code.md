@@ -78,6 +78,19 @@ end
 ```
 Please see [API Reference](API) for a full list of built-in functions or to download a quick function reference cheat sheet.
 
+# Code Editor Hotkeys
+```
+CTRL+F                  Find.
+CTRL+G                  Go to line.
+CTRL+P/N                Move to previous/next line.
+CTRL+F1                 Bookmark current line.
+F1                      Move to next bookmark.
+CTRL+B                  Show bookmark list.
+CTRL+O                  Show code outline.
+CTRL+TAB                Indent line.
+CTRL+SHIFT+TAB          Unindent line.
+```
+
 # Using an External Editor
 
 The PRO version allows to use an [external editor](external-editor) to write your code.
