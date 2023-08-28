@@ -8,9 +8,9 @@
  [Palettes](palette)&nbsp;|
  [Bits per Pixel (BPP)](Bits-Per-Pixel) &nbsp;|
  [`.tic` Format](.tic-File-Format)&nbsp;|
+ [Configuration File](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge)&nbsp;|
  [Supported Languages](supported-languages)
 
-* [Configuration File](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge)
 * [Cover Image](https://github.com/nesbox/TIC-80/wiki/Cover-image)
 
 **API**
@@ -30,7 +30,7 @@
 [Sprites](Sprite-editor)&nbsp;|
 [Maps](https://github.com/nesbox/TIC-80/wiki/Map-Editor)&nbsp;|
 [SFX](SFX-editor)&nbsp;|
-[Music](Music-editor)&nbsp;|
+[Music](Music-editor)
 
 * [Hotkeys](Hotkeys)
 * [Command Line Arguments](Command-line-arguments)
