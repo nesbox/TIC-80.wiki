@@ -54,3 +54,6 @@ Structured edition is an edition mode, available only for lisp-like languages li
 |-------------|---------------|
 | ctl-down or alt-S | S-Expify (add parenthesis around word or s-expression) |
 | ctl-up | Extirp from S-Expression (remove word or s-expression from enclosing s-expression)
+
+## Fennel `strict` Tag
+[TODO](https://github.com/nesbox/TIC-80/pull/1653)
