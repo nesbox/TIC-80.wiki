@@ -35,3 +35,10 @@ This editor is for transposing notes up or down. Each vertical value represents 
 
 ### Pitch Editor
 The Pitch Editor shifts the notes within a single semitone. In 16x mode, the pitch variation is increased greatly.
+
+## Hotkeys
+```
+SPACE                   Play last played note.
+Z,X,C,V,B,N,M           Play notes corresponding to one octave (bottom row of QWERTY layout).
+S,D,G,H,J               Play notes corresponding to sharps and flats (home row of QWERTY layout).
+```
