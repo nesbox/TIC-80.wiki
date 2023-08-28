@@ -27,3 +27,18 @@ You can access advanced mode by clicking on the top left button in the window. T
 
 ![video24](https://github.com/nesbox/TIC-80/assets/26139286/72a9f766-be94-41f1-93be-b514e98ffec6)
 
+## Hotkeys
+```
+TAB                     Switch tiles/sprites.
+[]                      Choose previous/next palette color.
+-/=                     Change brush size.
+SCROLL                  Canvas zoom.
+1                       Select brush.
+2                       Select color picker.
+3                       Select selection tool.
+4                       Select filling tool.
+5                       Flip horizontally.
+6                       Flip vertically.
+7                       Rotate.
+8/DELETE                Erase.
+```
