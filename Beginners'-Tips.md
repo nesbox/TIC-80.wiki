@@ -1,5 +1,4 @@
-The purpose of this web page is to guide beginners toward the right tools and information, making it accessible for those discovering programming while also offering valuable insights for developers.  
-Please note that this is not a tutorial; for a step-by-step approach, you can refer to [this tutorial](https://github.com/nesbox/TIC-80/wiki/A-step-by-step-introduction-to-TIC-80,-Part-1---The-Default-Cart) or explore [other tutorials](https://github.com/nesbox/TIC-80/wiki/tutorials).
+People learn in different ways, and some enjoy finding things out on their own. This page has the most important information everyone needs to begin well.  
 
 ## Display
 TIC-80 has a native screen resolution of 240 pixels wide by 136 pixels tall. The screen origin is at top-left, with x coordinates running left to right and y coordinates from top to bottom.
@@ -13,7 +12,7 @@ Here are some essential console commands:
 `new python`        Create a new cart using Python (works with lua, ruby, js, moon, fennel, scheme, squirrel, wren, wasm, janet, python).
 `save mycart`       Save and name the cart as "mycart" (Hotkey: CTRL+S).
 `run`               Run the cart (Hotkey: CTRL+R/ENTER).
-`folder`            Open the working directory.
+`folder`            Open the working directory in OS.
 `surf`              Open carts browser.
 `eval`              Execute provided code.
 ```
@@ -72,7 +71,7 @@ Explore TIC-80 on the [wiki](https://github.com/nesbox/TIC-80/wiki), along with 
 
 You can start by learning about [print](https://github.com/nesbox/TIC-80/wiki/print), [spr](https://github.com/nesbox/TIC-80/wiki/spr), and [btn](https://github.com/nesbox/TIC-80/wiki/btn) to understand the [Hello World cartridge](https://github.com/nesbox/TIC-80/wiki/hello-world).
 
-If you struggle to find something on the wiki use github search bar choosing "Wikis" filter.
+If you struggle to find something on the wiki use github search bar with "Wikis" filter.
 
 ### Questions
 If you have specific questions, you can find assistance on the [discord](https://discord.gg/HwZDw7n4dN), which is an active community, or on [itch.io](https://nesbox.itch.io/tic80/community) and [github](https://github.com/nesbox/TIC-80/discussions).
