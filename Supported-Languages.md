@@ -15,7 +15,7 @@ TIC-80 Supports multiple scripting languages, including:
 TIC-80 also supports compiled languages via
 our [WASM support](wasm).  If your compiled language of choice can compile to Web Assembly there is a good chance you could use it to develop for TIC-80.
 
-You need to specify the language you use by adding one the following to the [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridg-Metadata):
+You need to specify the language you use by adding one the following to the [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata):
 
 | Language       | Tag                   |
 |----------------|-----------------------|
