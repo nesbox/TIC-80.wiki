@@ -62,6 +62,13 @@ It's highly recommended if using [pmem](pmem) to use a unique `saveid`.  This wi
 persistent memory to persist even if you are still continuing to edit the code.  Otherwise a `saveid`
 will be generated for you based on a MD5 hash of your code.
 
+### The `menu` Tag
+
+You can define Game Menu items using the `-- menu: ITEM1 ITEM2 ITEM3` tag and handle them in the `MENU(index)` callback.  
+The game menu is a sub-menu of the [TIC-80 menu](TIC-80-Menu), they should not be confused.  
+
+More details in the [MENU](MENU) page.  
+
 ### The Fennel `strict` Tag
 
 [TODO](https://github.com/nesbox/TIC-80/pull/1653)
