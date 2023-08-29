@@ -101,6 +101,7 @@ SHIFT+TAB               Go to previous channel.
 CTRL+UP                 Next instrument.
 CTRL+DOWN               Previous instrument.
 ```
+The [general hotkeys](https://github.com/nesbox/TIC-80/wiki/Hotkeys#general) are available in the code editor too.
 
 ## Crash course tracking music in TIC-80
 
