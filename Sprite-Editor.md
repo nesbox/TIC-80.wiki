@@ -42,3 +42,4 @@ SCROLL                  Canvas zoom.
 7                       Rotate.
 8/DELETE                Erase.
 ```
+The [general hotkeys](https://github.com/nesbox/TIC-80/wiki/Hotkeys#general) are available in the code editor too.
