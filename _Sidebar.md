@@ -22,6 +22,7 @@
  [Memory](API#memory)&nbsp;|
  [Utility](API#utilities)&nbsp;| [System](API#system)
 
+* [Metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata)
 
 **Built-in Editors**
 
