@@ -15,7 +15,7 @@ TIC-80 Supports multiple scripting languages, including:
 TIC-80 also supports compiled languages via
 our [WASM support](wasm).  If your compiled language of choice can compile to Web Assembly there is a good chance you could use it to develop for TIC-80.
 
-You need to specify the language you use by adding one the following to the metadata:
+You need to specify the language you use by adding one the following to the [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridg-Metadata):
 
 | Language       | Tag                   |
 |----------------|-----------------------|
@@ -29,9 +29,6 @@ You need to specify the language you use by adding one the following to the meta
 | For Janet      | `# script: janet`     |
 | For Scheme     | `;; script:  scheme`  |
 | For Python     | `# script: python`    |
-
-Learn more about metadata tags on [the code](https://github.com/nesbox/TIC-80/wiki/the-code) page.
-
 
 ## Starting New Compiled from Source Project
 
