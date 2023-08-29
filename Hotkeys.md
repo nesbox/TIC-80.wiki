@@ -37,6 +37,7 @@ CTRL+F1                 Bookmark current line.
 F1                      Move to next bookmark.
 CTRL+B                  Show bookmark list.
 CTRL+O                  Show code outline.
+RIGHT CLICK             Drag.
 CTRL+TAB                Indent line.
 CTRL+SHIFT+TAB          Unindent line.
 CTRL+/                  Comment/Uncomment line.
