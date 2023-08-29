@@ -1,3 +1,6 @@
+* 256 characters (default includes two fonts, the second in ASCII 128-255)
+* 1 bit, 8x8 pixel font (ie, 8 bytes per character)
+
 # System Font Demo
 
 ![](images/system-font.png)
