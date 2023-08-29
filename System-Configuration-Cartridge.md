@@ -10,6 +10,9 @@ TIC-80 can be modified by editing the configuration file. Save the file to apply
 
 # Parameters
 ## Color Parameters
+
+![config_color](https://github.com/nesbox/TIC-80/assets/26139286/392ea49d-d0ff-424c-a192-076448732435)
+
 ```lua
 BG     =15, --background
 FG     =12, --foreground ie text
