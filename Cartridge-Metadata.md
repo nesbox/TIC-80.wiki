@@ -54,7 +54,7 @@ You can use any of the other scripting languages that TIC-80 supports by adding 
 
 ### The `input` Tag
 
-To enable [mouse input](mouse-input) only (and disable gamepad/keyboard input) add the `-- input: mouse` tag.
+To enable [mouse input](mouse) only (and disable gamepad/keyboard input) add the `-- input: mouse` tag.
 
 ### The `saveid` Tag
 
