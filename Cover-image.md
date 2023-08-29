@@ -1,4 +1,4 @@
-It is necessary for your cart to have a cover image before being uploaded to the TIC-80 website.  
+It is necessary for your cart to have a cover image before being uploaded to the TIC-80 website, as well as `title` and `author` tags in the [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata).  
 
 # Add a cover image
 ## From the game
