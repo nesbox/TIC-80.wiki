@@ -65,7 +65,7 @@ will be generated for you based on a MD5 hash of your code.
 ### The `menu` Tag
 
 You can define Game Menu items using the `-- menu: ITEM1 ITEM2 ITEM3` tag and handle them in the `MENU(index)` callback.  
-The game menu is a sub-menu of the [TIC-80 menu](TIC-80-Menu), they should not be confused.  
+The game menu is a sub-menu of the [TIC-80 menu](https://github.com/nesbox/TIC-80/wiki/TIC%E2%80%9080-Menu), they should not be confused.  
 
 More details in the [MENU](MENU) page.  
 
