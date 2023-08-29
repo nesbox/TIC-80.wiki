@@ -53,4 +53,5 @@ Structured edition is an edition mode, available only for lisp-like languages li
 | ctl-up | Extirp from S-Expression (remove word or s-expression from enclosing s-expression)
 
 ## Fennel `strict` Tag
+See [metadata page](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata).  
 [TODO](https://github.com/nesbox/TIC-80/pull/1653)
