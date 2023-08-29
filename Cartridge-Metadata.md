@@ -1,5 +1,5 @@
 Metadata is simply a small block of tagged comments that provides additional information to TIC-80.  It's good practice to declare metadata at the  very top of your source code.  
-The `script` tag is **required** to run the cart, the virtual machine needs to know the programming language.  
+The `script` tag is **required** to run the cart, the virtual machine needs to know the programming language. If not specified, Lua will be used.  
 
 Example:
 
@@ -36,7 +36,7 @@ Should include a short description of your game.
 
 ### The `script` Tag
 
-It is required to run the cart, the virtual machine needs to know the programming language.  
+It is required to run the cart, the virtual machine needs to know the programming language. If not specified, Lua will be used.  
 You can use any of the other scripting languages that TIC-80 supports by adding one the following to the metadata:
 
 | Language       | Tag                   |
