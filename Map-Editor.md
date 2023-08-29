@@ -23,3 +23,4 @@ TAB/SCROLL              Switch to full world map.
 3                       Select selection tool.
 4                       Select filling tool.
 ```
+The [general hotkeys](https://github.com/nesbox/TIC-80/wiki/Hotkeys#general) are available in the code editor too.
