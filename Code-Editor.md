@@ -12,6 +12,12 @@ On top right of the code editor several buttons allow to:
 * Show **Bookmark** list.
 * Show code **Outline**.
 
+## Custom Colors
+
+Colors used in the code editor can be configured using the [configuration file](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge#color-parameters).
+
+![config_color](https://github.com/nesbox/TIC-80/assets/26139286/392ea49d-d0ff-424c-a192-076448732435)
+
 # Code Structure
 
 It is good practice to start cartridges by the [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata) tags. In particular, the `script` tag is required when an other language than Lua is used for the virtual machine to know.  
