@@ -70,7 +70,7 @@ TIC-80 Supports [multiple scripting languages](https://github.com/nesbox/TIC-80/
 
 It's also easy to use an [external editor](external-editor) such as VS Code, Atom, etc. if that is your preference.
 
-Before getting started you may want to [learn a bit more about the code](the-code) or review our detailed [API Reference](API).
+Before getting started you may want to [learn more about the code editor](Code-Editor) or review our detailed [API Reference](API).
 
 
 ## Sprite Editor
