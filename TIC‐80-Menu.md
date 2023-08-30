@@ -11,27 +11,42 @@ It is composed of the following options:
 * **QUIT TIC-80**.
 
 # OPTIONS
-#### CRT MONITOR
-CRT (cathode-ray tube) filter
+### CRT MONITOR
+Turns on the CRT (cathode-Ray Tube) filter for a retro look.  
 
-#### DEV MODE
+Note: The CRT filter does not show on the TIC-80 screen capture GIFs. Also it does not work when SOFTWARE_RENDERING option of the [configuration file](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge) is set to `true`.
 
-#### VSYNC
+### DEV MODE
 
-#### FULLSCREEN
+Disable TIC-80 menu so that you can switch from game to editor with escape.
 
-#### INTEGER SCALE
+To access the menu while dev mode is on, for instance to unset the dev mode, use the `menu` console command.
 
-#### VOLUME
+### VSYNC
+Vsync aligns your game's graphics with your screen's refresh rate, preventing tearing and flickering. With Vsync on, your game waits for the screen to start refreshing, then displays a complete frame, ensuring smoother visuals.
+
+### FULLSCREEN
+Enables full screen.
+
+### INTEGER SCALE
+If set to ON, the TIC-80 screen size can only be a multiple of 240×136 pixels. Set it OFF for small screens like playing on smartphones to use the full screen.
+
+### VOLUME
+Volume of the TIC-80 sounds. From 0 to 15.
 
 ### EDITOR OPTIONS
-* **TAB SIZE**
+These options apply on the code editor.
+* **TAB SIZE** Size of the tab displayed.
 * **TAB MODE**
-* **KEYBIND MODE**
+  - TABS. Hitting Tab writes a Tab.
+  - SPACES write spaces when you hit Tab. The number of spaces depends on the TAB SIZE option. Already existing Tabs will stay.
+  - AUTO uses TABS except for indentation sensitive languages such as Python and Moonscript. (Default)
+* **KEYBIND MODE** bring some of the most commonly used key bindings from Emacs with the [Emacs mode](https://github.com/nesbox/TIC-80/wiki/Hotkeys#emacs-mode) or VI with the [VI mode](https://github.com/nesbox/TIC-80/wiki/Hotkeys#vi-mode).
 
 ### SETUP GAMEPAD
-Select gamepad. Up to 4 gamepads in total.
+Set up gamepad mapping to use with the [btn API](https://github.com/nesbox/TIC-80/wiki/btn).
+Up to 4 gamepads in total.
 
-* **SAVE MAPPING**
-* **CLEAR MAPPING**
-* **RESET TO DEFAULTS**
+* **SAVE MAPPING** to keep it after closing TIC-80.
+* **CLEAR MAPPING**.
+* **RESET TO DEFAULTS**.
