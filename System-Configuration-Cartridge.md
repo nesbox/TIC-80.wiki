@@ -43,9 +43,14 @@ AUTO_DELIMITERS=false,
 
 ## Others
 ```lua
+CHECK_NEW_VERSION=true
+```
+Check if a newer version of TIC-80 exists and displays a message in console if TIC-80 should be updated.
+
+```lua
 UI_SCALE=4
 ```
-Sets the size of the TIC80 window.
+Sets the size of the TIC80 window at startup.
 
 ```lua
 SOFTWARE_RENDERING=false
