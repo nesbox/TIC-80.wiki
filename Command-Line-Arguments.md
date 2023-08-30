@@ -27,6 +27,7 @@ TIC-80 startup options:
     --version         print program version
     --crt             enable CRT monitor effect
 ```
+More details about VSYNC, CRT monitor effect in the [menu](https://github.com/nesbox/TIC-80/wiki/TIC%E2%80%9080-Menu) page and about software rendering in the [configuration file](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge#others) page.
 
 #### Examples
 
