@@ -5,6 +5,6 @@ For users who can't spend the money, we made it easy to [build](https://github.c
 
 ## Pro features
 
-- Save/load cartridges in text format, and create your game in any editor you want, also useful for version control systems. See [save](https://github.com/nesbox/TIC-80/wiki/Console#cart-editing) command.
+- Save/load cartridges in text format, and create your game in any [external editor](https://github.com/nesbox/TIC-80/wiki/External-Editor) you want, also useful for version control systems.
 - Even more memory banks: instead of having only 1 memory bank you have 8. You can switch banks in the [editors](https://github.com/nesbox/TIC-80/wiki/Bankswitching) or in code using [sync](https://github.com/nesbox/TIC-80/wiki/sync).
 - Export your game without editors, and then publish it to app stores using the `alone=1` parameter of the [export command](https://github.com/nesbox/TIC-80/wiki/Console#file-system-interaction).
