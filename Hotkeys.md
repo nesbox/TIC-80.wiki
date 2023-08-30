@@ -104,6 +104,16 @@ F5                      Switch piano/tracker mode.
 
 <img src="https://i.imgur.com/nG6D9vK.png" width="580">   
 
+### Unsaved Changes Warning
+
+![Unsaved_changes_yn_hotkey](https://github.com/nesbox/TIC-80/assets/26139286/98dbd7e9-5011-487c-969e-dae10cb331ce)
+
+To avoid to navigate in this menu to close the editor when there are changes, you can just type "y" on "n".
+```
+Y                       Yes
+N                       No
+```
+
 --------------------
 
 With some 3rd party software it's also possible to [use these same keys on Android](https://github.com/nesbox/TIC-80/wiki/Hotkeys-Android).
