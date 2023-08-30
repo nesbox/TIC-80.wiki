@@ -1,6 +1,8 @@
 You can define Game Menu items using the `-- menu: ITEM1 ITEM2 ITEM3` [metatag](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata) and handle them in the `MENU(index)` callback.  
 Note that MENU indexing starts at 0.  
 
+The Game Menu is a sub-menu of the [TIC-80 Menu](https://github.com/nesbox/TIC-80/wiki/TIC%E2%80%9080-Menu).
+
 To add **spacebar** in the item name, use Tab (`-- menu: ITEM<Tab>1 ITEM<Tab>2 ITEM<Tab>3`) like in example below.
 
 ## Example
