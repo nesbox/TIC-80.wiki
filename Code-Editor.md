@@ -65,4 +65,4 @@ The [general hotkeys](https://github.com/nesbox/TIC-80/wiki/Hotkeys#general) are
 
 # Using an External Editor
 
-The PRO version allows to use an [external editor](external-editor) to write your code, if that is your preference.
+The [PRO version](PRO-Version) allows to use an [external editor](external-editor) to write your code, if that is your preference.
