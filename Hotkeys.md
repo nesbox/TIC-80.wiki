@@ -11,7 +11,8 @@ F9                      Start/stop GIF video recording.
 F11/ALT+ENTER           Fullscreen/window mode.
 CTRL+Q                  Quit the application.
 ```
-More ways to assign cover image [here](https://github.com/nesbox/TIC-80/wiki/Cover-image).
+More ways to assign cover image [here](https://github.com/nesbox/TIC-80/wiki/Cover-image).  
+More about CRT filter description [here](https://github.com/nesbox/TIC-80/wiki/TIC%E2%80%9080-Menu#crt-monitor).
 
 ### Navigation
 ```
@@ -119,9 +120,7 @@ N                       No
 With some 3rd party software it's also possible to [use these same keys on Android](https://github.com/nesbox/TIC-80/wiki/Hotkeys-Android).
 
 # Keybind Modes
-Keybind modes bring some of the most commonly used key bindings from Emacs or VI to the TIC-80 code editor. They can be turned on from the menu.
-
-![Keybind_Modes_option](https://github.com/nesbox/TIC-80/assets/26139286/e7c0bc55-2f1e-435b-bab4-dcc08da1b4a4)
+Keybind modes bring some of the most commonly used key bindings from Emacs or VI to the TIC-80 code editor. They can be turned on from the [menu](https://github.com/nesbox/TIC-80/wiki/TIC%E2%80%9080-Menu#editor-options).
 
 ## Emacs Mode
 [Emacs](https://www.gnu.org/software/emacs/) is a very powerful code editor, which boast good productivity through a large set of keyboard bindings (among other things). Here is a list of the bindings that are supported:
