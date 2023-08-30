@@ -27,6 +27,10 @@ You can access advanced mode by clicking on the top left button in the window. T
 
 ![video24](https://github.com/nesbox/TIC-80/assets/26139286/72a9f766-be94-41f1-93be-b514e98ffec6)
 
+## Bankswitching
+
+[PRO version](https://github.com/nesbox/TIC-80/wiki/PRO-Version) allows to use 8 [memory banks](https://github.com/nesbox/TIC-80/wiki/Bankswitching) to draw more sprites and tiles.
+
 ## Hotkeys
 ```
 TAB                     Switch tiles/sprites.
