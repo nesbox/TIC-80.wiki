@@ -72,6 +72,10 @@ The SFX component is an orange number in the range of `00` to `63`. This number 
 
 The command component consists of two parts: the command itself, and the X/Y parameters for the command. For more information, see the [Commands](#Commands) section of Piano Mode.
 
+## Bankswitching
+
+[PRO version](https://github.com/nesbox/TIC-80/wiki/PRO-Version) allows to use 8 [memory banks](https://github.com/nesbox/TIC-80/wiki/Bankswitching) to compose more musics.
+
 ## Keys
 Most keyboard shortcuts are usable in both modes in the Music Editor, as well as the [SFX Editor](SFX-Editor).
 
