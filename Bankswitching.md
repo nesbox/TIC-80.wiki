@@ -13,7 +13,7 @@ In the case of TIC-80, it has 8 accessible memory banks and can individually ban
 - flags
 - screen
 
-To switch banks, see [sync](sync).
+To switch banks in code, see [sync](sync).
 
 ## Switching banks in the editors
 
