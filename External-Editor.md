@@ -1,5 +1,5 @@
 ### Version 0.80 and later (PRO feature)
-
+This is a feature of the **[PRO version](PRO-Version)**.  
 As of version 0.80, you can save (and load) your game directly as a Lua (or other script) file rather than a *.tic cart, for example:
 
 `save mygame.lua`
