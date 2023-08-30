@@ -36,6 +36,10 @@ This editor is for transposing notes up or down. Each vertical value represents 
 ### Pitch Editor
 The Pitch Editor shifts the notes within a single semitone. In 16x mode, the pitch variation is increased greatly.
 
+## Bankswitching
+
+[PRO version](https://github.com/nesbox/TIC-80/wiki/PRO-Version) allows to use 8 [memory banks](https://github.com/nesbox/TIC-80/wiki/Bankswitching) to use more sfx.
+
 ## Hotkeys
 ```
 SPACE                   Play last played note.
