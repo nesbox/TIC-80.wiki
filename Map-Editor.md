@@ -12,6 +12,10 @@ More on the left there are two other options:
 - **Show/Hide Grid** toggle the visibility of the grid overlay on the map.
 - **Full World Map** switch to a full world map view for a broader perspective.
 
+## Bankswitching
+
+[PRO version](https://github.com/nesbox/TIC-80/wiki/PRO-Version) allows to use 8 [memory banks](https://github.com/nesbox/TIC-80/wiki/Bankswitching) for larger map space.
+
 ## Hotkeys
 ```
 SHIFT                   Show tilesheet.
