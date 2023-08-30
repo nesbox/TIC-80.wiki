@@ -8,7 +8,7 @@
 |----------|------------------------------------------------------|-------------------------------------------------------------|
 | `new`    | Creates a new [Hello World cartridge](hello-world).  | `new  < lua \| ruby \| js \| moon \| fennel \| scheme \| squirrel \| wren \| wasm \| janet \| python >` |
 | `load`   | Load cartridge <cart> from the local filesystem (there's no need to type the .tic extension). You can also load just the data (sprites, map etc) from another cart. | `load <cart> [ code \| tiles \| sprites \| map \| sfx \| music \| palette \| flags \| screen ]` |
-| `save`   | Save cartridge <cart> to the local filesystem, use `.lua .rb .js .moon .fnl .nut .wren .wasmp` cart extension to save it in text format **[PRO version]**. Use `.png` to save it in a png cartridge. | `save <cart>` |
+| `save`   | Save cartridge <cart> to the local filesystem, use `.lua .rb .js .moon .fnl .nut .wren .wasmp` cart extension to save it in text format **[[PRO version](PRO-Version)]**. Use `.png` to save it in a png cartridge. | `save <cart>` |
 | `edit`   | Switches to the code editor.                         | `edit`                                                      |
 | `run`    | Run current project.                                 | `run`                                                       |
 | `resume` | Resume last loaded project.                          | `resume`                                                    |
@@ -25,7 +25,7 @@
 | `folder`     | Open working directory in OS (Windows, Linux, Mac OS). | `folder`                                                     |
 | `add`        | Show file open dialog to add file to TIC [browser version]. | `add`                                                   |
 | `get`        | Show file save dialog to download file [browser version]. Save the cart first if you don't find the file. | `get <file>` |
-| `export`     | Export cart to HTML or as a native build, export sprites or cover as image, or export sfx and music to wav files (0.80). <file> argument is the output file name. Use `alone=1` to export the game without the editors **[PRO version]**. | `export [ win \| winxp \| linux \| rpi \| mac \| html \| binary \| tiles \| sprites \| map \| mapimg \| sfx \| music \| screen \| help \|...] <file> [bank=0 vbank=0 id=0 ...]` |
+| `export`     | Export cart to HTML or as a native build, export sprites or cover as image, or export sfx and music to wav files (0.80). <file> argument is the output file name. Use `alone=1` to export the game without the editors **[[PRO version](PRO-Version)]**. | `export [ win \| winxp \| linux \| rpi \| mac \| html \| binary \| tiles \| sprites \| map \| mapimg \| sfx \| music \| screen \| help \|...] <file> [bank=0 vbank=0 id=0 ...]` |
 
 
 #### Miscellaneous
