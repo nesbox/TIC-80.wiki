@@ -16,6 +16,7 @@ In the case of TIC-80, it has 8 accessible memory banks and can individually ban
 To switch banks in code, see [sync](sync).
 
 ## Switching banks in the editors
+This is a feature of the [PRO version](PRO-Version).  
 
 You can edit contents of different banks by pressing the "Switch bank" button on the top bar of the TIC-80 pro editor and then choosing bank 0-7.
 
