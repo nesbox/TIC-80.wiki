@@ -144,7 +144,7 @@ These can be downloaded from our [nightly builds](https://nightly.link/nesbox/TI
 
 
 ## Pro Version
-To help support TIC-80 development, we have a [PRO Version](https://nesbox.itch.io/tic80).
+To help support TIC-80 development, we have a [PRO Version](PRO-Version).
 This version has a few additional features and can be purchased from [our Itch.io page](https://nesbox.itch.io/tic80).
 
 Users who can't afford to buy the PRO version can easily [build](https://github.com/nesbox/TIC-80#build-instructions) it from the source code. (`cmake .. -DBUILD_PRO=On`)
