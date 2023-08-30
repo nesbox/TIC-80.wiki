@@ -54,7 +54,7 @@ Other
 **All API functions**
 
 * [BDR](BDR) (0.90)
-* [SCN](SCN)
+* [SCN](SCN) (Deprecated)
 * [BOOT](BOOT) (1.0)
 * [TIC](TIC)
 * [OVR](OVR)
