@@ -57,3 +57,6 @@ Structured edition is an edition mode, available only for lisp-like languages li
 ## Fennel `strict` Tag
 See [metadata page](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata).  
 [TODO](https://github.com/nesbox/TIC-80/pull/1653)
+
+## Using Typescript
+Scrambier developped a tool to use typescript in TIC-80 that you can find on the [external tools](https://github.com/nesbox/TIC-80/wiki/tools#bundling) page.
