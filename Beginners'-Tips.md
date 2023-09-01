@@ -30,7 +30,7 @@ Floor division of 32 by 10 is 3
 **Note**: Run a cart first to launch the virtual machine; otherwise, `eval` will output an empty string no matter what you do.
 
 ## Code
-It is good practice to start cartridges by the [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata) tags. In particular, the `script` tag is required when an other language than Lua is used for the virtual machine to know.  
+It is good practice to start cartridges by the [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata) tags. In particular, the `script` tag is required when another language than Lua is used for the virtual machine to know.  
 
 At the core of every game is a loop that updates the game and renders new frames. In TIC-80, this is managed by the `TIC()` function:
 
