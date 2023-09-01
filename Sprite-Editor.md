@@ -22,7 +22,7 @@ Below the tool set is a color selector with 16 colors. Starting the system or a 
 
 You can access advanced mode by clicking on the top left button in the window. This advanced mode will display new options, such as
 * The set **flags** triggers on the right. Each sprite has eight flags which can be used to store information or signal different conditions. For example, flag 0 might be used to indicate that the sprite is invisible, flag 6 might indicate that the sprite should be drawn scaled, etc. To read the value of sprite flags, see [fget](https://github.com/nesbox/TIC-80/wiki/fget).
-* A RGB editor button on the right of the palette colors. Note that you can **edit the hex color codes** by clicking on it. You can also **copy-paste palettes** from an other cartridge with buttons on the right of the palette.
+* A RGB editor button on the right of the palette colors. Note that you can **edit the hex color codes** by clicking on it. You can also **copy-paste palettes** from another cartridge with buttons on the right of the palette.
 * A color depth selector [(Bits Per Pixel)](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel) at the bottom. This allows to extend the sprites area by reducing the number of colors available.
 
 ![video24](https://github.com/nesbox/TIC-80/assets/26139286/72a9f766-be94-41f1-93be-b514e98ffec6)
