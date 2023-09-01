@@ -29,7 +29,7 @@ You can access advanced mode by clicking on the top left button in the window. T
 
 ## Bankswitching
 
-[PRO version](https://github.com/nesbox/TIC-80/wiki/PRO-Version) allows to use 8 [memory banks](https://github.com/nesbox/TIC-80/wiki/Bankswitching) to draw more sprites and tiles.
+[PRO version](https://github.com/nesbox/TIC-80/wiki/PRO-Version) allows to use 8 [memory banks](https://github.com/nesbox/TIC-80/wiki/Bankswitching) to draw more sprites and tiles. This is different from the two palettes (bank0 and bank1 in advanced mode) that are accessible without the PRO version.
 
 ## Hotkeys
 ```
