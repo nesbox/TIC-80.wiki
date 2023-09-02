@@ -46,4 +46,4 @@ SPACE                   Play last played note.
 Z,X,C,V,B,N,M           Play notes corresponding to one octave (bottom row of QWERTY layout).
 S,D,G,H,J               Play notes corresponding to sharps and flats (home row of QWERTY layout).
 ```
-The [general hotkeys](https://github.com/nesbox/TIC-80/wiki/Hotkeys#general) are available in the code editor too.
+The [general hotkeys](https://github.com/nesbox/TIC-80/wiki/Hotkeys#general) are available in the sfx editor too.
