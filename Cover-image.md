@@ -1,3 +1,5 @@
+The cover image is the image that will be displayed in the [official website](tic80.com) or in the `surf` menu.
+
 It is necessary for your cart to have a cover image before being uploaded to the TIC-80 website, as well as `title` and `author` tags in the [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata).  
 
 # Add a cover image
