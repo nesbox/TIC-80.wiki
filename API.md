@@ -1,5 +1,4 @@
-You can download a quick API reference sheet suitable for viewing or printing here: [PDF (OUTDATED)](https://github.com/nesbox/TIC-80/files/12447661/tic-80_cheatsheet.pdf).  The Wiki also includes a [Cheatsheet](Cheatsheet) for fast reference.
-
+You can download a quick API reference sheet suitable for viewing or printing here: [PDF (OUTDATED)](https://github.com/nesbox/TIC-80/files/12447661/tic-80_cheatsheet.pdf).  The Wiki also includes a [Cheatsheet](Cheatsheet) for fast reference. And you can use `export help <file>` to export all help information into a markdown file.
 
 ## Callbacks
 
