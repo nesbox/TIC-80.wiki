@@ -8,6 +8,8 @@
 * **pressed** : a Boolean value which indicates whether or not the specified key is **currently** pressed. 
 * **is_any_pressed** : If no keycode is specified, returns a Boolean value indicating if any key is pressed.
 
+**Keycodes:**
+
 | Letters | Digits | Characters        | Edits          | Directions    | Modifiers     |
 |---------|--------|-------------------|----------------|---------------|---------------|
 | 01 = A  | 27 = 0 | 37 = MINUS        | 50 = RETURN    | 54 = PAGEUP   | 62 = CAPSLOCK | 
