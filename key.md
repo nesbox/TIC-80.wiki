@@ -10,7 +10,7 @@
 
 **Keycodes:**
 
-| Letters | Digits | Characters        | Edits / Directions | Modifiers / Function Keys | Numeric Keypad      |
+| Letters | Digits | Characters        | Edits / Directions | Modifiers / Function&nbsp;Keys | Numeric Keypad      |
 |---------|--------|-------------------|--------------------|---------------------------|---------------------|
 | 01 = A  | 27 = 0 | 37 = MINUS        | 50 = RETURN        | 62 = CAPSLOCK             | 79 = NUMPAD0        |
 | 02 = B  | 28 = 1 | 38 = EQUALS       | 51 = BACKSPACE     | 63 = CTRL                 | 80 = NUMPAD1        |
