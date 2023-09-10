@@ -47,12 +47,12 @@ Type `help new` to print arguments for each language.
 for some on-screen guidance.
 
 ## Structured Edition
-Structured edition is an edition mode, available only for lisp-like languages like Scheme, Janet and Fennel. It helps the user to keep the program well written by automatically balancing the parenthesis and editing code at an [S-Expression](https://en.wikipedia.org/wiki/S-expression) level. It will be harder to delete parenthesis until the expression is emptied first, to help keep the balance. Here are some key bindings available in structured edition languages:
+Structured edition is an edition mode, available only for lisp-like languages like Scheme, Janet and Fennel and with the [Emacs mode](https://github.com/nesbox/TIC-80/wiki/Hotkeys#emacs-mode) enabled. It helps the user to keep the program well written by automatically balancing the parenthesis and editing code at an [S-Expression](https://en.wikipedia.org/wiki/S-expression) level. It will be harder to delete parenthesis until the expression is emptied first, to help keep the balance. Here are some key bindings available in structured edition languages:
 
-| Key Binding | Functionality | 
-|-------------|---------------|
-| ctl-down or alt-S | S-Expify (add parenthesis around word or s-expression) |
-| ctl-up | Extirp from S-Expression (remove word or s-expression from enclosing s-expression)
+| Key Binding       | Functionality                                                                      | 
+|-------------------|------------------------------------------------------------------------------------|
+| ctl-down or alt-S | S-Expify (add parenthesis around word or s-expression)                             |
+| ctl-up            | Extirp from S-Expression (remove word or s-expression from enclosing s-expression) |
 
 ## Fennel `strict` Tag
 See [metadata page](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata).  
