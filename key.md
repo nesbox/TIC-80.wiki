@@ -56,5 +56,7 @@
 '-----------------------------------------------------------------------------------------'  '----------------------'  '------------------------------'
 ```
 
+**Note**: Esc, F7-F9 and F11 already are functional [hotkeys](https://github.com/nesbox/TIC-80/wiki/Hotkeys#general) in game.
+
 ## Description
 The function returns *true* if the key denoted by *keycode* is pressed otherwise it returns **false**.
