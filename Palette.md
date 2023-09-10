@@ -31,6 +31,13 @@ Example
 - [Grey gradient](https://github.com/nesbox/TIC-80/wiki/BDR#example-256-colors)
 - [Color gradient](https://github.com/nesbox/TIC-80/wiki/OVR#example)
 
+# 2 or 4-Colors Palette Mode
+
+![BPP_demo](https://github.com/nesbox/TIC-80/assets/26139286/cd5326da-c61d-47a5-980a-e5efc33e8987)
+
+This allows to store more sprites and tiles.
+See the [Bits Per Pixel](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel) page.
+
 # Custom Default Palette
 
 If you don't like the default palette and would like to use a custom palette for all your projects, you can modify the default cart template and therefore its palette, using `config default` command.
