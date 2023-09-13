@@ -10,6 +10,8 @@ BPP Values:
 * 2 Bit - Palette of 4 colors (including transparency), 512 sprites and 512 tiles.
 * 1 Bit - Palette of 2 colors (including transparency), 1024 sprites and 1024 tiles.
 
+**Note**: Transparency is not required. Set the `spr()` colorkey to -1 if you don't need transparency to use all available colors.
+
 ## Usage Example
 
 If you want to use 1 BPP setting for a sprite, first define functions to set BPP:
