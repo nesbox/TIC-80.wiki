@@ -8,7 +8,7 @@
 * **u1, v1** : the [UV coordinates](#a-note-on-uv-coordinates) of the first corner
 * **u2, v2** : the UV coordinates of the second corner
 * **u3, v3** : the UV coordinates of the third corner
-* **texsrc** : if 0 (default), the triangle's texture is read from `SPRITES` RAM. If 1, the texture comes from the `MAP` RAM. If 2, the texture comes from the screen RAM in the next VBANK (the one following the VBANK on which the `ttri()` is set to be displayed) (e.g., a `ttri()` on `vbank(0)` with the texsrc=2 will use `vbank(1)` as its texture at the time of its execution).
+* **texsrc** : if 0 (default), the triangle's texture is read from `SPRITES` RAM. If 1, the texture comes from the `MAP` RAM.<br>If 2, the texture comes from the screen RAM in the next VBANK (the one following the VBANK on which the `ttri()` is set to be displayed) (e.g., a `ttri()` on `vbank(0)` with the texsrc=2 will use `vbank(1)` as its texture at the time of its execution).
 * **chromakey** : index (or array of indexes 0.80) of the color(s) that will be used as transparent
 * **z1, z2, z3** : depth parameters for texture correction
 
