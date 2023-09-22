@@ -23,7 +23,7 @@
 | 09 = I  | 35 = 8 | 45 = COMMA        | 57 = END                 | 69 = F3                         | 87 = NUMPAD8        |
 | 10 = J  | 36 = 9 | 46 = PERIOD       | 58 = UP                  | 70 = F4                         | 88 = NUMPAD9        |
 | 11 = K  |        | 47 = SLASH        | 59 = DOWN                | 71 = F5                         | 89 = NUMPADPLUS     |
-| 12 = L  |        | 48 = SPACE        | 59 = DOWN                | 72 = F6                         | 90 = NUMPADMINUS    |
+| 12 = L  |        | 48 = SPACE        | 60 = LEFT                | 72 = F6                         | 90 = NUMPADMINUS    |
 | 13 = M  |        | 49 = TAB          | 61 = RIGHT               | 73 = F7                         | 91 = NUMPADMULTIPLY |
 | 14 = N  |        |                   |                          | 74 = F8                         | 92 = NUMPADDIVIDE   |
 | 15 = O  |        |                   |                          | 75 = F9                         | 93 = NUMPADENTER    |
