@@ -1,8 +1,6 @@
 The following is a list of tools that can be used outside of TIC-80 to assist with the creation of carts.
 
-- [Converters](#converters)
-- [Bundling](#bundling)
-- [Maps](#maps)
+The [PRO version](PRO-Version) allows to use an [external editor](external-editor) to write your code, if that is your preference.
 
 ## Converters
 
