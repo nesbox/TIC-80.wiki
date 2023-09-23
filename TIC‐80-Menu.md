@@ -11,7 +11,7 @@ It is composed of the following options:
 * **QUIT TIC-80**.
 
 # OPTIONS
-* **CRT MONITOR** Turns on the CRT (cathode-Ray Tube) filter for a retro look. Note: The CRT filter does not show on the TIC-80 screen capture GIFs. Also it does not work when SOFTWARE_RENDERING option of the [configuration file](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge) is set to `true`.
+* **CRT MONITOR** Turns on the CRT (cathode-Ray Tube) filter for a retro look. Note: The CRT filter does not show on the TIC-80 screen capture GIFs. Also it does not work when SOFTWARE_RENDERING option of the [configuration file](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge#others) is set to `true`.
 * **DEV MODE** Disable TIC-80 menu so that you can switch from game to editor with escape. To access the menu while dev mode is on, for instance to unset the dev mode, use the `menu` console command.
 * **VSYNC** Vsync aligns your game's graphics with your screen's refresh rate, preventing tearing and flickering. With Vsync on, your game waits for the screen to start refreshing, then displays a complete frame, ensuring smoother visuals.
 * **FULLSCREEN** Enables full screen.
