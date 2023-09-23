@@ -12,7 +12,7 @@ F11/ALT+ENTER           Fullscreen/window mode.
 CTRL+Q                  Quit the application.
 ```
 More ways to assign cover image [here](https://github.com/nesbox/TIC-80/wiki/Cover-image).  
-More about CRT filter description [here](https://github.com/nesbox/TIC-80/wiki/TIC%E2%80%9080-Menu#crt-monitor).
+More about CRT filter description [here](https://github.com/nesbox/TIC-80/wiki/TIC%E2%80%9080-Menu#options).
 
 ### Navigation
 ```
