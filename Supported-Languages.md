@@ -32,6 +32,9 @@ You need to specify the language you use by adding one the following to the [met
 
 Note: If no script tag is added it will be considered as a Lua cart.
 
+## Python Integration
+Python integration is based on [pocketpy](https://github.com/blueloveTH/pocketpy), the list of available modules can be found in the [documentation](https://pocketpy.dev/).
+
 ## Starting New Compiled from Source Project
 
 - See [WASM Support](wasm).
