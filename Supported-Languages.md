@@ -32,9 +32,6 @@ You need to specify the language you use by adding one the following to the [met
 
 Note: If no script tag is added it will be considered as a Lua cart.
 
-## Python Integration
-Python integration is based on [pocketpy](https://github.com/blueloveTH/pocketpy), the list of available modules can be found in the [documentation](https://pocketpy.dev/).
-
 ## Starting New Compiled from Source Project
 
 - See [WASM Support](wasm).
@@ -48,6 +45,9 @@ new wren
 Type `help new` to print arguments for each language.
 
 for some on-screen guidance.
+
+## Python Integration
+Python integration is based on [pocketpy](https://github.com/blueloveTH/pocketpy), the list of available modules can be found in the [documentation](https://pocketpy.dev/).
 
 ## Structured Edition
 Structured edition is an edition mode, available only for lisp-like languages like Scheme, Janet and Fennel and with the [Emacs mode](https://github.com/nesbox/TIC-80/wiki/Hotkeys#emacs-mode) enabled. It helps the user to keep the program well written by automatically balancing the parenthesis and editing code at an [S-Expression](https://en.wikipedia.org/wiki/S-expression) level. It will be harder to delete parenthesis until the expression is emptied first, to help keep the balance. Here are some key bindings available in structured edition languages:
