@@ -70,3 +70,7 @@ Note: To change a game specific cursor use [poke](https://github.com/nesbox/TIC-
 If you are using indentation-sensitive languages like python, you might want the tab and space characters to be different. You can do so by modifying sprite #265 of the configuration file.
 
 ![custom_tab](https://github.com/nesbox/TIC-80/assets/26139286/e5c51cf3-a3ad-445d-86da-3a8590a96176)
+
+# Updating TIC-80
+When TIC-80 is updated to a new version, the configuration file is reset as it can be updated too.
+In order to keep your previous configuration, you need to copy-paste your previous configuration file to the new version. The files are in the .locals folder of the tic80 folder that you can access by typing `folder` in the console.
