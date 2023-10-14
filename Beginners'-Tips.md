@@ -84,7 +84,7 @@ You can start by learning about [print](https://github.com/nesbox/TIC-80/wiki/pr
 If you struggle to find something on the wiki use github search bar with "Wikis" filter.
 
 ### Questions
-If you have specific questions, you can find assistance on the [discord](https://discord.gg/HwZDw7n4dN), which is an active community, or on [itch.io](https://nesbox.itch.io/tic80/community) and [github](https://github.com/nesbox/TIC-80/discussions).
+If you have specific questions, you can find assistance on the [discord](https://discord.gg/HwZDw7n4dN), which is an active community, or on [telegram](https://t.me/tic80), [itch.io](https://nesbox.itch.io/tic80/community) and [github](https://github.com/nesbox/TIC-80/discussions).
 
 ### Lua
 To quickly grasp the basics of Lua, [this tutorial](https://tylerneylon.com/a/learn-lua/) serves as an excellent introduction, if you already know programming.  
