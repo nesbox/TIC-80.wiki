@@ -1,7 +1,7 @@
 On this page you will find various tutorials by the community for TIC-80.  
 If you have written a tutorial you'd like to share, please add it to the list below.
 
-If you have specific questions, you can find assistance on the [discord](https://discord.gg/HwZDw7n4dN), which is an active community, or on [itch.io](https://nesbox.itch.io/tic80/community) and [github](https://github.com/nesbox/TIC-80/discussions).
+If you have specific questions, you can find assistance on the [discord](https://discord.gg/HwZDw7n4dN), which is an active community, or on [telegram](https://t.me/tic80), [itch.io](https://nesbox.itch.io/tic80/community) and [github](https://github.com/nesbox/TIC-80/discussions).
 
 ## Beginners Tutorials
 | Tutorial | Language | Author | Screenshot |
