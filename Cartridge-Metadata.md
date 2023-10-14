@@ -54,7 +54,9 @@ You can use any of the other scripting languages that TIC-80 supports by adding 
 
 ### The `input` Tag
 
-To enable [mouse input](mouse) only (and disable gamepad/keyboard input) add the `-- input: mouse` tag.
+The `input` tag can be set to `gamepad` or `keyboard` to display the on-screen gamepad or keyboard on Android devices. To disable them use `mouse`.  
+If no `input` tag is set, both the gamepad and keyboard can be displayed on Android depending on the screen orientation.  
+Note that this tag does not affect the ability to use `mouse`, `btn` or `key` API, a code with `--input: mouse` but using `key` will work except for Android users relying on the on-screen keyboard.
 
 ### The `saveid` Tag
 
