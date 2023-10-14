@@ -59,6 +59,18 @@ SOFTWARE_RENDERING=false
 ```
 Switch from SDLGPU to SDL2 rendering which may be more stable but does not allow to use CRT effect. Linked to issue [#1566](https://github.com/nesbox/TIC-80/issues/1566).
 
+```lua
+GAMEPAD=
+{
+  TOUCH=
+  {
+    ALPHA=180,
+  },
+},
+
+```
+Sets the transparency of the gamepad buttons showing on screen on Android. The value can be [0,255], 0 is fully transparent and 255 is totally opaque.
+
 # Sprites and SFX
 You can also change TIC-80 sound effects and sprites like the cursor.
 
