@@ -1562,36 +1562,55 @@ end
 
 ![ttri_rotation_demo](https://github.com/nesbox/TIC-80/assets/26139286/f913f385-6ff0-438b-976f-b0862d218014)
 
+[Cart](https://tic80.com/play?cart=3513)
+
 ```lua
--- title: Rotating Square Sprite
--- author: Skeptim and ChatGPT
--- desc: Demonstrating rotation of a square sprite using two triangles
--- script: lua
+-- title:   Sprite Rotation
+-- author:  Skeptim with ChatGPT
+-- desc:    Sprite rotation along x,y,z axes.
+-- site:    https://tic80.com/dev?id=6947
+-- license: GNU General Public License v3.0 (GPL)
+-- version: 2.0
+-- script:  lua
+-- input:   gamepad
 
 local sin = math.sin
 local cos = math.cos
 
 -- Initialize variables
-local x, y, z = 120, 68, 0       -- Position
+local x, y, z = 120, 68, 0        -- Position
 local angx, angy, angz = 0, 0, 0  -- Rotation angles
-local u1, v1 = 8, 0               -- UV coordinates for corner 1, top left
-local u2, v2 = 24, 0              -- UV coordinates for corner 2, top right
-local u3, v3 = 24, 16              -- UV coordinates for corner 3, bottom right
-local u4, v4 = 8, 16              -- UV coordinates for corner 4, bottom left
-local scale = 4                   -- Scale factor
+-- UV coordinates for each corner
+local u1, v1 = 8, 0               -- Corner 1, top left
+local u2, v2 = 24, 0              -- Corner 2, top right
+local u3, v3 = 24, 16             -- Corner 3, bottom right
+local u4, v4 = 8, 16              -- Corner 4, bottom left
+-- Rotation center: can be the center of the sprite or not
+local u0=(u1+u3)/2                -- U coordinate
+local v0=(v1+v3)/2                -- V coordinate
+-- Scale factor 
+local scale = 4
 
-local function square_sprite_rotation(x, y, z, angx, angy, angz, chromakey, scale, u1, v1, u2, v2, u3, v3, u4, v4)
+local function sprite_rotation(x, y, z, angx, angy, angz, u1, v1, u2, v2, u3, v3, u4, v4, scale, chromakey, u0, v0)
+    
+    local z_offset=300 -- to avoid negative z values
     
     -- Calculate rotation matrices
     local sinX, cosX = sin(angx), cos(angx)
     local sinY, cosY = sin(angy), cos(angy)
     local sinZ, cosZ = sin(angz), cos(angz)
     
+    -- Center of the sprite
+    if not u0 or not v0 then
+      u0=(u1+u3)/2
+      v0=(v1+v3)/2
+    end
+
     -- Define the vertices of the first triangle
     local vertices1 = {
-        { x = -8 * scale, y = -8 * scale, z = 0 },
-        { x = 8 * scale, y = -8 * scale, z = 0 },
-        { x = -8 * scale, y = 8 * scale, z = 0 }
+        { x = (u1-u0) * scale, y = (v1-v0) * scale, z = 0 },
+        { x = (u2-u0) * scale, y = (v2-v0) * scale, z = 0 },
+        { x = (u4-u0) * scale, y = (v4-v0) * scale, z = 0 }
     }
     
     -- Apply rotation matrices to the vertices of the first triangle
@@ -1613,14 +1632,14 @@ local function square_sprite_rotation(x, y, z, angx, angy, angz, chromakey, scal
         newY = x * sinZ + y * cosZ
         x, y = newX, newY
         
-        vertex.x, vertex.y, vertex.z = x, y, z
+        vertex.x, vertex.y, vertex.z = x, y, z+z_offset
     end
-    
-    -- Define the vertices of the second triangle (symmetric to the first triangle)
+
+    -- Define the vertices of the first triangle
     local vertices2 = {
-        { x = 8 * scale, y = -8 * scale, z = 0 },
-        { x = -8 * scale, y = 8 * scale, z = 0 },
-        { x = 8 * scale, y = 8 * scale, z = 0 }
+        { x = (u2-u0) * scale, y = (v2-v0) * scale, z = 0 },
+        { x = (u4-u0) * scale, y = (v4-v0) * scale, z = 0 },
+        { x = (u3-u0) * scale, y = (v3-v0) * scale, z = 0 }
     }
     
     -- Apply rotation matrices to the vertices of the second triangle
@@ -1642,10 +1661,10 @@ local function square_sprite_rotation(x, y, z, angx, angy, angz, chromakey, scal
         newY = x * sinZ + y * cosZ
         x, y = newX, newY
         
-        vertex.x, vertex.y, vertex.z = x, y, z
+        vertex.x, vertex.y, vertex.z = x, y, z+z_offset
     end
     
-    -- Draw the rotated triangles to form a square sprite using ttri
+    -- Draw the rotated triangles to form a sprite using ttri
     local v1_1, v2_1, v3_1 = vertices1[1], vertices1[2], vertices1[3]
     local v1_2, v2_2, v3_2 = vertices2[1], vertices2[2], vertices2[3]
     
@@ -1657,7 +1676,7 @@ local function square_sprite_rotation(x, y, z, angx, angy, angz, chromakey, scal
         u1, v1,
         u2, v2,
         u4, v4,
-        0, 14,
+        0, chromakey,
         v1_1.z, v2_1.z, v3_1.z
     )
     
@@ -1669,19 +1688,19 @@ local function square_sprite_rotation(x, y, z, angx, angy, angz, chromakey, scal
         u2, v2,
         u4, v4,
         u3, v3,
-        0, 14,
+        0, chromakey,
         v1_2.z, v2_2.z, v3_2.z
     )
 end
 
 function TIC()
     cls(1)
-    square_sprite_rotation(x, y, z, angx, angy, angz, 14, scale, u1, v1, u2, v2, u3, v3, u4, v4)
+    sprite_rotation(x, y, z, angx, angy, angz, u1, v1, u2, v2, u3, v3, u4, v4, scale, 14, u0, v0)
     
     -- Update rotation angles based on input
     if btn(0) then angx = angx + 0.1 end
     if btn(1) then angy = angy + 0.1 end
     if btn(2) then angz = angz + 0.1 end
-    if btn(3) then scale = scale + 0.1 end
+    if btn(3) then u0 = u0 + 0.2 end
 end
 ```
