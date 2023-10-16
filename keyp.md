@@ -14,7 +14,7 @@
 This function returns `true` if the given key is pressed but wasn't pressed in the previous frame. If no keycode is specified, it will return `true` if any key is pressed but wasn't in the previous frame. Refer to [btnp](btnp) for an explanation of the optional **hold** and **period** parameters.
 
 ## Input Tag
-Set the [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata#the-input-tag) `input` tag to `keyboard` to display the on-screen keyboard on Android devices.
+Set the [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata#the-input-tag) `input` tag to `keyboard` to display only the on-screen keyboard on Android devices and hide the gamepad.
 
 ## Example
 
