@@ -15,6 +15,9 @@ This function returns the mouse coordinates, a boolean value for the state of ea
 
 - [Mouse data in RAM](RAM#mouse)
 
+## Input Tag
+Set the [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata#the-input-tag) `input` tag to `mouse` if you do not use [btn](https://github.com/nesbox/TIC-80/wiki/btn)/[btnp](https://github.com/nesbox/TIC-80/wiki/btnp) or [key](https://github.com/nesbox/TIC-80/wiki/key)/[keyp](https://github.com/nesbox/TIC-80/wiki/keyp) to hide the on-screen gamepad and keyboard on Android devices.
+
 ## Example
 
 ![mouse_example1](https://github.com/nesbox/TIC-80/assets/26139286/c997c8d4-9969-48d1-8063-7ec355fe9b99)
