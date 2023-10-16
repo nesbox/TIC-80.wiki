@@ -12,7 +12,7 @@
 This function allows you to read the status of TIC's controller buttons. It returns `true` if the button with the supplied **id** is currently in the pressed state and remains `true` for as long as the button is held down. To see if a button was _just_ pressed, use [btnp](btnp) instead.
 
 ## Input Tag
-Set the [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata#the-input-tag) `input` tag to `gamepad` to display the on-screen gamepad on Android devices.
+Set the [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata#the-input-tag) `input` tag to `gamepad` to display only the on-screen gamepad on Android devices and hide the keyboard.
 
 ## Example
 
