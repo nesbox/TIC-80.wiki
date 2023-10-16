@@ -60,3 +60,6 @@
 
 ## Description
 The function returns *true* if the key denoted by *keycode* is pressed otherwise it returns **false**.
+
+## Input Tag
+Set the [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata#the-input-tag) `input` tag to `keyboard` to display the on-screen keyboard on Android devices.
