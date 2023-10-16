@@ -54,8 +54,7 @@ You can use any of the other scripting languages that TIC-80 supports by adding 
 
 ### The `input` Tag
 
-The `input` tag can be set to `gamepad` or `keyboard` to display the on-screen gamepad or keyboard on Android devices. To disable them use `mouse`.  
-If no `input` tag is set, both the gamepad and keyboard can be displayed on Android depending on the screen orientation.  
+The `input` tag can be set to `gamepad` or `keyboard` to display only the on-screen gamepad or keyboard on Android devices. To disable them use `mouse`. If no `input` tag is set, both the gamepad and keyboard can be displayed on Android depending on the screen orientation.  
 Note that this tag does not affect the ability to use [mouse](https://github.com/nesbox/TIC-80/wiki/mouse), [btn](https://github.com/nesbox/TIC-80/wiki/btn) or [key](https://github.com/nesbox/TIC-80/wiki/key) functions, a code with `--input: mouse` but using [key](https://github.com/nesbox/TIC-80/wiki/key) will work except for Android users relying on the on-screen keyboard.
 
 ### The `saveid` Tag
