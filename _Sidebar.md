@@ -2,12 +2,12 @@
 
 **Platform**
 
-> [RAM](RAM)&nbsp;&
-  [VRAM](RAM)&nbsp;|
- [Display](display)&nbsp;|
- [Palettes](palette)&nbsp;|
- [Bits per Pixel (BPP)](Bits-Per-Pixel) &nbsp;|
- [`.tic` Format](.tic-File-Format)&nbsp;|
+> [RAM](https://github.com/nesbox/TIC-80/wiki/RAM)&nbsp;&
+  [VRAM](https://github.com/nesbox/TIC-80/wiki/RAM)&nbsp;|
+ [Display](https://github.com/nesbox/TIC-80/wiki/display)&nbsp;|
+ [Palettes](https://github.com/nesbox/TIC-80/wiki/palette)&nbsp;|
+ [Bits per Pixel (BPP)](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel) &nbsp;|
+ [`.tic` Format](https://github.com/nesbox/TIC-80/wiki/.tic-File-Format)&nbsp;|
  [Configuration File](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge)&nbsp;|
  [Menu](https://github.com/nesbox/TIC-80/wiki/TIC%E2%80%9080-Menu)&nbsp;|
  [Supported Languages](https://github.com/nesbox/TIC-80/wiki/Supported-Languages)
@@ -16,26 +16,26 @@
 
 **API**
 
-> [Callbacks](API#callbacks)&nbsp;|
- [Drawing](API#drawing)&nbsp;|
- [Input](API#input)&nbsp;|
- [Sound](API#sound)&nbsp;|
- [Memory](API#memory)&nbsp;|
- [Utility](API#utilities)&nbsp;| [System](API#system)
+> [Callbacks](https://github.com/nesbox/TIC-80/wiki/API#callbacks)&nbsp;|
+ [Drawing](https://github.com/nesbox/TIC-80/wiki/API#drawing)&nbsp;|
+ [Input](https://github.com/nesbox/TIC-80/wiki/API#input)&nbsp;|
+ [Sound](https://github.com/nesbox/TIC-80/wiki/API#sound)&nbsp;|
+ [Memory](https://github.com/nesbox/TIC-80/wiki/API#memory)&nbsp;|
+ [Utility](https://github.com/nesbox/TIC-80/wiki/API#utilities)&nbsp;| [System](API#system)
 
 * [Metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata)
 
 **Built-in Editors**
 
-> [Console](Console)&nbsp;|
-[Code](Code-Editor)&nbsp;|
-[Sprites](Sprite-editor)&nbsp;|
+> [Console](https://github.com/nesbox/TIC-80/wiki/Console)&nbsp;|
+[Code](https://github.com/nesbox/TIC-80/wiki/Code-Editor)&nbsp;|
+[Sprites](https://github.com/nesbox/TIC-80/wiki/Sprite-editor)&nbsp;|
 [Maps](https://github.com/nesbox/TIC-80/wiki/Map-Editor)&nbsp;|
-[SFX](SFX-editor)&nbsp;|
-[Music](Music-editor)
+[SFX](https://github.com/nesbox/TIC-80/wiki/SFX-editor)&nbsp;|
+[Music](https://github.com/nesbox/TIC-80/wiki/Music-editor)
 
-* [Hotkeys](Hotkeys)
-* [Command Line Arguments](Command-line-arguments)
+* [Hotkeys](https://github.com/nesbox/TIC-80/wiki/Hotkeys)
+* [Command Line Arguments](https://github.com/nesbox/TIC-80/wiki/Command-line-arguments)
 
 
 Other
