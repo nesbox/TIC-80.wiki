@@ -4,7 +4,7 @@ It is necessary for your cart to have a cover image before being uploaded to the
 
 # Add a cover image
 ## From the game
-Run the game, press F7 to take a screenshot which will be your cover image, and then save.
+Run the game, press F7 to take a screenshot which will be your cover image, and then save.  
 On mobile you might need to change the [input tag](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata#the-input-tag) to display the keyboard.
 
 ## From an external image
