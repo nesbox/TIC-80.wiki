@@ -79,9 +79,11 @@ You can also change TIC-80 sound effects and sprites like the cursor.
 Note: To change a game specific cursor use [poke](https://github.com/nesbox/TIC-80/wiki/poke#examples) in your code instead.
 
 #### Custom Tab Character
-If you are using indentation-sensitive languages like python, you might want the tab and space characters to be different. You can do so by modifying sprite #265 of the configuration file.
+If you are using indentation-sensitive languages like python, you might want the tab and space characters to be different. You can do so by modifying sprite #265 (or #393 for small font) of the configuration file.
 
 ![custom_tab](https://github.com/nesbox/TIC-80/assets/26139286/e5c51cf3-a3ad-445d-86da-3a8590a96176)
+
+NOTE that it will change how tabs appear everywhere, not only in the code editor.
 
 # Updating TIC-80
 When TIC-80 is updated to a new version, the configuration file is reset as it can be updated too.
