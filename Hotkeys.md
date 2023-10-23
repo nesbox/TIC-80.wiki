@@ -126,8 +126,10 @@ Keybind modes bring some of the most commonly used key bindings from Emacs or VI
 [Emacs](https://www.gnu.org/software/emacs/) is a very powerful code editor, which boast good productivity through a large set of keyboard bindings (among other things). Here is a list of the bindings that are supported:
 | Key Binding | Functionality |
 |-------------|---------------|
-| ctl-a       | Begining of line |
+| ctl-a       | Beginning of line |
 | ctl-e       | End of line |
+| alt-<       | Beginning of document |
+| alt->       | End of document |
 | ctl-n       | Next line |
 | ctl-p       | Previous line |
 | ctl-f       | Forward char |
@@ -142,7 +144,7 @@ Keybind modes bring some of the most commonly used key bindings from Emacs or VI
 | ctl-w       | Cut Selection |
 | alt-w       | Copy Selection |
 | ctl-y       | Paste |
-| ctl-/       | Undo |
+| ctl-/ or ctl-_ | Undo |
 | alt-/       | Redo (unconventional) |
 | alt-;       | Comment line |
 | ctl-space   | Toggle mark (keyboard driven selection) |
