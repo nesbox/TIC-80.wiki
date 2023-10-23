@@ -80,10 +80,9 @@ See also:
 |Dark Grey  |15   |333C57|
 
 
-
-Or in a form that can be pasted using the advanced mode of the sprite editor with the icon on top-right of the palette:
-`1a1c2c5d275db13e53ef7d57ffcd75a7f07038b76425717929366f3b5dc941a6f673eff7f4f4f494b0c2566c86333c57`
-
+Or in a form that can be pasted in the palette editor:
+`1a1c2c5d275db13e53ef7d57ffcd75a7f07038b76425717929366f3b5dc941a6f673eff7f4f4f494b0c2566c86333c57`  
+The palette editor is accessible in the advanced mode of the sprite editor, with the icon on the right of the palette. The paste icon is on the right of the palette editor.
 
 ### DB16
 
