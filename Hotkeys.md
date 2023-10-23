@@ -42,6 +42,8 @@ RIGHT CLICK             Drag.
 CTRL+TAB                Indent line.
 CTRL+SHIFT+TAB          Unindent line.
 CTRL+/                  Comment/Uncomment line.
+SCROLL                  Vertical scrolling.
+SHIFT+SCROLL            Horizontal scrolling.
 ```
 ### Sprite Editor
 ```
