@@ -58,6 +58,8 @@ Hello World
 ```
 
 ## Importing Images
+Put your file to import in the `TIC-80/` folder and not the folder where your exe file is. Find the `TIC-80` folder by typing `folder` in the console.
+
 While importing images, colors are merged to the closest color of the palette.  
 For example, with default palette, this image:  
 
