@@ -87,4 +87,4 @@ NOTE that it will change how tabs appear everywhere, not only in the code editor
 
 # Updating TIC-80
 When TIC-80 is updated to a new version, the configuration file is reset as it can be updated too.
-In order to keep your previous configuration, you need to copy-paste your previous configuration file to the new version. The files are in the .local folder of the tic80 folder that you can access by typing `folder` in the console.
+In order to keep your previous configuration, you need to copy-paste your previous configuration file to the new version. The files are in the .local folder of the tic80 folder that you can access by typing `folder` in the console. .local is an hidden folder, ways to access hidden folders depends on your operating system.
