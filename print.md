@@ -2,7 +2,7 @@
 
 ## Parameters
 * **text** : any string to be printed to the screen
-* **x, y** : [coordinates](coordinate) for printing the text
+* **x, y** : [coordinates](Display#coordinate-system) for printing the text
 * **color** : the [color](Palette) to use to draw the text to the screen
 * **fixed** : a flag indicating whether fixed width printing is required
 * **scale** : font scaling
