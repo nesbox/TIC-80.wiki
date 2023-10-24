@@ -72,7 +72,7 @@ end
 ```
 
 ### Extended print function
-Extended print function that automatically goes to line, align text in various ways and much more. See the demo [cart](https://tic80.com/play?cart=3600).
+Extended print function that automatically goes to line, align text in various ways and much more. See the demo [cart](https://tic80.com/play?cart=3600) and the [documentation](https://github.com/nesbox/TIC-80/wiki/Extended-Print-Function).
 
 ![extended_print_v2](https://github.com/nesbox/TIC-80/assets/26139286/6782697f-8000-4fbe-86c0-1e07f8a69397)
 
