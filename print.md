@@ -83,21 +83,39 @@ You can directly copy-paste this in your code to use it:
 -------------------
 --EXTENDED PRINT
 -------------------
---Usage:
--- eprint(text,x,align_x,y,align_y,color,fixed,scale,smallfont,offset,interline,allow_smallfont,shadow_col)
--- return -> text_width,text_height
--- x and y can be:
-  -- an integer: it will align from this position
-  -- a table with two values: it will limit the text between these two positions, going to line if it is too long or switching to smallfont if `allow_smallfont` is true
-  -- an empty table: it will limit the text to stay on screen, going to line if it is too long or switching to smallfont if `allow_smallfont` is true
--- align_x and align_y can be:
-  -- `-1` to align to the left/top
-  -- `0` to center
-  -- `1` to align to the right/bottom
--- offset: space between the border of the frame or screen and the text. Not used when aligned on a point. Default value: 0.
--- interline: vertical space between two lines. Default value 2*scale.
--- allow_smallfont: if true it will switch to smallfont when the text does not fit horizontally or vertically. Default value: false.
--- shadow_col: add shadow if it is set to a number corresponding to the shadow color. Set to false to not have shadow. Default value: false.
+--[[
+  _   _   _           _     ___    ___ ___  _       
+ | \ / \ /  | | |\/| |_ |\ | |  /\  |   |  / \ |\ | 
+ |_/ \_/ \_ |_| |  | |_ | \| | /--\ |  _|_ \_/ | \| 
+
+`eprint(text, [x=0], [align_x=-1], [y=0], [align_y=-1], [color=15], [fixed=false], [scale=1], [smallfont=false], [offset=0], [interline=1*scale], [allow_smallfont=false], [shadow_col=false]) -> text_width, text_height`
+
+## Parameters
+- x, y: [Coordinates](https://github.com/nesbox/TIC-80/wiki/Display#coordinate-system) for printing the text.
+They can be:
+  - Integer: it will align from this position.
+  - Table with two values: it will limit the text between these two positions, going to line if it is too long or switching to smallfont if `allow_smallfont` is true.
+  - Empty table: it will limit the text to stay on screen, going to line if it is too long or switching to smallfont if `allow_smallfont` is true.
+- align_x, align_y: Determine how the text is aligned vertically and horizontally.
+They can take the values:
+  - `-1` to align to the left/top.
+  - `0` to center.
+  - `1` to align to the right/bottom.
+- color: The [color](Palette) to use to draw the text to the screen.
+- fixed: A flag indicating whether fixed width printing is required.
+- scale: Font scaling.
+- smallfont: Use small font if true.
+- offset: Space between the border of the frame or screen and the text. Not used when aligned on a point.
+- interline: Vertical space between two lines.
+- allow_smallfont: If `true` it will switch to small font when the text does not fit horizontally or vertically.
+- shadow_col: Add shadow with the color `shadow_col`. Set to false to not have shadow.
+
+## Returns
+- text_width: returns the width of the text in pixels.
+- text_height: returns the height of the text in pixels.
+
+--]]
+
 
 char_height=6
 
@@ -214,21 +232,13 @@ function get_pos(pos,align,size)
  return pos
 end
 
---eprint(text,x,align_x,y,align_y,color,fixed,scale,smallfont,offset,interline,allow_smallfont,shadow_col)
--- return -> text_width,text_height
---x and y can be:
-  --an integer: it will align from this position
-  --a table with two values: it will limit the text between these two positions, going to line if it is too long or switching to smallfont if `allow_smallfont` is true
-  --an empty table: it will limit the text to stay on screen, going to line if it is too long or switching to smallfont if `allow_smallfont` is true
---align_x and align_y can be:
-  --`-1` to align to the left/top
-  --`0` to center
-  --`1` to align to the right/bottom
---offset: space between the border of the frame or screen and the text. Not used when aligned on a point. Default value: 0.
---interline: vertical space between two lines. Default value 2*scale.
---allow_smallfont: if true it will switch to smallfont when the text does not fit horizontally or vertically. Default value: false.
---shadow_col: add shadow if it is set to a number corresponding to the shadow color. Set to false to not have shadow. Default value: false.
+--See documentation line 15.
+--eprint(text, [x=0], [align_x=-1], [y=0], [align_y=-1], [color=15], [fixed=false], [scale=1], [smallfont=false], [offset=0], [interline=1*scale], [allow_smallfont=false], [shadow_col=false]) -> text_width, text_height
 function eprint(text,x,align_x,y,align_y,color,fixed,scale,smallfont,offset,interline,allow_smallfont,shadow_col)
+ x=x or 0
+ align_x=align_x or -1
+ y=y or 0
+ align_y=align_y or -1
  color=color or 15
  fixed=fixed or false
  scale=scale or 1
@@ -302,8 +312,12 @@ function eprint(text,x,align_x,y,align_y,color,fixed,scale,smallfont,offset,inte
  end
  local text_height=#l_widths*l_height+(#l_widths-1)*interline
  return text_width,text_height
-
 end
+
+
+--------------------------
+--END OF EXTENDED PRINT
+--------------------------
 ```
 
 ### Demo Scale
