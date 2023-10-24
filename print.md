@@ -18,7 +18,9 @@ This will simply print text to the screen using the font defined in config. When
 * To print to the console, check out [trace](trace).
 
 
-## Example 1
+## Examples
+
+### Centred Text
 
 ![Example 1](https://i.imgur.com/FBEiXYY.png)
 
@@ -44,7 +46,7 @@ function printc(s,x,y,c)
     print(s,x-(w/2),y,c or 15)
 end
 ```
-## Example 2
+### Fixed Width
 
 ![Example 2](https://i.imgur.com/lR279OS.png?2)
 
@@ -69,35 +71,242 @@ function TIC()
 end
 ```
 
-## Example 3
+### Extended print function
+Extended print function that automatically goes to line, align text in various ways and much more. See the demo [cart](https://tic80.com/play?cart=3600).
 
-![Example 3](https://imgur.com/StAx2jX.gif)
+![extended_print_v2](https://github.com/nesbox/TIC-80/assets/26139286/6782697f-8000-4fbe-86c0-1e07f8a69397)
 
-``` lua
--- title:  print demo
--- author: Filippo
--- desc:   print matrix
--- script: lua
--- input:  gamepad
--- pal:00000000ff0000e50000cc0000b200009900007f00006600004c00003300001900000000b2ffb2ccffcce5ffe5ffffff
+You can directly copy-paste this in your code to use it:
 
-msg="FNORD                      "
-t=0
-function TIC()
- cls()
- c=1
- for x=0,29 do
-  for y=0,16 do
-   c=(c+1)%#msg
-   l=(c-math.floor(t))%#msg
-   print(msg:sub(l,l),x*8,y*8,y%12)
+```lua
+
+-------------------
+--EXTENDED PRINT
+-------------------
+--Usage:
+-- eprint(text,x,align_x,y,align_y,color,fixed,scale,smallfont,offset,interline,allow_smallfont,shadow_col)
+-- return -> text_width,text_height
+-- x and y can be:
+  -- an integer: it will align from this position
+  -- a table with two values: it will limit the text between these two positions, going to line if it is too long or switching to smallfont if `allow_smallfont` is true
+  -- an empty table: it will limit the text to stay on screen, going to line if it is too long or switching to smallfont if `allow_smallfont` is true
+-- align_x and align_y can be:
+  -- `-1` to align to the left/top
+  -- `0` to center
+  -- `1` to align to the right/bottom
+-- offset: space between the border of the frame or screen and the text. Not used when aligned on a point. Default value: 0.
+-- interline: vertical space between two lines. Default value 2*scale.
+-- allow_smallfont: if true it will switch to smallfont when the text does not fit horizontally or vertically. Default value: false.
+-- shadow_col: add shadow if it is set to a number corresponding to the shadow color. Set to false to not have shadow. Default value: false.
+
+char_height=6
+
+--return a table of the position of each space. It also marks the end of the string as a space.
+function get_spaces(text)
+ local spaces={}
+ for char_id=1,#text,1 do
+  if text:sub(char_id,char_id)==" " then --look for spaces
+   table.insert(spaces,char_id)
   end
  end
- t=t+0.15
+ if text~='' then
+  table.insert(spaces,#text+1) --mark end of line as a space
+ end
+ return spaces
+end
+
+--get the width of the text
+function get_text_width(text,fixed,scale,smallfont,shadow)
+ fixed=fixed or false
+ scale=scale or 1
+ smallfont=smallfont or false
+ shadow=shadow or false
+ local text_width=print(text,10000,-10000,15,fixed,scale,smallfont)
+ if shadow then
+  text_width=text_width+scale
+ end 
+ return text_width
+end
+
+--As print does not output the height, I split newline with \n myself. It also allows to set the interline spacing.
+function split_newline(text)
+ local split_string={}
+ while string.match(text,'\n') do
+  local newline_id=string.find(text,'\n')
+  table.insert(split_string,text:sub(1,newline_id-1).." ")
+  text=text:sub(newline_id+1,#text)
+ end
+ table.insert(split_string,text)
+ return split_string
+end
+
+--split text to fit in `width_max`
+function split_text(text,width_max,fixed,scale,smallfont,shadow)
+ local split_txt={}
+ local l_widths={}
+
+ local split_txt_nl=split_newline(text)
+
+ for l_id=1,#split_txt_nl,1 do
+  local txt_line=split_txt_nl[l_id]
+  local spaces=get_spaces(txt_line)
+  while #spaces>0 do
+   for ii=#spaces,1,-1 do
+    local line_=txt_line:sub(1,spaces[ii]-1)
+    local l_width=get_text_width(line_,fixed,scale,smallfont,shadow)
+    if l_width<=width_max or ii==1 then
+     table.insert(split_txt,line_)
+     table.insert(l_widths,l_width)
+     txt_line=txt_line:sub(spaces[ii]+1,#txt_line)
+     spaces=get_spaces(txt_line)
+     break
+    end
+   end
+  end
+ end
+ return split_txt,l_widths
+end
+
+--return true if one of the lines is longer than `max_width`
+function too_wide(l_widths,max_width)
+ for ii=1,#l_widths,1 do
+  if l_widths[ii]>max_width then
+   return true
+  end
+ end
+ return false
+end
+
+--Get position used to print
+function get_pos(pos,align,size)
+ --Get reference position that will be used to get print position
+ local ref_pos=0
+ if type(pos)=='table' then
+  if #pos==0 then --if empty table we align on screen
+   trace("Error: #pos should be >0 as offset should be included before using get_pos.")
+   return nil
+ 
+  elseif #pos==1 then --if table of one value we change that to a number
+   ref_pos=pos[1]
+ 
+  elseif #pos==2 then
+   if align==-1 then
+    ref_pos=pos[1]
+   elseif align==0 then
+    ref_pos=(pos[1]+pos[2])/2
+   elseif align==1 then
+    ref_pos=pos[2]
+   end
+  end
+ else
+  ref_pos=pos
+ end
+
+ --Get position that will be used in the print
+ local pos=0
+ if align==-1 then --left/up align x/y
+  pos=ref_pos
+ elseif align==0 then --center x/y
+  pos=ref_pos-math.floor(size/2)
+ elseif align==1 then --right/low align x/y
+  pos=ref_pos-size
+ end
+ return pos
+end
+
+--eprint(text,x,align_x,y,align_y,color,fixed,scale,smallfont,offset,interline,allow_smallfont,shadow_col)
+-- return -> text_width,text_height
+--x and y can be:
+  --an integer: it will align from this position
+  --a table with two values: it will limit the text between these two positions, going to line if it is too long or switching to smallfont if `allow_smallfont` is true
+  --an empty table: it will limit the text to stay on screen, going to line if it is too long or switching to smallfont if `allow_smallfont` is true
+--align_x and align_y can be:
+  --`-1` to align to the left/top
+  --`0` to center
+  --`1` to align to the right/bottom
+--offset: space between the border of the frame or screen and the text. Not used when aligned on a point. Default value: 0.
+--interline: vertical space between two lines. Default value 2*scale.
+--allow_smallfont: if true it will switch to smallfont when the text does not fit horizontally or vertically. Default value: false.
+--shadow_col: add shadow if it is set to a number corresponding to the shadow color. Set to false to not have shadow. Default value: false.
+function eprint(text,x,align_x,y,align_y,color,fixed,scale,smallfont,offset,interline,allow_smallfont,shadow_col)
+ color=color or 15
+ fixed=fixed or false
+ scale=scale or 1
+ scale=math.floor(scale)
+ smallfont=smallfont or false
+ offset=offset or 0
+ interline=interline or 1*scale
+ allow_smallfont=allow_smallfont or false
+ shadow_col=shadow_col or false
+ --Align on screen becomes align on frame with the size of the screen
+ if type(x)=='table' then
+  if #x==0 then
+   x={offset,240-offset}
+  elseif #x==2 then
+   x={x[1]+offset,x[2]-offset}
+  end
+ end
+ if type(y)=='table' then
+  if #y==0 then
+   y={offset,136-offset}
+  elseif #y==2 then
+   y={y[1]+offset,y[2]-offset}
+  end
+ end
+ 
+ local l_widths={}
+ local l_height=math.floor(char_height*scale)
+ if shadow_col then
+  l_height=l_height+scale
+ end
+ --Align on frame (or screen): split text
+ if type(x)=='table' and #x==2 then
+  local splitted_text={}
+  splitted_text,l_widths=split_text(text,x[2]-x[1],fixed,scale,smallfont,shadow_col)
+  if not smallfont and allow_smallfont and (too_wide(l_widths,x[2]-x[1]) or (type(y)=='table' and #y==2 and (#splitted_text*(l_height+interline)-interline>y[2]-y[1]))) then
+   smallfont=true
+   splitted_text,l_widths=split_text(text,x[2]-x[1],fixed,scale,smallfont,shadow_col)
+  end
+  text=splitted_text
+ end
+
+ --Aligned on point:
+ if type(text)=="string" then
+  local width=get_text_width(text,fixed,scale,smallfont,shadow)
+  x=get_pos(x,align_x,width)
+  y=get_pos(y,align_y,l_height)
+  if shadow_col then
+   print(text,x-scale,y+scale,shadow_col,fixed,scale,smallfont)
+  end
+  print(text,x,y,color,fixed,scale,smallfont)
+  
+ --Aligned on frame (or screen):
+ elseif type(text)=="table" then --if text is splitted in lines
+  local y_high=get_pos(y,align_y,(l_height+interline)*#text-interline)
+  for line_=1,#text,1 do
+   local x_line=get_pos(x,align_x,l_widths[line_])
+   local y_line=y_high+(line_-1)*(l_height+interline)
+   if shadow_col then
+    print(text[line_],x_line,y_line+scale,shadow_col,fixed,scale,smallfont)
+    print(text[line_],x_line+scale,y_line,color,fixed,scale,smallfont)
+   else
+    print(text[line_],x_line,y_line,color,fixed,scale,smallfont)
+   end
+  end
+ end
+
+ --Return width, height
+ local text_width=0
+ if #l_widths > 0 then
+  text_width=math.max(table.unpack(l_widths))
+ end
+ local text_height=#l_widths*l_height+(#l_widths-1)*interline
+ return text_width,text_height
+
 end
 ```
 
-## Example 4
+### Demo Scale
 
 ![Example 4](https://imgur.com/tu6CEbp.gif)
 
@@ -130,9 +339,3 @@ function TIC()
  t=t+1
 end
 ```
-## Extended print function
-[Extended print function](https://tic80.com/play?cart=2967) that automatically go to line, align text in various ways, allow to use special characters, etc.
-Translation tools and extended print are independent.
-
-![extended_print_demo](https://github.com/nesbox/TIC-80/assets/26139286/e94e96b6-2ae1-4764-84ba-5a63da5f9650)
-
