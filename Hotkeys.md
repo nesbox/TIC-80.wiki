@@ -34,16 +34,21 @@ All the F1-F5 hotkeys for editors work in the menu: ESC+F2, ESC+F3, ESC+F4, ESC+
 CTRL+F                  Find.
 CTRL+G                  Go to line.
 CTRL+P/N                Move to previous/next line.
+CTRL+D                  Duplicate current line.
+CTRL+J                  Newline.
+CTRL+K                  Delete end of line.
+CTRL+A                  Select all.
 CTRL+F1                 Bookmark current line.
 F1                      Move to next bookmark.
 CTRL+B                  Show bookmark list.
 CTRL+O                  Show code outline.
-RIGHT CLICK             Drag.
 CTRL+TAB                Indent line.
 CTRL+SHIFT+TAB          Unindent line.
 CTRL+/                  Comment/Uncomment line.
-SCROLL                  Vertical scrolling.
-SHIFT+SCROLL            Horizontal scrolling.
+RIGHT CLICK             Drag.
+SCROLL WHEEL            Vertical scrolling.
+SHIFT+SCROLL WHEEL      Horizontal scrolling.
+CTRL+L                  Center screen on cursor.
 ```
 ### Sprite Editor
 ```
