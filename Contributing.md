@@ -9,7 +9,8 @@ When you encounter a problem and you notice their already is an opened issue abo
 
 Read other [issues](https://github.com/nesbox/TIC-80/issues) and like the issues you feel are most important to the community or easiest to fix. That will help other contributors prioritize.  
 You can start with:
-- the issues on a specific suject like the code editor filtering by the "editor:code" label.
+- the issues reporting a bug, with the ["bug" label](https://github.com/nesbox/TIC-80/issues?q=is%3Aopen+is%3Aissue+label%3Abug).
+- the issues on a specific part of the project you think needs improvement, for example the [code editor](https://github.com/nesbox/TIC-80/issues?q=is%3Aopen+is%3Aissue+label%3A%22editor%3A+code%22).
 - the issues that already have at least one like ([Issues](https://github.com/nesbox/TIC-80/issues) → Sort → :+1: or :heart:).
 - the issues that are on the TODO list of the latest [project](https://github.com/nesbox/TIC-80/projects). Some can be pushed back with release.
 
@@ -26,7 +27,7 @@ Using the nightly builds you can also actively test the [latest modifications](h
 ## Contribute to the Wiki
 Review or improve our [wiki](https://github.com/nesbox/TIC-80/wiki).
 
-If you don't find what to do, here are some ideas:
+Here are suggestions on how to find what to improve:
 - Check that the additions of the [latest release](https://github.com/nesbox/TIC-80/releases) have been implemented to the wiki.
 - Improve the [Beginner's Tips](https://github.com/nesbox/TIC-80/wiki/Beginners'-Tips) page, especially if you are new to TIC-80 and/or programming.
 - Open an [issue](https://github.com/nesbox/TIC-80/issues) to ask for clarifications/improvement of a wiki page, explain what is not clear to you.
@@ -39,7 +40,7 @@ NOTE: To search for something on the wiki you need to select the "Wikis" filter 
 
 ![Capture d’écran du 2023-10-25 13-18-29](https://github.com/nesbox/TIC-80/assets/26139286/fc975754-882e-408c-b5bd-f9068698e528)
 
-More you contribute to the wiki easier it will be to find what to improve.
+More you contribute to the wiki, more ideas you will have to improve it.
 
 ## Help Others
 Help others with their code or questions about the project.
