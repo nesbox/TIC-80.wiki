@@ -45,6 +45,7 @@ Other
 * [Code Snippets](code-examples-and-snippets)
 * [Libraries](libraries)
 * [External Tools](tools)
+* [Contributing](https://github.com/nesbox/TIC-80/wiki/Contributing)
 * [Build Instructions &rarr;](https://github.com/nesbox/TIC-80#build-instructions)
 * [Changelog &rarr;](https://github.com/nesbox/TIC-80/releases)
 
