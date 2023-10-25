@@ -1,4 +1,4 @@
-This page is intended to provide many ideas for possible contributions to the TIC-80 project, whatever the level of expertise you have.
+This page is intended to provide many ideas for possible contributions to the TIC-80 project, whatever the time or the level of expertise you have.
 
 ## Content Curation
 This part is accessible to everyone, requires no investment and is already very useful since it is most often lacking.
@@ -20,7 +20,7 @@ Restrain from liking complex features that would make the project more difficult
 
 Report a bug or request a new feature on our [issues](https://github.com/nesbox/TIC-80/issues) page.
 
-If you don't need the Pro version, you can work with the [nightly builds](https://nightly.link/nesbox/TIC-80/workflows/build/main) in order to spot bugs before the next release. Update from time to time. Working on nightly builds on the long term is more effective than testing two weeks before the release.
+If you don't need the Pro version, you can work with the [nightly builds](https://nightly.link/nesbox/TIC-80/workflows/build/main) in order to spot bugs before the next release. Working on nightly builds on the long term is more effective than testing two weeks before the release and does not require time investment except regularly updating the version you use.
 
 Using the nightly builds you can also actively test the [latest modifications](https://github.com/nesbox/TIC-80/pulls?q=is%3Apr+is%3Aclosed) of the code, looking for bugs.
 
