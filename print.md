@@ -79,7 +79,7 @@ Extended print function that automatically goes to line, align text in various w
 You can directly copy-paste this in your code to use it:
 
 ```lua
-
+--MIT License
 -------------------
 --EXTENDED PRINT
 -------------------
