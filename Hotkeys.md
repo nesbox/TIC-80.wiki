@@ -34,11 +34,13 @@ All the F1-F5 hotkeys for editors work in the menu: ESC+F2, ESC+F3, ESC+F4, ESC+
 CTRL+F                  Find.
 CTRL+G                  Go to line.
 CTRL+P/N                Move to previous/next line.
-CTRL+LEFT / ALT+LEFT    Move to previous word.
-CTRL+RIGHT / ALT+RIGHT  Move to next word.
+ALT/CTRL+LEFT           Move to previous word.
+ALT/CTRL+RIGHT          Move to next word.
+ALT/CTRL+BACKSPACE      Delete previous word.
+ALT/CTRL+DELETE         Delete next word.
+CTRL+K                  Delete end of line.
 CTRL+D                  Duplicate current line.
 CTRL+J                  Newline.
-CTRL+K                  Delete end of line.
 CTRL+A                  Select all.
 CTRL+F1                 Bookmark current line.
 F1                      Move to next bookmark.
