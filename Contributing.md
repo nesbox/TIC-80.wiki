@@ -3,7 +3,7 @@ This page is intended to provide many ideas for possible contributions to the TI
 ## Content Curation
 This part is accessible to everyone, requires no investment and is already very useful since it is most often lacking.
 
-Test and like carts on the [official website](tic80.com) to showcase the ones that will appeal most to the community.
+Test and like carts on the [official website](tic80.com) to showcase the ones that will appeal most to the community. A cart needs two likes to appear on the home page.
 
 When you encounter a problem and you notice their already is an opened issue about it, always like the issue!
 
