@@ -1,6 +1,6 @@
 ![extended_print_v2](https://github.com/nesbox/TIC-80/assets/26139286/6782697f-8000-4fbe-86c0-1e07f8a69397)
 
-This function is **not** part of the [API](API).
+This function is **not** part of the [API](API). See the [cart](https://tic80.com/play?cart=3600) for a demonstration.
 
 `eprint(text, [x=0], [align_x=-1], [y=0], [align_y=-1], [color=15], [fixed=false], [scale=1], [smallfont=false], [offset=0], [interline=1*scale], [allow_smallfont=false], [shadow_col=false]) -> text_width, text_height`
 
