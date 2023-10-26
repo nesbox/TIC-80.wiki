@@ -83,6 +83,8 @@ You can start by learning about [print](https://github.com/nesbox/TIC-80/wiki/pr
 
 If you struggle to find something on the wiki use github search bar with "Wikis" filter.
 
+![Capture d’écran du 2023-10-25 13-18-29](https://github.com/nesbox/TIC-80/assets/26139286/fc975754-882e-408c-b5bd-f9068698e528)
+
 ### Questions
 If you have specific questions, you can find assistance on the [discord](https://discord.gg/HwZDw7n4dN), which is an active community, or on [telegram](https://t.me/tic80), [itch.io](https://nesbox.itch.io/tic80/community) and [github](https://github.com/nesbox/TIC-80/discussions).
 
