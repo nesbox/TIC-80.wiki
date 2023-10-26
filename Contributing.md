@@ -29,7 +29,7 @@ Review or improve our [wiki](https://github.com/nesbox/TIC-80/wiki).
 
 Here are suggestions on how to find what to improve:
 - Check that the additions of the [latest release](https://github.com/nesbox/TIC-80/releases) have been implemented to the wiki.
-- Improve the [Beginner's Tips](https://github.com/nesbox/TIC-80/wiki/Beginners'-Tips) page, especially if you are new to TIC-80 and/or programming.
+- Improve the [Beginner's Tips](https://github.com/nesbox/TIC-80/wiki/Beginners'-Tips) page, especially if you are new to TIC-80.
 - Open an [issue](https://github.com/nesbox/TIC-80/issues) to ask for clarifications/improvement of a wiki page, explain what is not clear to you.
 - Take a look at questions from the community on [discord](https://discord.gg/HwZDw7n4dN), [telegram](https://t.me/tic80) or elsewhere and improve the wiki to have them answered.
 - Write a [tutorial](https://github.com/nesbox/TIC-80/wiki/tutorials) or add a tutorial you've found. In particular, you can add [non-English tutorials](https://github.com/nesbox/TIC-80/wiki/Tutorials#non-english-tutorials) if you speak other languages.
