@@ -48,7 +48,6 @@ These tutorials are designed to teach programming with TIC-80 and therefore do n
 | [How to make Text Box](https://github.com/nesbox/TIC-80/wiki/How-to-make-Text-box) | **Lua** | [@ATS_xp](https://mobile.twitter.com/ATS_xp) | <img src="https://raw.githubusercontent.com/ATSxp/My_games_in_TIC-80/main/ImagesWiki/video3.gif" width="300"> |
 | [Splitting a TIC 80 project into multiple files](https://github.com/nesbox/TIC-80/wiki/Splitting-a-TIC-80-project-into-multiple-files) | - | [Borb](https://www.twitter.com/borbware) |
 | [How to make Scene Manager](https://github.com/ATSxp/My_games_in_TIC-80/wiki/Managing-Scenes)| **Lua** | [@ATS_xp](https://mobile.twitter.com/ATS_xp) |<img src = "https://user-images.githubusercontent.com/92697714/159183836-b9154a91-cc22-4408-b510-9c79f8d72c0d.gif" width = "300">|
-| [Console program example](https://github.com/nesbox/TIC-80/wiki/Console-program-example) | Lua | @dcaillia |  |
 
 ## Full Games Tutorials
 | Tutorial | Language | Author | Screenshot |
