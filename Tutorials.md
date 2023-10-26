@@ -6,7 +6,7 @@ If you have specific questions, you can find assistance on the [discord](https:/
 ## Beginners Tutorials
 
 ### Introductions
-These tutorials are short introduction to TIC-80, coding and game programming.
+These tutorials are short introductions to TIC-80, coding and game programming.
 
 | Tutorial | Language | Author | Screenshot |
 |:---:|:---:|:---:|:---:|
