@@ -27,8 +27,8 @@ These tutorials are designed to teach programming with TIC-80 and therefore do n
 ## Mechanics/Tools Tutorials
 | Tutorial | Language | Author | Screenshot |
 |:---:|:---:|:---:|:---:|
-| [Bounding Ball Collision Detection](https://bytesnbits.co.uk/bounding-ball-collision-detection-game-coding-tutorial/) | **Lua** | [Bytes N Bits](https://www.youtube.com/@BytesNBits/featured) | <img src="https://github.com/nesbox/TIC-80/assets/26139286/7a80b216-d96b-4edf-abfc-4869e56e6da8" width="190"> |
-| [Bounding Box Collision Detection](https://bytesnbits.co.uk/bounding-box-collision-detection-game-coding-tutorial/) | **Lua** | [Bytes N Bits](https://www.youtube.com/@BytesNBits/featured) | <img src="https://github.com/nesbox/TIC-80/assets/26139286/b85d37fa-0a51-4562-be75-ce12da959226" width="190"> |
+| [Bounding Ball Collision Detection](https://bytesnbits.co.uk/bounding-ball-collision-detection-game-coding-tutorial/)<br /> Text and/or video | **Lua** | [Bytes N Bits](https://www.youtube.com/@BytesNBits/featured) | <img src="https://github.com/nesbox/TIC-80/assets/26139286/7a80b216-d96b-4edf-abfc-4869e56e6da8" width="190"> |
+| [Bounding Box Collision Detection](https://bytesnbits.co.uk/bounding-box-collision-detection-game-coding-tutorial/)<br /> Text and/or video | **Lua** | [Bytes N Bits](https://www.youtube.com/@BytesNBits/featured) | <img src="https://github.com/nesbox/TIC-80/assets/26139286/b85d37fa-0a51-4562-be75-ce12da959226" width="190"> |
 | [Sprites and Maps](https://github.com/nesbox/TIC-80/wiki/Sprites-and-Maps) | - | [@BearThorne](https://github.com/bearthorne) |<img src="https://user-images.githubusercontent.com/32113404/31864841-6e0533fc-b72a-11e7-87a4-a1f17fbe8216.gif" width="240"> |
 | [Handling Mouse/Touch Events](https://github.com/nesbox/TIC-80/wiki/Handling-Mouse-Touch-Events) | **Lua** | [@BearThorne](https://github.com/bearthorne) |<img src="https://user-images.githubusercontent.com/32113404/32138875-7ce974ac-bc00-11e7-814f-955f40d33c27.gif" width="240"> |
 | [Spawning and Managing objects](https://github.com/nesbox/TIC-80/wiki/Spawning-and-Managing-Objects) | **Lua** | [@BearThorne](https://github.com/bearthorne) |<img src="https://user-images.githubusercontent.com/32113404/31680212-488dd9b6-b339-11e7-8ddf-01e3e0d476b5.jpg" width="240"> |
@@ -71,3 +71,8 @@ These tutorials are designed to teach programming with TIC-80 and therefore do n
 | [Platform Engine](https://github.com/nesbox/TIC-80/wiki/Platform-Engine) | **Lua** | [@morokiane](https://github.com/morokiane) | <img src="https://tic80.com/cart/f07cd4757e1bcdf30f44174c391572af/cover.gif" width="240"> |
 | [daves84 Nanobrd](https://github.com/nesbox/TIC-80/wiki/Nanobrd) | **Fennel** | [@parlortricks](https://gitlab.com/ParlorTricks) | <img src="https://gitlab.com/ParlorTricks/nanobrd/-/raw/main/nanobrd-opt.gif" width="240"> |
 | [daves84 Nanostack](https://github.com/nesbox/TIC-80/wiki/Nanostack) | **Fennel** | [@parlortricks](https://gitlab.com/ParlorTricks) | <img src="https://gitlab.com/ParlorTricks/nanostack/-/raw/main/nanostack-opt.gif" width="240"> |
+
+## Non-English Tutorials
+| Tutorial | Natural<br />Language | Programming<br />Language | Author | Screenshot |
+|:---:|:---:|:---:|:---:|:---:|
+| [Programmation en TIC80](https://www.youtube.com/watch?v=71xdbiTM7wk&list=PLUvvCAfoufvBxWwF_qXvqlDCntd6pvVk5)<br />Vidéo | Français | **Lua** | [@eric-studio40a](https://www.youtube.com/@eric-studio40a/about) | <img src="https://github.com/nesbox/TIC-80/assets/26139286/a1fa4178-a332-4fad-a8ae-16ea158e1ecd" width="240"> |
