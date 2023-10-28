@@ -23,7 +23,7 @@ Restrain from liking complex features that would make the project more difficult
 
 Report a bug or request a new feature on our [issues](https://github.com/nesbox/TIC-80/issues) page.
 
-📖 🕑 If you don't need the Pro version, you can work with the [nightly builds](https://nightly.link/nesbox/TIC-80/workflows/build/main) in order to spot bugs before the next release. Update the version you use from time to time.
+📖 🕑 If you don't need the Pro version, you can work with the [nightly builds](https://nightly.link/nesbox/TIC-80/workflows/build/main) in order to spot bugs before the next release. Update with the latest build from time to time.
 
 📖 Using the nightly builds you can also actively test the [latest modifications](https://github.com/nesbox/TIC-80/pulls?q=is%3Apr+is%3Aclosed) of the code, looking for bugs.
 
