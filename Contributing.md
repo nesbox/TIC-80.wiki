@@ -1,13 +1,16 @@
 This page is intended to provide many ideas for possible contributions to the TIC-80 project, whatever the time or the level of expertise you have.
 
+📖: **little to no prior knowledge**.  
+🕑: **little time investment**.  
+
 ## Content Curation
 This part is accessible to everyone, requires no investment and is already very useful since it is most often lacking.
 
-Test and like carts on the [official website](tic80.com) to showcase the ones that will appeal most to the community. A cart needs two likes to appear on the home page.
+📖 🕑 Test and like carts on the [official website](tic80.com) to showcase the ones that will appeal most to the community. A cart needs two likes to appear on the home page.
 
-When you encounter a problem and you notice their already is an opened issue about it, always like the issue!
+📖 🕑 When you encounter a problem and you notice their already is an opened issue about it, always like the issue!
 
-Read other [issues](https://github.com/nesbox/TIC-80/issues) and like the issues you feel are most important to the community or easiest to fix. That will help other contributors prioritize.  
+📖 🕑 Read other [issues](https://github.com/nesbox/TIC-80/issues) and like the issues you feel are most important to the community or easiest to fix. That will help other contributors prioritize.  
 You can start with:
 - the issues reporting a bug, with the ["bug" label](https://github.com/nesbox/TIC-80/issues?q=is%3Aopen+is%3Aissue+label%3Abug).
 - the issues on a specific part of the project you think needs improvement, for example the [code editor](https://github.com/nesbox/TIC-80/issues?q=is%3Aopen+is%3Aissue+label%3A%22editor%3A+code%22).
@@ -20,9 +23,9 @@ Restrain from liking complex features that would make the project more difficult
 
 Report a bug or request a new feature on our [issues](https://github.com/nesbox/TIC-80/issues) page.
 
-If you don't need the Pro version, you can work with the [nightly builds](https://nightly.link/nesbox/TIC-80/workflows/build/main) in order to spot bugs before the next release. Working on nightly builds on the long term is more effective than testing two weeks before the release and does not require time investment except regularly updating the version you use.
+📖 🕑 If you don't need the Pro version, you can work with the [nightly builds](https://nightly.link/nesbox/TIC-80/workflows/build/main) in order to spot bugs before the next release. Update the version you use from time to time.
 
-Using the nightly builds you can also actively test the [latest modifications](https://github.com/nesbox/TIC-80/pulls?q=is%3Apr+is%3Aclosed) of the code, looking for bugs.
+📖 Using the nightly builds you can also actively test the [latest modifications](https://github.com/nesbox/TIC-80/pulls?q=is%3Apr+is%3Aclosed) of the code, looking for bugs.
 
 ## Contribute to the Wiki
 Review or improve our [wiki](https://github.com/nesbox/TIC-80/wiki).
@@ -30,11 +33,11 @@ Review or improve our [wiki](https://github.com/nesbox/TIC-80/wiki).
 Here are suggestions on how to find what to improve:
 - Check that the additions of the [latest release](https://github.com/nesbox/TIC-80/releases) have been implemented to the wiki.
 - Improve the [Beginner's Tips](https://github.com/nesbox/TIC-80/wiki/Beginners'-Tips) page, especially if you are new to TIC-80.
-- Open an [issue](https://github.com/nesbox/TIC-80/issues) to ask for clarifications/improvement of a wiki page, explain what is not clear to you.
+- 📖 When you struggle understanding something on the wiki, others will struggle too: Open an [issue](https://github.com/nesbox/TIC-80/issues) to ask for clarifications/improvement of the wiki page, explain what is not clear to you.
 - Take a look at questions from the community on [discord](https://discord.gg/HwZDw7n4dN), [telegram](https://t.me/tic80) or elsewhere and improve the wiki to have them answered.
-- Write a [tutorial](https://github.com/nesbox/TIC-80/wiki/tutorials) or add a tutorial you've found. In particular, you can add [non-English tutorials](https://github.com/nesbox/TIC-80/wiki/Tutorials#non-english-tutorials) if you speak other languages.
+- Write a [tutorial](https://github.com/nesbox/TIC-80/wiki/tutorials) or 📖 add a tutorial you've found. In particular, you can add [non-English tutorials](https://github.com/nesbox/TIC-80/wiki/Tutorials#non-english-tutorials) if you speak other languages.
 - Add your [code snippets](https://github.com/nesbox/TIC-80/wiki/code-examples-and-snippets).
-- Not all contributors of the wiki are fluent in english, do not hesitate to rephrase or correct something.
+- 📖 🕑 Not all contributors of the wiki are fluent in English, do not hesitate to rephrase or correct something.
 
 NOTE: To search for something on the wiki you need to select the "Wikis" filter of the github search bar. That way you can make sure you haven't missed anything. 
 
@@ -47,10 +50,10 @@ Help others with their code or questions about the project.
 
 You will find active communities on the [discord](https://discord.gg/HwZDw7n4dN) and [telegram](https://t.me/tic80).
 
-The [itch.io community](https://nesbox.itch.io/tic80/community) and github [discussions](https://github.com/nesbox/TIC-80/discussions) are not so active, questions are rarer but can remain unanswered. You can subscribe to notifications there to solve people issues.  
+🕑 The [itch.io community](https://nesbox.itch.io/tic80/community) and github [discussions](https://github.com/nesbox/TIC-80/discussions) are not so active, questions are rarer but can remain unanswered. You can subscribe to notifications there to solve people issues.  
 For the github discussions the subscription to notification is on the github [main page](https://github.com/nesbox/TIC-80) → watch → custom → discussion.
 
-Reccurent questions can suggest that the wiki needs clarification on this topic.
+Recurrent questions can suggest that the wiki needs clarification on this topic.
 
 ## Code Contributions
 If you have the capabilities to contribute to the code, your help is precious!  
