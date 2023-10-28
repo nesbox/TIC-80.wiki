@@ -37,7 +37,7 @@ Here are suggestions on how to find what to improve:
 - Take a look at questions from the community on [discord](https://discord.gg/HwZDw7n4dN), [telegram](https://t.me/tic80) or elsewhere and improve the wiki to have them answered.
 - Write a [tutorial](https://github.com/nesbox/TIC-80/wiki/tutorials) or 📖 add a tutorial you've found. In particular, you can add [non-English tutorials](https://github.com/nesbox/TIC-80/wiki/Tutorials#non-english-tutorials) if you speak other languages.
 - Add your [code snippets](https://github.com/nesbox/TIC-80/wiki/code-examples-and-snippets).
-- 📖 🕑 Not all contributors of the wiki are fluent in English, do not hesitate to rephrase or correct something.
+- 📖 Not all contributors of the wiki are fluent in English, do not hesitate to rephrase or correct something.
 
 NOTE: To search for something on the wiki you need to select the "Wikis" filter of the github search bar. That way you can make sure you haven't missed anything. 
 
