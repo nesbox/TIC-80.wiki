@@ -50,7 +50,7 @@ Help others with their code or questions about the project.
 
 You will find active communities on the [discord](https://discord.gg/HwZDw7n4dN) and [telegram](https://t.me/tic80).
 
-🕑 The [itch.io community](https://nesbox.itch.io/tic80/community) and github [discussions](https://github.com/nesbox/TIC-80/discussions) are not so active, questions are rarer but can remain unanswered. You can subscribe to notifications there to solve people issues.  
+🕑 The [itch.io community](https://nesbox.itch.io/tic80/community) and github [discussions](https://github.com/nesbox/TIC-80/discussions) are not so active, questions are rarer but can remain unanswered. You can subscribe to notifications there prevent this.  
 For the github discussions the subscription to notification is on the github [main page](https://github.com/nesbox/TIC-80) → watch → custom → discussion.
 
 Recurrent questions can suggest that the wiki needs clarification on this topic.
