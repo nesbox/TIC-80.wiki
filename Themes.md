@@ -8,3 +8,6 @@ You can also choose to use only part of the theme by using the `load` [function]
 ## Example Themes
 Share your theme here.
 
+### Red Theme by Skeptim
+
+![Red_Theme](https://github.com/nesbox/TIC-80/assets/26139286/29a10b28-0e9e-4136-af79-e66ff1e4da19)
