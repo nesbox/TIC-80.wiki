@@ -55,7 +55,7 @@ For the github discussions the subscription to notification is on the github [ma
 
 Recurrent questions can suggest that the wiki needs clarification on this topic.
 
-## Code Contributions
+## Contribute to the Code
 If you have the capabilities to contribute to the code, your help is precious!  
 Create [pull requests](https://github.com/nesbox/TIC-80/pulls) with the changes you want to make.
 
@@ -64,3 +64,6 @@ If you want ideas of what contributions to add, you can:
 - look at the issues [labelled with "bug"](https://github.com/nesbox/TIC-80/issues?q=is%3Aopen+is%3Aissue+label%3Abug).
 - sort the issues by [number of likes](https://github.com/nesbox/TIC-80/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc) to find out what the community is expecting the most.  
 - the code editor still needs improvements, look at the [related issues](https://github.com/nesbox/TIC-80/issues?q=is%3Aopen+is%3Aissue+label%3A%22editor%3A+code%22).
+
+## Support the Developer
+You can also consider supporting the developer by buying the [PRO version](https://nesbox.itch.io/tic80) or by becoming a [sponsor](https://github.com/sponsors/nesbox).
