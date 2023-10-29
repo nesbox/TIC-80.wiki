@@ -5,6 +5,6 @@ Use other's themes by replacing your configuration cart by the theme cart. See [
 
 You can also choose to use only part of the theme by using the `load` [function](https://github.com/nesbox/TIC-80/wiki/Console#cart-editing) to load only the code, sprites, palette... to your `config.tic` cart.
 
-## Themes
+## Example Themes
 Share your theme here.
 
