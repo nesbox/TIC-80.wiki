@@ -85,7 +85,7 @@ If you are using indentation-sensitive languages like python, you might want the
 
 NOTE that it will change how tabs appear everywhere, not only in the code editor.
 
-# Updating TIC-80
+# Keeping Configuration after TIC-80 Updates
 When TIC-80 is updated to a new version, the configuration file is reset as it can be updated too.
 In order to keep your previous configuration, you need to copy-paste your previous configuration file to the new version.
 
