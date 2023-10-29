@@ -13,6 +13,7 @@
  [Supported Languages](https://github.com/nesbox/TIC-80/wiki/Supported-Languages)
 
 * [Cover Image](https://github.com/nesbox/TIC-80/wiki/Cover-image)
+* [Themes](https://github.com/nesbox/TIC-80/wiki/Themes)
 
 **API**
 
