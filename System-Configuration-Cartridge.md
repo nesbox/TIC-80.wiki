@@ -85,6 +85,11 @@ If you are using indentation-sensitive languages like python, you might want the
 
 NOTE that it will change how tabs appear everywhere, not only in the code editor.
 
+# Themes
+You can deeply modify your configuration file to create a [theme](https://github.com/nesbox/TIC-80/wiki/Themes) that you can [share with others](https://github.com/nesbox/TIC-80/wiki/Themes#example-themes).
+
+![Red_Theme](https://github.com/nesbox/TIC-80/assets/26139286/cfdad03e-a25c-41d8-befc-5c7c34f812a5)
+
 # Keeping Configuration after TIC-80 Updates
 When TIC-80 is updated to a new version, the configuration file is reset as it can be updated too.
 In order to keep your previous configuration, you need to copy-paste your previous configuration file to the new version.
