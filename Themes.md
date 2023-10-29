@@ -9,6 +9,7 @@ You can also choose to use only part of the theme by using the `load` [function]
 Share your theme here.
 
 ### Red Theme by Skeptim
+I changed the palette keeping the Sweetie16 colors but reorganizing them, and I re-drew most of the sprites.
 
 ![Red_Theme](https://github.com/nesbox/TIC-80/assets/26139286/29a10b28-0e9e-4136-af79-e66ff1e4da19)
 
