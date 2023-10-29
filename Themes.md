@@ -11,3 +11,5 @@ Share your theme here.
 ### Red Theme by Skeptim
 
 ![Red_Theme](https://github.com/nesbox/TIC-80/assets/26139286/29a10b28-0e9e-4136-af79-e66ff1e4da19)
+
+The theme cart is at https://tic80.com/play?cart=3609
