@@ -94,6 +94,4 @@ You can deeply modify your configuration file to create a [theme](https://github
 When TIC-80 is updated to a new version, the configuration file is reset as it can be updated too.
 In order to keep your previous configuration, you need to copy-paste your previous configuration file to the new version.
 
-You will need to do something similar if you want to use someone else's [theme](https://github.com/nesbox/TIC-80/wiki/Themes).
-
 The `config.tic` files are in the `.local/<version_number>/` folder of the `TIC-80` folder that you can access by typing `folder` in the console. .local is an hidden folder. Ways to access hidden folders depends on your operating system.
