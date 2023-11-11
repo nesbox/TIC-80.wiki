@@ -1,4 +1,5 @@
 Stub file for VScode's intellisense when using python. With this stub file, linters should no longer complain.
+Comes from issue [#2350](https://github.com/nesbox/TIC-80/issues/2350).
 
 ```python
 from typing import Callable
