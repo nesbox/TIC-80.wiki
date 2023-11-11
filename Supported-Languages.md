@@ -49,7 +49,7 @@ for some on-screen guidance.
 ## Python Integration
 Python integration is based on [pocketpy](https://github.com/blueloveTH/pocketpy), the list of available modules can be found in the [documentation](https://pocketpy.dev/).
 
-You can use this stub file for vscode's intellisense.
+You can use this stub file or [this more detailed one](https://github.com/nesbox/TIC-80/wiki/Stub-file) for vscode's intellisense.
 ```python
 def btn(id: int) -> bool: ...
 def btnp(id: int, hold=-1, period=-1) -> bool: ...
