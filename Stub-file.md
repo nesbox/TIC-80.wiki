@@ -1,4 +1,4 @@
-Stub file for VScode's intellisense when using python.
+Stub file for VScode's intellisense when using python. With this stub file, linters should no longer complain.
 
 ```python
 from typing import Callable
