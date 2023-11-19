@@ -24,6 +24,29 @@ These tutorials are designed to teach programming with TIC-80 and therefore do n
 | [Beginner Tutorial](https://www.youtube.com/playlist?list=PL5VlvsnKT2RptXohkDdgXvmCfdchRZ4hl)<br />Video, No prior coding knowledge | **Lua** | [Potato Imaginator](https://www.youtube.com/@PotatoImaginator/about) | <img src="https://github.com/nesbox/TIC-80/assets/26139286/3ae0c823-07a8-4531-b6fa-b3e3ef8e4b81" width="240"> |
 | [Platformer Tutorial](https://www.youtube.com/watch?v=NgMCUacP1tA&list=PLOUbntoMeucFBoxH6-AkpyHA2DJ5oBSPB)<br />Video, No prior coding knowledge | **Lua** | [Tamara O'Malley](https://www.youtube.com/@tamaraomalley5866/featured) | |
 
+## Full Games Tutorials
+| Tutorial | Language | Author | Screenshot |
+|:---:|:---:|:---:|:---:|
+| [Simple Platformer tutorial](Simple-Platformer-tutorial) | **Lua** | [@trelemar](https://github.com/trelemar) | <img src="https://tic80.com/cart/0b98f2675216612b9a8f896246058122/cover.gif" width="240"> |
+| [Snake Clone tutorial](Snake-Clone-tutorial) | **Lua** | [@trelemar](https://github.com/trelemar) | <img src="https://tic80.com/cart/cd19d38a92e66db6b4c7f15e1a4a746a/cover.gif" width="240"> |
+| [Snake Clone by @trelemar using Wren](https://github.com/NinjasCL/snake) | **Wren** | [@clsource](https://github.com/clsource) | <img src="https://raw.githubusercontent.com/NinjasCL/snake/main/game.gif" width="240"> |
+| [Learn To Code Space Invaders](https://bytesnbits.co.uk/space-invaders-coding-course-introduction/)<br />Text and/or video, No prior coding knowledge | **Lua** | [Bytes N Bits](https://www.youtube.com/@BytesNBits/featured) | <img src="https://github.com/nesbox/TIC-80/assets/26139286/8ee088b1-7b8c-4ccc-bd03-81896cee1a00" width="190">  |
+| [Learn To Code Asteroids](https://bytesnbits.co.uk/asteroids/)<br />Text and/or video | **Lua** | [Bytes N Bits](https://www.youtube.com/@BytesNBits/featured) | <img src="https://github.com/nesbox/TIC-80/assets/26139286/f83a93f6-15d9-45a6-9d5c-43a806490443" width="190"> |
+| [Learn To Code Space Commander](https://bytesnbits.co.uk/space-commander/)<br />Text and/or video | **Lua** | [Bytes N Bits](https://www.youtube.com/@BytesNBits/featured) | <img src="https://github.com/nesbox/TIC-80/assets/26139286/b586a860-b2f2-4c2a-853d-1d47f437c3c4" width="190"> |
+| [Learn To Code Snake](https://bytesnbits.co.uk/snake/)<br />Text and/or video | **Lua** | [Bytes N Bits](https://www.youtube.com/@BytesNBits/featured) | <img src="https://github.com/nesbox/TIC-80/assets/26139286/ed6103ab-de11-4a9f-9432-3d7e16333526" width="190"> |
+| [Complete platformer tutorial](https://medium.com/@btco_code/writing-a-platformer-for-the-tic-80-virtual-console-6fa737abe476) | **Lua** | [@btco_code](https://twitter.com/btco_code) |<img src="https://cdn-images-1.medium.com/max/880/1*E5GyBuA-m2b4uB3S5CdX3A.png" width="240"> |
+| [A retro FPS tutorial](https://medium.com/@btco_code/writing-a-retro-3d-fps-engine-from-scratch-b2a9723e6b06) | **Lua** | [@btco_code](https://twitter.com/btco_code) |<img src="https://cdn-images-1.medium.com/max/1600/1*259xgpm0FTMi5tDRcp3OTw.png" width="240"> |
+| [Complete breakout clone tutorial](https://github.com/digitsensitive/tic-80-tutorials/tree/master/tutorials/breakout) | **Lua** | [@digitsensitive](https://twitter.com/digitsensitive) |<img src="https://github.com/digitsensitive/tic-80-tutorials/raw/master/tutorials/breakout/screenshots/breakout.png" width="240"> |
+| [Breakout clone by @digitsensitive using Wren](https://github.com/NinjasCL/breakout) | **Wren** | [@clsource](https://github.com/clsource) |<img src="https://raw.githubusercontent.com/NinjasCL/breakout/main/breakout.gif" width="240"> |
+| [Building a racing game #1: Fun With Vectors](https://github.com/nesbox/TIC-80/wiki/Fun-With-Vectors) | **Lua** | [@msx80](https://github.com/msx80) |<img src="https://user-images.githubusercontent.com/2278103/41181181-22a4171a-6b71-11e8-8279-29505c71d5f3.jpg" width="240"> |
+| [Building a racing game #2: Driving Model](https://github.com/nesbox/TIC-80/wiki/Driving-Model) | **Lua** | [@msx80](https://github.com/msx80) |<img src="https://user-images.githubusercontent.com/2278103/41541362-8b565a86-7312-11e8-8868-12cb83b73c90.gif" width="240"> |
+| [Conway's Game of Life Tutorial](https://www.pixeltrik.xyz/blogs/game-of-life-walkthrough)| **Lua** |[@triko88](https://github.com/triko88)|<img src="https://pixeltrik.files.wordpress.com/2018/10/screenshot-from-2018-10-17-12-46-13.png?w=1200" width=240>
+| [Free movement Top down game](https://github.com/nesbox/TIC-80/wiki/Free-movement-top-down-game!) | **JavaScript** | [@00Her0](https://tic80.com/dev?id=4996) | <img src="https://i.ibb.co/z4Yq3tB/free-Movement.gif" width="240"> |
+| [Raycast 3D FPS game](https://github.com/wojciech-graj/Wolf-80) | **Lua** | [@wojciech-graj](https://github.com/wojciech-graj) |<img src="https://github.com/wojciech-graj/Wolf-80/raw/master/screenshots/scr1.png" width="240"> |
+| [Platform Engine](https://github.com/nesbox/TIC-80/wiki/Platform-Engine) | **Lua** | [@morokiane](https://github.com/morokiane) | <img src="https://tic80.com/cart/f07cd4757e1bcdf30f44174c391572af/cover.gif" width="240"> |
+| [daves84 Nanobrd](https://github.com/nesbox/TIC-80/wiki/Nanobrd) | **Fennel** | [@parlortricks](https://gitlab.com/ParlorTricks) | <img src="https://gitlab.com/ParlorTricks/nanobrd/-/raw/main/nanobrd-opt.gif" width="240"> |
+| [daves84 Nanostack](https://github.com/nesbox/TIC-80/wiki/Nanostack) | **Fennel** | [@parlortricks](https://gitlab.com/ParlorTricks) | <img src="https://gitlab.com/ParlorTricks/nanostack/-/raw/main/nanostack-opt.gif" width="240"> |
+
 ## Mechanics/Tools Tutorials
 | Tutorial | Language | Author | Screenshot |
 |:---:|:---:|:---:|:---:|
@@ -49,29 +72,6 @@ These tutorials are designed to teach programming with TIC-80 and therefore do n
 | [Splitting a TIC 80 project into multiple files](https://github.com/nesbox/TIC-80/wiki/Splitting-a-TIC-80-project-into-multiple-files) | - | [Borb](https://www.twitter.com/borbware) |
 | [How to make Scene Manager](https://github.com/ATSxp/My_games_in_TIC-80/wiki/Managing-Scenes)| **Lua** | [@ATS_xp](https://mobile.twitter.com/ATS_xp) |<img src = "https://user-images.githubusercontent.com/92697714/159183836-b9154a91-cc22-4408-b510-9c79f8d72c0d.gif" width = "300">|
 | [Crash course tracking music in TIC-80](https://www.youtube.com/watch?v=V9oAccwjeDA) | - | [psenough](https://www.youtube.com/@psenough/about) | <img src = "https://camo.githubusercontent.com/569cd6da73ebd7d0cbfe61bba4aafc4378fe97b754b8238ce9d4149cf180590c/68747470733a2f2f696d672e796f75747562652e636f6d2f76692f56396f416363776a6544412f302e6a7067" width = "210">|
-
-## Full Games Tutorials
-| Tutorial | Language | Author | Screenshot |
-|:---:|:---:|:---:|:---:|
-| [Simple Platformer tutorial](Simple-Platformer-tutorial) | **Lua** | [@trelemar](https://github.com/trelemar) | <img src="https://tic80.com/cart/0b98f2675216612b9a8f896246058122/cover.gif" width="240"> |
-| [Snake Clone tutorial](Snake-Clone-tutorial) | **Lua** | [@trelemar](https://github.com/trelemar) | <img src="https://tic80.com/cart/cd19d38a92e66db6b4c7f15e1a4a746a/cover.gif" width="240"> |
-| [Snake Clone by @trelemar using Wren](https://github.com/NinjasCL/snake) | **Wren** | [@clsource](https://github.com/clsource) | <img src="https://raw.githubusercontent.com/NinjasCL/snake/main/game.gif" width="240"> |
-| [Learn To Code Space Invaders](https://bytesnbits.co.uk/space-invaders-coding-course-introduction/)<br />Text and/or video, No prior coding knowledge | **Lua** | [Bytes N Bits](https://www.youtube.com/@BytesNBits/featured) | <img src="https://github.com/nesbox/TIC-80/assets/26139286/8ee088b1-7b8c-4ccc-bd03-81896cee1a00" width="190">  |
-| [Learn To Code Asteroids](https://bytesnbits.co.uk/asteroids/)<br />Text and/or video | **Lua** | [Bytes N Bits](https://www.youtube.com/@BytesNBits/featured) | <img src="https://github.com/nesbox/TIC-80/assets/26139286/f83a93f6-15d9-45a6-9d5c-43a806490443" width="190"> |
-| [Learn To Code Space Commander](https://bytesnbits.co.uk/space-commander/)<br />Text and/or video | **Lua** | [Bytes N Bits](https://www.youtube.com/@BytesNBits/featured) | <img src="https://github.com/nesbox/TIC-80/assets/26139286/b586a860-b2f2-4c2a-853d-1d47f437c3c4" width="190"> |
-| [Learn To Code Snake](https://bytesnbits.co.uk/snake/)<br />Text and/or video | **Lua** | [Bytes N Bits](https://www.youtube.com/@BytesNBits/featured) | <img src="https://github.com/nesbox/TIC-80/assets/26139286/ed6103ab-de11-4a9f-9432-3d7e16333526" width="190"> |
-| [Complete platformer tutorial](https://medium.com/@btco_code/writing-a-platformer-for-the-tic-80-virtual-console-6fa737abe476) | **Lua** | [@btco_code](https://twitter.com/btco_code) |<img src="https://cdn-images-1.medium.com/max/880/1*E5GyBuA-m2b4uB3S5CdX3A.png" width="240"> |
-| [A retro FPS tutorial](https://medium.com/@btco_code/writing-a-retro-3d-fps-engine-from-scratch-b2a9723e6b06) | **Lua** | [@btco_code](https://twitter.com/btco_code) |<img src="https://cdn-images-1.medium.com/max/1600/1*259xgpm0FTMi5tDRcp3OTw.png" width="240"> |
-| [Complete breakout clone tutorial](https://github.com/digitsensitive/tic-80-tutorials/tree/master/tutorials/breakout) | **Lua** | [@digitsensitive](https://twitter.com/digitsensitive) |<img src="https://github.com/digitsensitive/tic-80-tutorials/raw/master/tutorials/breakout/screenshots/breakout.png" width="240"> |
-| [Breakout clone by @digitsensitive using Wren](https://github.com/NinjasCL/breakout) | **Wren** | [@clsource](https://github.com/clsource) |<img src="https://raw.githubusercontent.com/NinjasCL/breakout/main/breakout.gif" width="240"> |
-| [Building a racing game #1: Fun With Vectors](https://github.com/nesbox/TIC-80/wiki/Fun-With-Vectors) | **Lua** | [@msx80](https://github.com/msx80) |<img src="https://user-images.githubusercontent.com/2278103/41181181-22a4171a-6b71-11e8-8279-29505c71d5f3.jpg" width="240"> |
-| [Building a racing game #2: Driving Model](https://github.com/nesbox/TIC-80/wiki/Driving-Model) | **Lua** | [@msx80](https://github.com/msx80) |<img src="https://user-images.githubusercontent.com/2278103/41541362-8b565a86-7312-11e8-8868-12cb83b73c90.gif" width="240"> |
-| [Conway's Game of Life Tutorial](https://www.pixeltrik.xyz/blogs/game-of-life-walkthrough)| **Lua** |[@triko88](https://github.com/triko88)|<img src="https://pixeltrik.files.wordpress.com/2018/10/screenshot-from-2018-10-17-12-46-13.png?w=1200" width=240>
-| [Free movement Top down game](https://github.com/nesbox/TIC-80/wiki/Free-movement-top-down-game!) | **JavaScript** | [@00Her0](https://tic80.com/dev?id=4996) | <img src="https://i.ibb.co/z4Yq3tB/free-Movement.gif" width="240"> |
-| [Raycast 3D FPS game](https://github.com/wojciech-graj/Wolf-80) | **Lua** | [@wojciech-graj](https://github.com/wojciech-graj) |<img src="https://github.com/wojciech-graj/Wolf-80/raw/master/screenshots/scr1.png" width="240"> |
-| [Platform Engine](https://github.com/nesbox/TIC-80/wiki/Platform-Engine) | **Lua** | [@morokiane](https://github.com/morokiane) | <img src="https://tic80.com/cart/f07cd4757e1bcdf30f44174c391572af/cover.gif" width="240"> |
-| [daves84 Nanobrd](https://github.com/nesbox/TIC-80/wiki/Nanobrd) | **Fennel** | [@parlortricks](https://gitlab.com/ParlorTricks) | <img src="https://gitlab.com/ParlorTricks/nanobrd/-/raw/main/nanobrd-opt.gif" width="240"> |
-| [daves84 Nanostack](https://github.com/nesbox/TIC-80/wiki/Nanostack) | **Fennel** | [@parlortricks](https://gitlab.com/ParlorTricks) | <img src="https://gitlab.com/ParlorTricks/nanostack/-/raw/main/nanostack-opt.gif" width="240"> |
 
 ## Non-English Tutorials
 | Tutorial | Natural<br />Language | Programming<br />Language | Author | Screenshot |
