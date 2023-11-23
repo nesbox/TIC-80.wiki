@@ -13,6 +13,7 @@ These can be very handy if you're migrating to TIC-80 from other virtual fantasy
 - [TIC-MIDI](https://github.com/wojciech-graj/TIC-MIDI) A CLI tool to convert MIDI files to TIC-80 music tracks.
 - [Image Converter for TIC-80](https://github.com/src3453/Image-Converter-for-TIC-80) An image converter that can convert images with 16 or more colors.
 - [mulTIColor](https://github.com/RiftTeam/multicolor) Convert images to multicolor-modes (16 colors per line or 31 colors per line), incl. ready-to-run code for TIC-80
+- [mpt-to-tic](https://github.com/MichuButAnother/mpt-to-tic) Convert Open-MPT tracker copy format into TIC-80 copy format so it allows for primitive MIDI/IT/MOD etc. to TIC-80.
 
 ## Bundling
 
