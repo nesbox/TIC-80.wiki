@@ -8,7 +8,7 @@ This part is accessible to everyone, requires no investment and is already very 
 
 📖 🕑 Test and like carts on the [official website](tic80.com) to showcase the ones that will appeal most to the community. A cart needs two likes to appear on the home page.
 
-📖 🕑 When you encounter a problem and you notice there already is an open issue about it, always like the issue!"
+📖 🕑 When you encounter a problem and you notice there already is an open issue about it, always like the issue!
 
 📖 🕑 Read other [issues](https://github.com/nesbox/TIC-80/issues) and like the issues you feel are most important to the community or easiest to fix. That will help other contributors prioritize.  
 You can start with:
