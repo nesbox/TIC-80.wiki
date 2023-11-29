@@ -40,3 +40,5 @@ _Note:_ In older versions of TIC-80, calling `sync` was not required to save run
 ### Parameters
 * **tocart** : `true` - save sprites/map/sound from runtime to cart, `false` - to restore data from cart (can be useful to reset all the data)
 
+## Example
+`sync(128,0,true)` will add the current screen as [cover image](https://github.com/nesbox/TIC-80/wiki/Cover-image).
