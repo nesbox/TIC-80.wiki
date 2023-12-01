@@ -1,11 +1,4 @@
-Native versions of TIC support some arguments when called from the command line or other programs (such as an external editor). Absolute and relative file paths are supported.
-
-Which version:
-
-- [Stable Release](#stable-release) (1.0)
-- [Old Build](#old-build) (0.80)
-
-## Stable Release
+Native versions of TIC support some arguments when called from the command line or other programs (such as an external editor). Absolute and relative file paths are supported. For build older than 0.80 see [Old Build](#old-build).
 
 ```
 $ ./tic80 -h
