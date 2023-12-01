@@ -20,6 +20,7 @@ TIC-80 startup options:
     --version         print program version
     --crt             enable CRT monitor effect
 ```
+* **`--cli`** Disables the TIC-80 window. That can be useful for automating various import/export for example.
 
 * **`--vsync`** Vsync aligns your game's graphics with your screen's refresh rate, preventing tearing and flickering. With Vsync on, your game waits for the screen to start refreshing, then displays a complete frame, ensuring smoother visuals.
 
