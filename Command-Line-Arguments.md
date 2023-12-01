@@ -27,7 +27,17 @@ TIC-80 startup options:
     --version         print program version
     --crt             enable CRT monitor effect
 ```
-More details about VSYNC, CRT monitor effect in the [menu](https://github.com/nesbox/TIC-80/wiki/TIC%E2%80%9080-Menu) page and about software rendering in the [configuration file](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge#others) page.
+
+#### `--vsync`
+Vsync aligns your game's graphics with your screen's refresh rate, preventing tearing and flickering. With Vsync on, your game waits for the screen to start refreshing, then displays a complete frame, ensuring smoother visuals.
+
+#### `--soft`
+Switch from SDLGPU to SDL2 rendering which may be more stable but does not allow to use CRT effect. Linked to issue [#1566](https://github.com/nesbox/TIC-80/issues/1566).
+
+#### `--crt`
+Turns on the CRT (cathode-Ray Tube) filter for a retro look. Note: The CRT filter does not show on the TIC-80 screen capture GIFs. Also it does not work when `--soft` argument is used.
+
+
 
 #### Examples
 
