@@ -21,18 +21,14 @@ TIC-80 startup options:
     --crt             enable CRT monitor effect
 ```
 
-#### `--vsync`
-Vsync aligns your game's graphics with your screen's refresh rate, preventing tearing and flickering. With Vsync on, your game waits for the screen to start refreshing, then displays a complete frame, ensuring smoother visuals.
+* **`--vsync`** Vsync aligns your game's graphics with your screen's refresh rate, preventing tearing and flickering. With Vsync on, your game waits for the screen to start refreshing, then displays a complete frame, ensuring smoother visuals.
 
-#### `--soft`
-Switch from SDLGPU to SDL2 rendering which may be more stable but does not allow to use CRT effect. Linked to issue [#1566](https://github.com/nesbox/TIC-80/issues/1566).
+* **`--soft`** Switch from SDLGPU to SDL2 rendering which may be more stable but does not allow to use CRT effect. Linked to issue [#1566](https://github.com/nesbox/TIC-80/issues/1566).
 
-#### `--crt`
-Turns on the CRT (cathode-Ray Tube) filter for a retro look. Note: The CRT filter does not show on the TIC-80 screen capture GIFs. Also it does not work when `--soft` argument is used.
+* **`--crt`** Turns on the CRT (cathode-Ray Tube) filter for a retro look. Note: The CRT filter does not show on the TIC-80 screen capture GIFs. Also it does not work when `--soft` argument is used.
 
 
-
-#### Examples
+### Examples
 
     tic80 --skip --fs .                                           skip startup animation and use current directory as storage
     tic80 --skip --cmd "load cart.tic"                            skip startup animation and load `cart.tic` cart
