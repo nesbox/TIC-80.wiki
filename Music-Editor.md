@@ -1,13 +1,16 @@
-The Music Editor has two separate views that can be toggled using the top buttons in the top right: Piano Mode and Tracker Mode. Either view can be used to product the same result as there is no functional difference between the two, but one style may preferable over the other for different users.
+The Music Editor has two separate views that can be toggled using the top buttons in the top right: Piano Mode and Tracker Mode. Both views can be used to create music: there are no functional differences between the two, just the visual representation differs.
 
-TIC-80 can store up to 8 **tracks** (0 to 7) that act like separate pieces of music. The **tempo**, measured in beats per minute (BPM), is how fast the music will play back. The number of **rows** determines how many beats are in a given track, to a maximum of 64.
+* TIC-80 can store up to 8 **tracks** (0 to 7) that act like separate pieces of music.  
+* A track is composed from 1 to 16 **frames**, each of which can hold 1 to 4 **patterns** on the four sound **channels**.
+* The **tempo** and **spd** parameters define together how fast the music will play back, with `tempo = 120` and `spd = 3` resulting in 120 beats per minute. See [this](#Calculating-the-BPM) for a more thorough explanation.
+* The number of **rows** determines how many notes can be played on every pattern of a given track, to a maximum of 64.
 
 Tracks created in the Music Editor can be played using the [music](music) command.
 
 ## Piano Mode
 ![Music Editor Screen Capture - Piano Mode](https://i.imgur.com/LvHS62i.png)
 
-In piano mode, the left column represents frames (known as "patterns" in most other trackers). Each frame will contain a series of notes (shown in the middle column) specified in the Rows count. Like tracker mode, up to four frames can be simultaneously playing in a given track. The frame currently being edited is highlighted in white.
+In the piano mode, the left column represents frames. Each frame will contain a series of notes (shown in the middle column) specified in the Rows count. Like in the tracker mode, up to four patterns can be simultaneously playing in a given track. The pattern currently being edited is highlighted in white. Left-clicking on the pattern number increments it by one, and right-clicking decrements it by one.
 
 At the bottom of the frame columns, the individual columns can have their mute status toggled.
 
@@ -106,6 +109,28 @@ CTRL+UP                 Next instrument.
 CTRL+DOWN               Previous instrument.
 ```
 The [general hotkeys](https://github.com/nesbox/TIC-80/wiki/Hotkeys#general) are available in the music editor too.
+
+## Calculating the BPM
+
+The relationship of the Tempo and Spd parameters can be confusing. In simplest terms, the BPM (Beats per minute) of a given track is equal to
+
+```
+BPM = 3 * TEMPO / SPD
+```
+
+This equation assumes a beat is equal to 8 rows on a pattern. For a more general case, use
+
+```
+BPM = (24 * TEMPO) / (rowsPerBeat * SPD)
+```
+
+With this equation, we can estimate the duration of a track:
+
+```
+durationAsTicks = (120 * ROWS * FRAMES * SPD * 60) / (16 * 3 * TEMPO)
+                = (150 * ROWS * FRAMES * SPD) / TEMPO
+```
+where FRAMES tells how many frames the track has. Naturally, this equation does not work if the `Jxx` command is used.
 
 ## Crash course tracking music in TIC-80
 
