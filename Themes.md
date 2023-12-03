@@ -20,7 +20,7 @@ I changed the palette keeping the Sweetie16 colors but reorganizing them, and I 
 
 ### MypkaXMAS by MypkaMax
 This theme was designed to celebrate Christmas 2023.<br>
-In addition to changing colour numbers used by the code editor, this theme also adds a custom palette, sound effects and font.<br>The theme cart is at https://tic80.com/play?cart=3639
+In addition to changing colour numbers used by the code editor, this theme also adds a custom palette, sound effects, font and even the keyboard graphic.<br>The theme cart is at https://tic80.com/play?cart=3639
 <br>
 <img src="https://github.com/nesbox/TIC-80/assets/45672221/ef94206d-1f3b-4510-9062-a47457cd707f" width="410">
 <img src="https://github.com/nesbox/TIC-80/assets/45672221/0eb796ac-611b-4bda-ad09-859ff03e8417" width="410">
