@@ -22,8 +22,10 @@ I changed the palette keeping the Sweetie16 colors but reorganizing them, and I 
 This theme was designed to celebrate Christmas 2023.<br>
 In addition to changing colour numbers used by the code editor, this theme also adds a custom palette, sound effects, font and even the keyboard graphic.<br>The theme cart is at https://tic80.com/play?cart=3639
 <br>
+<img src="https://github.com/nesbox/TIC-80/assets/45672221/607ceedc-c923-4228-a0ae-e0e6607da385" width="410">
 <img src="https://github.com/nesbox/TIC-80/assets/45672221/ef94206d-1f3b-4510-9062-a47457cd707f" width="410">
 <img src="https://github.com/nesbox/TIC-80/assets/45672221/0eb796ac-611b-4bda-ad09-859ff03e8417" width="410">
 <img src="https://github.com/nesbox/TIC-80/assets/45672221/0c4be56f-6934-43e6-8810-62f5dbc82780" width="410">
 <img src="https://github.com/nesbox/TIC-80/assets/45672221/c7f4bf90-6864-40d6-b784-d611f24c9e6c" width="410">
-<img src="https://github.com/nesbox/TIC-80/assets/45672221/503ac583-5b4b-4598-8d07-30450f6b3b61" width="410">
+<img src="https://github.com/nesbox/TIC-80/assets/45672221/503ac583-5b4b-4598-8d07-30450f6b3b61" width="410"><p align="center">
+<img src="https://github.com/nesbox/TIC-80/assets/45672221/60485836-2003-4676-bb5c-36c9dca05d4b" width="410"></p>
