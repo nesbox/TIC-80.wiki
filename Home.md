@@ -58,8 +58,8 @@ TIC-80 includes a powerful built-in code editor to assist with game development.
 
 TIC-80 Supports [multiple scripting languages](https://github.com/nesbox/TIC-80/wiki/supported-languages), including:
   * [Lua](https://www.lua.org)
-  * [Moonscript](https://moonscript.org)
-  * [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+  * [MoonScript](https://moonscript.org)
+  * [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
   * [Wren](http://wren.io/)
   * [Fennel](https://fennel-lang.org)
   * [Squirrel](http://www.squirrel-lang.org)
