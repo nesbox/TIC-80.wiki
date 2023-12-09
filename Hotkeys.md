@@ -29,6 +29,11 @@ CTRL+PGUP/PGDOWN        Switch to previous/next editor mode.
 
 All the F1-F5 hotkeys for editors work in the menu: ESC+F2, ESC+F3, ESC+F4, ESC+F5 switch to sprite, map, sfx, music editors respectively while in game.
 
+<!-- ### Console
+```
+Gamepad X               Open Surf menu.
+``` TODO Uncomment when v1.2 will be released-->
+
 ### Code Editor
 ```
 CTRL+F                  Find.
