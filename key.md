@@ -62,8 +62,8 @@
 The function returns *true* if the key denoted by *keycode* is pressed otherwise it returns **false**.
 
 
-## Download keymapping
-[keycodes.txt](https://github.com/nesbox/TIC-80/files/13694772/keycodes.txt)
+## Download key map
+[keycodes.txt](https://github.com/nesbox/TIC-80/files/13694793/keycodes.txt)
 
 
 ## Input Tag
