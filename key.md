@@ -61,5 +61,10 @@
 ## Description
 The function returns *true* if the key denoted by *keycode* is pressed otherwise it returns **false**.
 
+
+## Download keymapping
+[keycodes.txt](https://github.com/nesbox/TIC-80/files/13694772/keycodes.txt)
+
+
 ## Input Tag
 Set the [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata#the-input-tag) `input` tag to `keyboard` to display only the on-screen keyboard on Android devices and hide the gamepad.
