@@ -3,7 +3,10 @@ Note that MENU indexing starts at 0.
 
 The Game Menu is a sub-menu of the [TIC-80 Menu](https://github.com/nesbox/TIC-80/wiki/TIC%E2%80%9080-Menu).
 
-To add **spacebar** in the item name, use Tab (`-- menu: ITEM<Tab>1 ITEM<Tab>2 ITEM<Tab>3`) like in example below.
+## Notes 
+
+- To add **spacebar** in the item name, use Tab (`-- menu: ITEM<Tab>1 ITEM<Tab>2 ITEM<Tab>3`) like in example below.
+- You cannot edit permanent memory with `pmem` from the `MENU` callback. Set a temporary variable instead and do the `pmem` calls inside `TIC`.
 
 ## Example
 
