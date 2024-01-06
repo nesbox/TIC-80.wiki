@@ -33,3 +33,8 @@ In addition to changing colour numbers used by the code editor, this theme also 
 <img src="https://github.com/nesbox/TIC-80/assets/45672221/503ac583-5b4b-4598-8d07-30450f6b3b61" width="410">
 <img src="https://github.com/nesbox/TIC-80/assets/45672221/60485836-2003-4676-bb5c-36c9dca05d4b" width="410">
 </p>
+
+### Invert by Luke
+After canceling the Descriptive theme, I got this idea.
+
+Can't give the link, because in progress.
