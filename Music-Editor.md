@@ -19,9 +19,11 @@ The note entry columns become active once the frame number is created/specified 
 A note break (or "stop") can be inserted by right-clicking on a row in the current frame. Stops are indicated by a horizontal line of red dots in the piano column.
 
 ### Commands
-The commands in the command column are available when an active pattern is selected in the frame column. The commands are: **M**aster volume, **C**hord play, **J**ump to frame/beat, **S**lide, **Pitch** shift, **V**ibrato, and **D**elay trigger.
+The commands in the command column are available when an active pattern is selected in the frame column. The commands are: **M**aster volume, **C**hord play, **J**ump to frame/beat, **S**lide, **Pitch** shift, **V**ibrato, and **D**elay trigger. Additionally, you can remove previously set command without deleting the note by setting the command to **0**.
+
 
 Commands are parameterized by using the X and Y values in the column to the right, in hexadecimal. Only a single command can be applied in each row.
+
 
 * `Mxy`: Master volume
   * x and y values change the volume of the current note: left (x) and right (y) channel from 0 to f.
