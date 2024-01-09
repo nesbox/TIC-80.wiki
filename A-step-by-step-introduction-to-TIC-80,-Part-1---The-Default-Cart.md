@@ -8,19 +8,19 @@ Download TIC-80 [here](https://tic80.com/create). For additional help, the TIC-8
 
 When you boot TIC-80 up, it opens in the **command line** view. Think of TIC as a tiny computer inside your computer - this is its **user interface**.
 
-TIC-80 games are stored as **.tic files**, commonly referred to as **cartridges** or **carts**. Let's open the **default cart** by typing `new` and pressing enter to _execute the command_.
+TIC-80 games are stored as **.tic files**, commonly referred to as **cartridges** or **carts**. Let's open the **default cart** by typing `new lua` and pressing enter to _execute the command_.
 
 ```
-new cart is created
+new cart has been created
 ```
 
-, responds TIC. Now the default cart is loaded! It's not empty, and we're going to need to type another command to actually _see_ what the cart actually contains. Let's execute the command `run`, which, well, _runs_ the loaded cart. Alternatively, you can just press **CTRL+R**.
+is TIC's response. Now the default cart is loaded! It's not empty, and we're going to need to type another command to actually _see_ what the cart actually contains. Let's execute the command `run`, which, well, _runs_ the loaded cart. Alternatively, you can just press **<kbd>CTRL</kbd>+<kbd>R</kbd>**.
 
 ![helloworld](https://user-images.githubusercontent.com/19384640/46818991-3e0d3000-cd8b-11e8-8972-c7596f49ccfc.gif)
 
 There's not much: a "`HELLO WORLD!`" text and an animated sprite which we can move with the arrow keys.
 
-Exit the game by pressing the **ESC** button.
+Exit the game by pressing the <kbd>ESC</kbd>, selecting **CLOSE GAME** on the pause menu with the arrow keys, and pressing <kbd>ENTER</kbd>.
 
 At this point it would be nice to see _what made the cart act like it just did_. So, we're going to take a look at the **source code**!
 
