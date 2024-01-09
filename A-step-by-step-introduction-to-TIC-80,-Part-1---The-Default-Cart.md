@@ -16,7 +16,7 @@ new cart has been created
 
 is TIC's response.
 
-Now the default cart is loaded! It's not empty, and we're going to need to type another command to actually _see_ what the cart actually contains. Let's execute the command `run`, which, well, _runs_ the loaded cart. Alternatively, you can just press **<kbd>CTRL</kbd>+<kbd>R</kbd>**.
+Now the default cart is loaded! It's not empty, and we're going to need to type another command to actually _see_ what the cart actually contains. Let's execute the command `run`, which, well, _runs_ the loaded cart. Alternatively, you can just press **<kbd>CTRL</kbd>&NoBreak;+&NoBreak;<kbd>R</kbd>**.
 
 ![helloworld](https://user-images.githubusercontent.com/19384640/46818991-3e0d3000-cd8b-11e8-8972-c7596f49ccfc.gif)
 
