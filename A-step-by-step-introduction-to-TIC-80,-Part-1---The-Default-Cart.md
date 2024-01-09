@@ -236,7 +236,7 @@ NOTE: Mind that the _order_ of arguments can't change, so if you want to use the
 
 ![spriteeditor-still](https://user-images.githubusercontent.com/19384640/46818998-42394d80-cd8b-11e8-8193-2549f0e85773.gif)
 
-The `id `argument tells which sprite to load from memory. You can see all the sprites saved to the _sprite memory_ in **sprite editor**. It contains two sections (**FG** and **BG**, or foreground and background), each containing 256 8x8 sprites. BG contains sprites with ids 0-255 and FG 256-511. You can change between the slots by pressing **TAB**.
+The `id` argument tells which sprite to load from memory. You can see all the sprites saved to the _sprite memory_ in **sprite editor**. It contains two sections (**FG** and **BG**, or foreground and background), each containing 256 8x8 sprites. BG contains sprites with ids 0-255 and FG 256-511. You can change between the slots by pressing **TAB**.
 
 The only difference between FG and BG memory slots is this: we can use the sprites from the BG memory to draw the **map** in the **map editor** - more on that later! But for the spr(), we can call any sprite from BG or FG slots: just call the sprite with a number from 0 to 511.
 
