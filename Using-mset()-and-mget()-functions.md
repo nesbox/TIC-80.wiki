@@ -7,10 +7,10 @@ mget(cell_x,cell_y)
 ```
 This takes map coordinates as arguments, and returns the ID number of the sprite put in that cell.
 In this way we can alter game behaviour based on sprites. Some options include:
-**collision detection
-trip wires
-alter player speed based on terrain
-damage inflicting tiles**
+* collision detection
+* trip wires
+* alter player speed based on terrain
+* damage inflicting tiles
 These gameplay mechanics are common in a variety of games.
 
 Another useful thing to do with the map is alter the sprites.
@@ -20,9 +20,9 @@ mset(cell_x,cell_y,sprite_ID)
 ```
 This takes cell coordinates, and a sprite ID, and places that sprite in that cell.
 Some uses for this include:
-**opening/closing doors
-breakable walls
-spiked floor traps**
+* opening/closing doors
+* breakable walls
+* spiked floor traps
 Again some very old stand-bys in games.
 
 Often times you'll use both of these together.
