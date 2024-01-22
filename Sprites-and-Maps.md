@@ -8,16 +8,17 @@ So let's take a look at using the map and sprite editors, as well as the map() a
 
 The Sprite editor is extremely simple. Just click on a slot and start drawing your sprite.
 Be sure to try out all the different tools below the drawing area.
-**DRAW**
-**COLOR PICK**
-**SELECT**
-**FLOOD FILL**
-**MIRROR VERTICAL**
-**MIRROR HORIZONTAL**
-**FLIP**
-**DELETE ALL**
+- **DRAW**
+- **COLOR PICK**
+- **SELECT**
+- **FLOOD FILL**
+- **MIRROR VERTICAL**
+- **MIRROR HORIZONTAL**
+- **FLIP**
+- **DELETE ALL**
 
 Take note of the **Sprite ID#** at the top:
+
 ![sprite_id](https://user-images.githubusercontent.com/32113404/31864407-74a33ea0-b722-11e7-9808-f2dfdc6409c8.jpg)
 
 This is the number that refers to that exact slot you drew your sprite in.
