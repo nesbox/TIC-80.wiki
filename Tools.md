@@ -5,7 +5,8 @@ The [PRO version](PRO-Version) allows to use an [external editor](external-edito
 ## Converters
 
 These can be very handy if you're migrating to TIC-80 from other virtual fantasy consoles and you already have some cartridges.
-
+- [Tic80tracker](https://www.pouet.net/prod.php?which=95957) - This little tool helps to convert the Amiga Protracker classic module to
+TIC-80 format.
 - [p8totic](https://bztsrc.gitlab.io/p8totic/) - an all-in-one, web based PICO-8 to TIC-80 cartridge converter. Supports `.p8` and `.p8.png` formats and saves in `.tic` format. This tries to convert everything properly, so not just the assets, but the Lua code (syntax and API calls) too.
 - [TicMcTile](https://github.com/PhilSwiss/ticmctile) Convert images to tiles/sprites or charsets in 2, 4 or 16 colors, incl. ready-to-run code for TIC-80
 - [Pic-2-Tic](https://github.com/archaicvirus/Pic-2-Tic) A GUI web app, used to convert images to TIC-80 format, with optional dithering, and over 100+ color palettes from lospec.
