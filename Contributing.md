@@ -36,7 +36,7 @@ Here are suggestions on how to find what to improve:
 - 📖 When you struggle understanding something on the wiki, others will struggle too: Open an [issue](https://github.com/nesbox/TIC-80/issues) to ask for clarifications/improvement of the wiki page, explain what is not clear to you.
 - Take a look at questions from the community on [discord](https://discord.gg/HwZDw7n4dN), [telegram](https://t.me/tic80) or elsewhere and improve the wiki to have them answered.
 - Improve the [Music Editor](https://github.com/nesbox/TIC-80/wiki/Music-editor) documentation to answer [these questions](https://github.com/nesbox/TIC-80/issues/2153).
-- Write a [tutorial](https://github.com/nesbox/TIC-80/wiki/tutorials) or 📖 add a tutorial you've found. In particular, you can add [non-English tutorials](https://github.com/nesbox/TIC-80/wiki/Tutorials#non-english-tutorials) if you speak other languages.
+- Write a [tutorial](https://github.com/nesbox/TIC-80/wiki/tutorials), adapt a Lua tutorial to Python (or any other language you like) or 📖 add a tutorial you've found. In particular, you can add [non-English tutorials](https://github.com/nesbox/TIC-80/wiki/Tutorials#non-english-tutorials) if you speak other languages.
 - Add your [code snippets](https://github.com/nesbox/TIC-80/wiki/code-examples-and-snippets).
 - 📖 Not all contributors of the wiki are fluent in English, do not hesitate to rephrase or correct something.
 
