@@ -68,7 +68,7 @@ They can take the values:
 - text_width: returns the width of the text in pixels.
 - text_height: returns the height of the text in pixels.
 
---]]
+]]--
 
 
 char_height=6
