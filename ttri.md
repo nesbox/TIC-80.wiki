@@ -24,7 +24,7 @@ This function draws a triangle filled with texture from either `SPRITES` or `MAP
 
 ### Depth Buffer
 
-A depth buffer is implemented when `z1, z2, z3` arguments are set. The depth buffer uses vbank switching `vbank(0)/vbank(1)` into which you can write/read. It can also be cleared using the `cls()` function (https://github.com/nesbox/TIC-80/blob/main/src/core/draw.c#L397).
+A depth buffer is implemented when `z1, z2, z3` arguments are set. The depth buffer uses vbank switching `vbank(0)/vbank(1)` into which you can write/read. It can also be cleared using the `cls()` [function](https://github.com/nesbox/TIC-80/blob/main/src/core/draw.c#L397).
 
 ## Examples
 
