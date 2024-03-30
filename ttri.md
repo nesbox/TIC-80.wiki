@@ -10,7 +10,7 @@
 * **u3, v3** : the UV coordinates of the third corner
 * **texsrc** : if 0 (default), the triangle's texture is read from `SPRITES` RAM. If 1, the texture comes from the `MAP` RAM.<br>If 2, the texture comes from the screen RAM in the next VBANK (the one following the VBANK on which the `ttri()` is set to be displayed) (e.g., a `ttri()` on `vbank(0)` with the texsrc=2 will use `vbank(1)` as its texture at the time of its execution and vice versa).
 * **chromakey** : index (or array of indexes 0.80) of the color(s) that will be used as transparent
-* **z1, z2, z3** : depth parameters for texture correction
+* **z1, z2, z3** : depth parameters for perspective correction and depth buffer
 
 ### A note on UV Coordinates
 
@@ -22,9 +22,9 @@ These can be thought of as the window inside `SPRITES` or `MAP` RAM. Note that t
 
 This function draws a triangle filled with texture from either `SPRITES` or `MAP` [RAM](ram) or VBANK.
 
-### Use in 3D graphics
+### Depth Buffer
 
-This function does **not** perform perspective correction, so it is not generally suitable for 3D graphics (except in some constrained scenarios). In particular, if the vertices in the triangle have different 3D depth, you may see some distortion.
+A depth buffer is implemented when `z1, z2, z3` arguments are set. The depth buffer uses vbank switching `vbank(0)/vbank(1)` into which you can write/read. It can also be cleared using the `cls()` function (https://github.com/nesbox/TIC-80/blob/main/src/core/draw.c#L397).
 
 ## Examples
 
