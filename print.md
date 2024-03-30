@@ -12,7 +12,9 @@
 * **text width** : returns the width of the text in pixels.
 
 ## Description
-This will simply print text to the screen using the font defined in config. When set to true, the fixed width option ensures that each character will be printed in a 'box' of the same size, so the character 'i' will occupy the same width as the character 'w' for example. When fixed width is false, there will be a single space between each character. Refer to the example for an illustration.
+This will simply print text to the screen using the font defined in config. When set to true, the fixed width option ensures that each character will be printed in a 'box' of the same size, so the character 'i' will occupy the same width as the character 'w' for example. When fixed width is false, there will be a single space between each character. Refer to the examples for an illustration.
+
+The text is scale*6 pixels high.
 
 * To use a custom rastered font, check out [font](font).
 * To print to the console, check out [trace](trace).
@@ -113,9 +115,7 @@ They can take the values:
 ## Returns
 - text_width: returns the width of the text in pixels.
 - text_height: returns the height of the text in pixels.
-
---]]
-
+]]--
 
 char_height=6
 
