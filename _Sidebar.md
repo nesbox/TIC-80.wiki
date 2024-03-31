@@ -5,7 +5,7 @@
 > [RAM](https://github.com/nesbox/TIC-80/wiki/RAM)&nbsp;&
   [VRAM](https://github.com/nesbox/TIC-80/wiki/RAM)&nbsp;|
  [Display](https://github.com/nesbox/TIC-80/wiki/display)&nbsp;|
- [Palettes](https://github.com/nesbox/TIC-80/wiki/palette)&nbsp;|
+ [Palette](https://github.com/nesbox/TIC-80/wiki/palette)&nbsp;|
  [Bits per Pixel (BPP)](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel) &nbsp;|
  [`.tic` Format](https://github.com/nesbox/TIC-80/wiki/.tic-File-Format)&nbsp;|
  [Configuration File](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge)&nbsp;|
