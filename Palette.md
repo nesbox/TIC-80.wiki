@@ -89,3 +89,6 @@ The palette editor is accessible in the advanced mode of the sprite editor, with
 ![DB16](https://raw.githubusercontent.com/geoffb/dawnbringer-palettes/master/DB16/db16.png)
 
 Some old cartridges may still use this palette for backwards compatibility.
+
+### Other palettes
+Find other palettes on [Lospec website](https://lospec.com/palette-list) where you can set the number of colors to be exactly 16 and download the hex file which content can be copy-pasted to the sprite editor.
