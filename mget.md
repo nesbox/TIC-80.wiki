@@ -6,7 +6,7 @@
 
 ## Returns
 
-* **tile_id** : tile index
+* **tile_id** : tile index (0..511)
 
 ## Description
 
