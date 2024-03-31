@@ -17,6 +17,7 @@
 The letters "U" and "V" denote the axes of the 2D texture because "X", "Y" are already used.
 These can be thought of as the window inside `SPRITES` or `MAP` RAM. Note that the sprite sheet or map in this case is treated as a single large image, with U and V addressing its pixels directly, rather than by sprite ID. So for example the top left corner of sprite #2 would be located at `u=16` (horizontal), `v=0` (vertical).
 
+![UV_coordinates_montage](https://github.com/nesbox/TIC-80/assets/26139286/81bb264f-123f-4c6e-a60f-2bb2fbb123fd)
 
 ## Description
 
