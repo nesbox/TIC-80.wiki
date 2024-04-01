@@ -26,12 +26,15 @@ becomes:
 
 ![import_screenshot](https://github.com/nesbox/TIC-80/assets/26139286/2f9ec2fe-5ca7-4592-b429-e25b0a555094)
 
-# Display Cover Image
-Running a cart with an empty `TIC()` function will display the cover image.
+# Show Cover Image
+There is two ways to check the cover image of a cartridge before uploading to the website.
+
+### Display Cover Image
+Running a cart with an empty `TIC()` function will display the cover image if there is one.
 ```lua
 function TIC()
 end
 ```
 
-## Export Cover Image
-If you want to check the cover image of a cartridge before uploading to the website, load the cartridge and do `export screen my_cover`.
+### Export Cover Image
+To export the cover image, load the cartridge and do `export screen my_cover`.
