@@ -12,7 +12,7 @@ Here are some essential console commands:
 `new lua`           Create a new cart using Lua (works with lua, ruby, js, moon, fennel, scheme, squirrel, wren, wasm, janet, python).
 `save mycart`       Save and name the cart as "mycart" (Hotkey: CTRL+S).
 `run`               Run the cart (Hotkey: CTRL+R/ENTER).
-`folder`            Open the working directory in OS.
+`folder`            Open the working directory in OS, where TIC files are saved.
 `surf`              Open carts browser.
 `eval`              Execute provided code.
 ```
