@@ -34,7 +34,7 @@
 |-----------------|---------------------------------------------------|-------------------------------------------------------------------|
 | `help`          | Show current version, welcome message, specs, 80K [RAM](RAM) layout, 16K [VRAM](RAM#vram) layout, list of available commands, api commands, keys, buttons and their corresponding codes, startup options, terms, license. | `help [<text> \| version \| welcome \| spec \| ram \| vram \| commands \| api \| keys \| buttons \| startup \| terms \| license]` |
 | `config`        | Show **[config](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge)** file editor when used without parameter, use **reset** param to reset current configuration, use **default** to [edit default cart template](https://github.com/nesbox/TIC-80/wiki/Hello-World#edit-hello-world-template). | `config [reset \| default]` |
-| `menu`          | Show menu where you can setup keyboard/gamepad buttons mapping (0.80). | `menu`                                       |
+| `menu`          | Show [menu](https://github.com/nesbox/TIC-80/wiki/TIC%E2%80%9080-Menu) where you can setup keyboard/gamepad buttons mapping, change editor options and much more. | `menu`                                       |
 | `surf`          | Open carts browser.                               | `surf`                                                            |
 | `cls` / `clear` | Clear screen.                                     | `cls` / `clear`                                                   |
 | `exit` / `quit` | Exit the application.                             | `exit` / `quit`                                                   |
