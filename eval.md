@@ -12,10 +12,10 @@ You need to run a cart first to launch the virtual machine, otherwise you'll get
 ## Example
 
 ```bash
-> eval trace("Hello World")
+>eval trace("Hello World")
 Hello World
-> eval t=8
+>eval t=8
 
-> eval trace(t%3)
-2
+>eval trace("Floor division of 32 by 10 is "..32//10)
+Floor division of 32 by 10 is 3
 ```
