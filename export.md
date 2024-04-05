@@ -4,7 +4,7 @@
 Required:  
 * `<outfile>` output file name.
 
-Optional (choose 1):  
+Options (choose 1):  
 * `win | winxp | linux | rpi | mac` export currently loaded cart as native build for the platform of your choice.
 * `html` export cart to HTML.
 * `binary`
