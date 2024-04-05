@@ -1,5 +1,5 @@
 `load <cart>` Load cartridge from the local filesystem.  
-`load <cart> [ code | tiles | sprites | map | sfx | music | palette | flags | screen ]` Load just the data (sprites, map, etc) from an external cart to the already loaded cart.
+`load <cart> [ code | tiles | sprites | map | sfx | music | palette | flags | screen ]` Load data (sprites, map, etc) from an external cart to the already loaded cart.
 
 
 ## Parameters
