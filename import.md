@@ -3,8 +3,7 @@
 ## Parameters
 * `<file>` input file name.
 * `binary`
-* `tiles` to import an image as [tiles](https://github.com/nesbox/TIC-80/wiki/Sprite-editor) at position `x, y`.
-* `sprites` to import an image as [sprites](https://github.com/nesbox/TIC-80/wiki/Sprite-editor) at position `x, y`.
+* `tiles | sprites` to import an image as [tiles](https://github.com/nesbox/TIC-80/wiki/Sprite-editor) or [sprites](https://github.com/nesbox/TIC-80/wiki/Sprite-editor) at position `x, y`.
 * `map` to import an image as [map](https://github.com/nesbox/TIC-80/wiki/Map-Editor) at position `x, y` (map coordinates).
 * `code` to import a text file as [code](https://github.com/nesbox/TIC-80/wiki/Code-Editor).
 * `screen` to import an image as [cover image](https://github.com/nesbox/TIC-80/wiki/Cover-image).
