@@ -1,4 +1,4 @@
-You can create your own theme by modifying the [configuration file](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge).
+You can create your own theme by modifying the [configuration file](https://github.com/nesbox/TIC-80/wiki/config).
 
 ## Use Shared Themes
 Use other's themes by replacing your configuration cart by the theme cart.  
