@@ -8,6 +8,8 @@
 * `code` to import a text file as [code](https://github.com/nesbox/TIC-80/wiki/Code-Editor).
 * `screen` to import an image as [cover image](https://github.com/nesbox/TIC-80/wiki/Cover-image).
 
+(Work In Progress)
+
 ## Description
 Import code/images from an external file (not a cart).
 
