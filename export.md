@@ -1,0 +1,29 @@
+`export [ win | winxp | linux | rpi | mac | html | binary | tiles | sprites | map | mapimg | sfx | music | screen | help] <outfile> [bank=0 vbank=0 id=0 alone=0]`
+
+## Parameters
+Required:  
+* `<outfile>` output file name.
+
+Choose one:  
+* `win | winxp | linux | rpi | mac` export currently loaded cart as native build for the platform of your choice.
+* `html` export cart to HTML.
+* `binary`
+* `tiles | sprites | mapimg` export [tiles](https://github.com/nesbox/TIC-80/wiki/Sprite-editor), [sprites](https://github.com/nesbox/TIC-80/wiki/Sprite-editor) or [map](https://github.com/nesbox/TIC-80/wiki/Map-Editor) as image.
+* `map` export [map](https://github.com/nesbox/TIC-80/wiki/Map-Editor) as `.map` file.
+* `sfx | music` export [sfx](https://github.com/nesbox/TIC-80/wiki/SFX-editor) or [music](https://github.com/nesbox/TIC-80/wiki/Music-editor) as `.wav` file.
+* `screen` export [cover image](https://github.com/nesbox/TIC-80/wiki/Cover-image) as image.
+* `help` export help in a markdown file with console commands, API functions and much more.
+
+Optional:  
+* `bank`
+* `vbank`
+* `id`
+* `alone` Use `alone=1` to export the game without the editors [[PRO version](https://github.com/nesbox/TIC-80/wiki/PRO-Version)]. Users won't be able to see/edit your code/sprites/map/sfx/music.
+
+(Work In Progress)
+
+## Description
+
+Export currently loaded cart to HTML or as a native build.  
+Export sprites, map or cover as image. Export sfx or music to wav files. Use [import](https://github.com/nesbox/TIC-80/wiki/import) to import these files to another cart or use [load](https://github.com/nesbox/TIC-80/wiki/load) to load data directly from a cart to an other one.  
+Export help in a markdown file.
