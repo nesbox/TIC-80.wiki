@@ -1,0 +1,29 @@
+`import [ binary | tiles | sprites | map | code | screen] <file> [bank=0 x=0 y=0 w=0 h=0 vbank=0]`
+
+## Parameters
+* `<file>` the input file.
+* `binary`
+* `tiles` to import an image as [tiles](https://github.com/nesbox/TIC-80/wiki/Sprite-editor) at position `x, y`.
+* `sprites` to import an image as [sprites](https://github.com/nesbox/TIC-80/wiki/Sprite-editor) at position `x, y`.
+* `map` to import an image as [map](https://github.com/nesbox/TIC-80/wiki/Map-Editor) at position `x, y` (map coordinates).
+* `code` to import a text file as [code](https://github.com/nesbox/TIC-80/wiki/Code-Editor).
+* `screen` to import an image as [cover image](https://github.com/nesbox/TIC-80/wiki/Cover-image).
+
+## Description
+Import code/images from an external file (not a cart).
+
+Use `load` to import code/sprites/music/… from another cart.
+
+## Importing Images
+Put your file to import in the `TIC-80/` folder and not the folder where your exe file is. Find the `TIC-80` folder by typing `folder` in the console.
+
+While importing images, colors are merged to the closest color of the palette.  
+For example, with default palette, this image:  
+
+![easter](https://github.com/nesbox/TIC-80/assets/26139286/a317730e-0f5d-44c0-8ef3-5790314f0d42)  
+
+becomes:  
+
+![import_screenshot](https://github.com/nesbox/TIC-80/assets/26139286/24a08632-2ce5-4ea2-b35a-3e8a1533083e)
+
+Note that if the palette is all black (like default bank1) the imported image will be all black.
