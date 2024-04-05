@@ -1,66 +1,68 @@
 [Home](Home)<br>
 
-**Platform**
-
-> [RAM](https://github.com/nesbox/TIC-80/wiki/RAM)&nbsp;&
-  [VRAM](https://github.com/nesbox/TIC-80/wiki/RAM)&nbsp;|
- [Display](https://github.com/nesbox/TIC-80/wiki/display)&nbsp;|
- [Palette](https://github.com/nesbox/TIC-80/wiki/palette)&nbsp;|
- [Bits per Pixel (BPP)](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel) &nbsp;|
- [`.tic` Format](https://github.com/nesbox/TIC-80/wiki/.tic-File-Format)&nbsp;|
- [Configuration File](https://github.com/nesbox/TIC-80/wiki/config)&nbsp;|
- [Menu](https://github.com/nesbox/TIC-80/wiki/TIC%E2%80%9080-Menu)&nbsp;|
- [Supported Languages](https://github.com/nesbox/TIC-80/wiki/Supported-Languages)
-
-* [Cover Image](https://github.com/nesbox/TIC-80/wiki/Cover-image)
-* [Themes](https://github.com/nesbox/TIC-80/wiki/Themes)
-
-**API**
-
-> [Callbacks](https://github.com/nesbox/TIC-80/wiki/API#callbacks)&nbsp;|
- [Drawing](https://github.com/nesbox/TIC-80/wiki/API#drawing)&nbsp;|
- [Input](https://github.com/nesbox/TIC-80/wiki/API#input)&nbsp;|
- [Sound](https://github.com/nesbox/TIC-80/wiki/API#sound)&nbsp;|
- [Memory](https://github.com/nesbox/TIC-80/wiki/API#memory)&nbsp;|
- [Utility](https://github.com/nesbox/TIC-80/wiki/API#utilities)&nbsp;| [System](API#system)
-
-* [Metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata)
-
 **Built-in Editors**
 
-> [Console](https://github.com/nesbox/TIC-80/wiki/Console)&nbsp;|
-[Code](https://github.com/nesbox/TIC-80/wiki/Code-Editor)&nbsp;|
+> [Code](https://github.com/nesbox/TIC-80/wiki/Code-Editor)&nbsp;|
 [Sprites](https://github.com/nesbox/TIC-80/wiki/Sprite-editor)&nbsp;|
 [Maps](https://github.com/nesbox/TIC-80/wiki/Map-Editor)&nbsp;|
 [SFX](https://github.com/nesbox/TIC-80/wiki/SFX-editor)&nbsp;|
 [Music](https://github.com/nesbox/TIC-80/wiki/Music-editor)
 
+* [Metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata)
 * [Hotkeys](https://github.com/nesbox/TIC-80/wiki/Hotkeys)
+* [Cover Image](https://github.com/nesbox/TIC-80/wiki/Cover-image)
+
+**Console**
+
+> [All commands](https://github.com/nesbox/TIC-80/wiki/Console)
+
+> [config](https://github.com/nesbox/TIC-80/wiki/config)&nbsp;|
+[menu](https://github.com/nesbox/TIC-80/wiki/TIC%E2%80%9080-Menu)&nbsp;|
+[load](https://github.com/nesbox/TIC-80/wiki/load)&nbsp;|
+[export](https://github.com/nesbox/TIC-80/wiki/export)&nbsp;|
+[import](https://github.com/nesbox/TIC-80/wiki/import)&nbsp;|
+[eval](https://github.com/nesbox/TIC-80/wiki/eval)&nbsp;
+
+* [Themes](https://github.com/nesbox/TIC-80/wiki/Themes)
+
+
+**Platform**
+
+> [RAM](https://github.com/nesbox/TIC-80/wiki/RAM)&nbsp;&
+ [VRAM](https://github.com/nesbox/TIC-80/wiki/RAM)&nbsp;|
+ [Display](https://github.com/nesbox/TIC-80/wiki/display)&nbsp;|
+ [Palette](https://github.com/nesbox/TIC-80/wiki/palette)&nbsp;|
+ [Bits per Pixel (BPP)](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel) &nbsp;|
+ [`.tic` Format](https://github.com/nesbox/TIC-80/wiki/.tic-File-Format)&nbsp;|
+ [Supported Languages](https://github.com/nesbox/TIC-80/wiki/Supported-Languages)
+
 * [Command Line Arguments](https://github.com/nesbox/TIC-80/wiki/Command-line-arguments)
+* [Build Instructions](https://github.com/nesbox/TIC-80#build-instructions)
 
 
-Other
+**Other**
 
-* [Beginners' Tips](https://github.com/nesbox/TIC-80/wiki/Beginners'-Tips)
-* [Tutorials](tutorials)
-* [Code Snippets](code-examples-and-snippets)
-* [Libraries](libraries)
-* [External Tools](tools)
+> [Beginners' Tips](https://github.com/nesbox/TIC-80/wiki/Beginners'-Tips)&nbsp;|
+ [Tutorials](tutorials)&nbsp;|
+ [Code Snippets](code-examples-and-snippets)&nbsp;|
+ [Libraries](libraries)&nbsp;|
+ [External Tools](tools)
+
 * [Contributing](https://github.com/nesbox/TIC-80/wiki/Contributing)
-* [Build Instructions &rarr;](https://github.com/nesbox/TIC-80#build-instructions)
-* [Changelog &rarr;](https://github.com/nesbox/TIC-80/releases)
+* [Changelog](https://github.com/nesbox/TIC-80/releases)
 
 
 ---
 
-**All API functions**
+**API**
+
+> [All API functions](https://github.com/nesbox/TIC-80/wiki/API)
 
 * [BDR](BDR) (0.90)
-* [SCN](SCN) (Deprecated)
 * [BOOT](BOOT) (1.0)
-* [TIC](TIC)
-* [OVR](OVR)
 * [MENU](MENU)
+* [OVR](OVR)
+* [TIC](TIC)
 * [btn](btn) & [btnp](btnp)
 * [circ](circ) & [circb](circb)
 * [clip](clip)
