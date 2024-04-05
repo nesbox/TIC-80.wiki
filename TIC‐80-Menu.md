@@ -1,7 +1,11 @@
+`menu`  
+or pressing ESC while in game.
+
+# Description
+
 ![TIC80_menu_demo](https://github.com/nesbox/TIC-80/assets/26139286/a674d92d-92aa-4ee5-a42d-b41dcdcef123)
 
-The TIC-80 menu can be opened with the `menu` console command or by pressing escape while in game.  
-It is composed of the following options:
+The TIC-80 menu is composed of the following options:
 
 * **GAME MENU** is specific to the running game, it appears if the running game uses the [MENU](MENU) callback with `menu` tag in the [metadata](Cartridge-Metadata).
 * **RESUME GAME**.
@@ -10,7 +14,7 @@ It is composed of the following options:
 * **OPTIONS** offer several configurations choices for TIC-80, detailed below.
 * **QUIT TIC-80**.
 
-# OPTIONS
+## OPTIONS
 * **CRT MONITOR** Turns on the CRT (cathode-Ray Tube) filter for a retro look. Note: The CRT filter does not show on the TIC-80 screen capture GIFs. Also it does not work when SOFTWARE_RENDERING option of the [configuration file](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge#others) is set to `true`.
 * **DEV MODE** Disable TIC-80 menu so that you can switch from game to editor with escape. To access the menu while dev mode is on, for instance to unset the dev mode, use the `menu` console command.
 * **VSYNC** Vsync aligns your game's graphics with your screen's refresh rate, preventing tearing and flickering. With Vsync on, your game waits for the screen to start refreshing, then displays a complete frame, ensuring smoother visuals.
