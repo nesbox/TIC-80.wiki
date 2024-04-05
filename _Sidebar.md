@@ -9,8 +9,8 @@
 [Music](https://github.com/nesbox/TIC-80/wiki/Music-editor)
 
 * [Metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata)
-* [Hotkeys](https://github.com/nesbox/TIC-80/wiki/Hotkeys)
 * [Cover Image](https://github.com/nesbox/TIC-80/wiki/Cover-image)
+* [Hotkeys](https://github.com/nesbox/TIC-80/wiki/Hotkeys)
 
 **Console**
 
