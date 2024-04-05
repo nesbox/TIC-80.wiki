@@ -8,7 +8,7 @@
  [Palette](https://github.com/nesbox/TIC-80/wiki/palette)&nbsp;|
  [Bits per Pixel (BPP)](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel) &nbsp;|
  [`.tic` Format](https://github.com/nesbox/TIC-80/wiki/.tic-File-Format)&nbsp;|
- [Configuration File](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge)&nbsp;|
+ [Configuration File](https://github.com/nesbox/TIC-80/wiki/config)&nbsp;|
  [Menu](https://github.com/nesbox/TIC-80/wiki/TIC%E2%80%9080-Menu)&nbsp;|
  [Supported Languages](https://github.com/nesbox/TIC-80/wiki/Supported-Languages)
 
