@@ -1,7 +1,7 @@
 `import [ binary | tiles | sprites | map | code | screen] <file> [bank=0 x=0 y=0 w=0 h=0 vbank=0]`
 
 ## Parameters
-* `<file>` the input file.
+* `<file>` input file name.
 * `binary`
 * `tiles` to import an image as [tiles](https://github.com/nesbox/TIC-80/wiki/Sprite-editor) at position `x, y`.
 * `sprites` to import an image as [sprites](https://github.com/nesbox/TIC-80/wiki/Sprite-editor) at position `x, y`.
