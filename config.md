@@ -1,14 +1,20 @@
+`config` Open `config.tic` file in the code editor to configure TIC-80.  
+`config [reset | default]`
+
+## Parameters
+* `reset` reset current configuration file.
+* `default` edit [default cart](https://github.com/nesbox/TIC-80/wiki/Hello-World) template.
+
+## Description
+
 TIC-80 can be modified by editing the configuration file. Save the file to apply modifications.
 
-# Console Commands
-```
-`config`         Open config.tic file in the code editor.
-`config reset`   Reset config.tic to the default values.
-```
+The `config` command also allows to edit the Hello World default cart thanks to the `default` parameter.
+
 
 ![config_demo](https://github.com/nesbox/TIC-80/assets/26139286/c4870ea9-efa1-4586-a853-125040cc499c)
 
-# Parameters
+# Configuration parameters
 ## Color Parameters
 
 ```lua
