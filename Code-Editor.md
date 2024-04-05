@@ -14,7 +14,7 @@ On top right of the code editor several buttons allow to:
 
 ## Custom Colors
 
-Colors used in the code editor can be customized using the [configuration file](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge#color-parameters).
+Colors used in the code editor can be customized using the [configuration file](https://github.com/nesbox/TIC-80/wiki/config#color-parameters).
 
 ![config_color](https://github.com/nesbox/TIC-80/assets/26139286/392ea49d-d0ff-424c-a192-076448732435)
 
