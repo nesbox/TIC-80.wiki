@@ -4,7 +4,7 @@
 Required:  
 * `<outfile>` output file name.
 
-Choose one:  
+Optional (choose 1):  
 * `win | winxp | linux | rpi | mac` export currently loaded cart as native build for the platform of your choice.
 * `html` export cart to HTML.
 * `binary`
@@ -14,7 +14,7 @@ Choose one:
 * `screen` export [cover image](https://github.com/nesbox/TIC-80/wiki/Cover-image) as image.
 * `help` export help in a markdown file with console commands, API functions and much more.
 
-Optional:  
+Fully optional:  
 * `bank`
 * `vbank`
 * `id`
