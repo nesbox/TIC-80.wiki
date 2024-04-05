@@ -1,5 +1,5 @@
 `menu`  
-or pressing ESC while in game.
+or press ESC while in game.
 
 # Description
 
