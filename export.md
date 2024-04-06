@@ -20,8 +20,6 @@ Fully optional:
 * `id` for sfx or music exports. Choose the sfx id or music track you want to export.
 * `alone` Use `alone=1` to export the game without the editors [[PRO version](https://github.com/nesbox/TIC-80/wiki/PRO-Version)]. Users won't be able to see/edit your code/sprites/map/sfx/music.
 
-(Work In Progress)
-
 ## Description
 
 Export currently loaded cart to HTML or as a native build.  
