@@ -5,19 +5,17 @@ Required:
 * `<file>` input file name.
 
 Options (choose 1):
-* `binary`
+* `binary` import binary segment into the cartridge, which is what WASM cartridges run.
 * `tiles | sprites` to import an image as [tiles](https://github.com/nesbox/TIC-80/wiki/Sprite-editor) or [sprites](https://github.com/nesbox/TIC-80/wiki/Sprite-editor) at position `x, y`.
 * `map` to import an image as [map](https://github.com/nesbox/TIC-80/wiki/Map-Editor) at position `x, y` (map coordinates).
 * `code` to import a text file as [code](https://github.com/nesbox/TIC-80/wiki/Code-Editor).
 * `screen` to import an image as [cover image](https://github.com/nesbox/TIC-80/wiki/Cover-image).
 
 Fully optional:
-* `bank`
-* `x y`
-* `w h`
-* `vbank`
-
-(Work In Progress)
+* `bank` Choose the [bank](https://github.com/nesbox/TIC-80/wiki/Bankswitching) to witch you want to import.
+* `x y` position where to import in tiles, sprites or map.
+* `w h` width and height you want to import from the image for tiles, sprites or map.
+* `vbank` Choose the [VRAM bank](https://github.com/nesbox/TIC-80/wiki/RAM#vram) to witch you want to import.
 
 ## Description
 Import code/images from an external file (not a cart).
