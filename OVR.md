@@ -1,6 +1,6 @@
 # OVR - Overlay
 
-_This callback function was added to the API in 0.60.0._
+_This function is **deprecated** as of 1.0. - please use [vbank](https://github.com/nesbox/TIC-80/wiki/vbank) instead. It was added in version 0.6._
 
 The **OVR** callback is the final step in rendering a frame. It draws on a separate layer and can be used together with [BDR](BDR) to create separate background or foreground layers and other visual effects.
 
