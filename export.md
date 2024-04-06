@@ -7,7 +7,7 @@ Required:
 Options (choose 1):  
 * `win | winxp | linux | rpi | mac` export currently loaded cart as native build for the platform of your choice.
 * `html` export cart to HTML.
-* `binary` export binary segment for WASM.
+* `binary` export binary segment for WASM cartridges.
 * `tiles | sprites | mapimg` export [tiles](https://github.com/nesbox/TIC-80/wiki/Sprite-editor), [sprites](https://github.com/nesbox/TIC-80/wiki/Sprite-editor) or [map](https://github.com/nesbox/TIC-80/wiki/Map-Editor) as image.
 * `map` export [map](https://github.com/nesbox/TIC-80/wiki/Map-Editor) as `.map` file.
 * `sfx | music` export [sfx](https://github.com/nesbox/TIC-80/wiki/SFX-editor) or [music](https://github.com/nesbox/TIC-80/wiki/Music-editor) as `.wav` file.
