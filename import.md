@@ -6,7 +6,7 @@ Required:
 
 Options (choose 1):
 * `binary` import binary segment into the cartridge, which is what WASM cartridges run.
-* `tiles | sprites` to import an image as [tiles](https://github.com/nesbox/TIC-80/wiki/Sprite-editor) or [sprites](https://github.com/nesbox/TIC-80/wiki/Sprite-editor) at position `x, y`.
+* `tiles | sprites` to import an image as [tiles](https://github.com/nesbox/TIC-80/wiki/Sprite-editor) or [sprites](https://github.com/nesbox/TIC-80/wiki/Sprite-editor). Use the `x, y` arguments to choose the position at which it should be imported and `w, h` to choose to import only a rectangle of the input image of width `w` and/or height `h` starting from the top left of the image.
 * `map` to import an image as [map](https://github.com/nesbox/TIC-80/wiki/Map-Editor) at position `x, y` (map coordinates).
 * `code` to import a text file as [code](https://github.com/nesbox/TIC-80/wiki/Code-Editor).
 * `screen` to import an image as [cover image](https://github.com/nesbox/TIC-80/wiki/Cover-image).
