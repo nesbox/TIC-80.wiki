@@ -27,7 +27,7 @@ TIC-80 does not support loading external code files, so having multiple files an
 * [tic80-stitcher](https://github.com/jahodfra/tic80-stitcher): A tool for building the cartridge from multiple files. Useful when you generate part of the cartridge during the build.
 * [tic80-typescript](https://github.com/scambier/tic80-typescript): write your games in TypeScript. Handles transpilation, bundling, and minification.
 * [tic80cc](https://github.com/MineRobber9000/tic80cc): Simple bundler/preprocessor for Lua projects.
-* [SyllogisTIC](https://https://bitbucket.org/AMcBain/syllogistic): A CLI build system for packaging files into a cart; currently only supports Lua.
+* [SyllogisTIC](https://bitbucket.org/AMcBain/syllogistic): A CLI build system for packaging files into a cart; currently only supports Lua.
 
 ## Maps
 
