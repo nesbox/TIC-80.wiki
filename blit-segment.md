@@ -11,7 +11,7 @@ The blit segment controls how sprite drawing functions will read sprites in memo
 ### Total indexing VS local indexing
 In TIC-80, sprite drawing functions use two different types of indexing:
 - total indexing: `spr` indexes sprites counting 8x8 sprite positions from left to right and from top to bottom on the whole spritesheet
-- local indexing: `map`, `textri` with `use_map=true` and `font` use 8 bit unsigned integer as indexes. This difference is the reason why those functions are limited to a portion of the spritesheet.
+- local indexing: `map`, `ttri` with `texsrc=1` and `font` use 8 bit unsigned integer as indexes. This difference is the reason why those functions are limited to a portion of the spritesheet.
 
 The blit segment modifies how indexes are interpreted.
 
