@@ -12,6 +12,11 @@ More on the left there are two other options:
 - **Show/Hide Grid** toggle the visibility of the grid overlay on the map.
 - **Full World Map** switch to a full world map view for a broader perspective.
 
+## Map coordinates
+The map can be up to 240 cells wide by 136 deep, each cell being 8×8 pixels. Only 30x17 cells appear on screen at a time.
+
+![XYmap_coordinates](https://github.com/nesbox/TIC-80/assets/26139286/e83ef43a-07f1-480c-9da1-9888406d3d47)
+
 ## Bankswitching
 
 [PRO version](https://github.com/nesbox/TIC-80/wiki/PRO-Version) allows to use 8 [memory banks](https://github.com/nesbox/TIC-80/wiki/Bankswitching) for larger map space.
