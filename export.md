@@ -10,14 +10,14 @@ Options (choose 1):
 * `binary` export binary segment for WASM cartridges.
 * `tiles | sprites | mapimg` export [tiles](https://github.com/nesbox/TIC-80/wiki/Sprite-editor), [sprites](https://github.com/nesbox/TIC-80/wiki/Sprite-editor) or [map](https://github.com/nesbox/TIC-80/wiki/Map-Editor) as image.
 * `map` export [map](https://github.com/nesbox/TIC-80/wiki/Map-Editor) as `.map` file.
-* `sfx | music` export [sfx](https://github.com/nesbox/TIC-80/wiki/SFX-editor) or [music](https://github.com/nesbox/TIC-80/wiki/Music-editor) as `.wav` file.
+* `sfx | music` export [sfx](https://github.com/nesbox/TIC-80/wiki/SFX-editor) or [music](https://github.com/nesbox/TIC-80/wiki/Music-editor) as `.wav` file. Set `id` option to choose the sfx id or music track.
 * `screen` export [cover image](https://github.com/nesbox/TIC-80/wiki/Cover-image) as image.
 * `help` export help in a markdown file with console commands, API functions and much more.
 
 Fully optional:  
 * `bank` Choose the [bank](https://github.com/nesbox/TIC-80/wiki/Bankswitching) from witch you want to export.
 * `vbank` Choose the [VRAM bank](https://github.com/nesbox/TIC-80/wiki/RAM#vram) from witch you want to export.
-* `id` for sfx or music exports. Choose the sfx id or music track you want to export.
+* `id` to choose the sfx id or music track you want to export.
 * `alone` Use `alone=1` to export the game without the editors [[PRO version](https://github.com/nesbox/TIC-80/wiki/PRO-Version)]. Users won't be able to see/edit your code/sprites/map/sfx/music.
 
 ## Description
