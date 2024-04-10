@@ -49,8 +49,8 @@ Callbacks are functions that your game defines and that TIC-80 calls automatical
 * [spr](spr) - Draw a sprite or composite sprite
 * [tri](tri) - Draw a filled triangle
 * [trib](trib) - Draw a triangle border (0.90)
-* [textri](textri) - Draw a triangle filled with texture
-
+* [textri](textri) - *(deprecated as of 1.0, use `ttri` now instead)*
+* [ttri](ttri) - Draw a triangle filled with texture
 
 #### Input
 
