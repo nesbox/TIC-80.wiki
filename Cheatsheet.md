@@ -133,7 +133,7 @@ flags   = 1<<6 -- 64
 screen  = 1<<7 -- 128 (as of 0.90)
 ```
 
-`textri x1 y1 x2 y2 x3 y3 u1 v1 u2 v2 u3 v3 [use_map=false] [transparent=-1]`
+`ttri x1 y1 x2 y2 x3 y3 u1 v1 u2 v2 u3 v3 [texsrc=0] [chromakey=-1] [z1=0] [z2=0] [z3=0]`
 
 `time -> milliseconds`
 
