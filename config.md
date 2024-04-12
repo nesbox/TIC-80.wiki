@@ -9,10 +9,10 @@
 
 TIC-80 can be modified by editing the configuration file. Save the file to apply modifications.
 
+![config_demo](https://github.com/nesbox/TIC-80/assets/26139286/c4870ea9-efa1-4586-a853-125040cc499c)
+
 The `config` command also allows to edit the Hello World default cart thanks to the `default` parameter.
 
-
-![config_demo](https://github.com/nesbox/TIC-80/assets/26139286/c4870ea9-efa1-4586-a853-125040cc499c)
 
 # Configuration parameters
 ## Color Parameters
@@ -101,4 +101,4 @@ You can deeply modify your configuration file to create a [theme](https://github
 When TIC-80 is updated to a new version, the configuration file is reset as it can be updated too.
 In order to keep your previous configuration, you need to copy-paste your previous configuration file to the new version.
 
-The `config.tic` files are in the `.local/<version_number>/` folder of the `TIC-80` folder that you can access by typing `folder` in the console. .local is an hidden folder. Ways to access hidden folders depends on your operating system.
+The path to the `config.tic` file is displayed by the `config` command. This path is `.local/<version_number>/` in the `TIC-80` folder that you can access by typing `folder` in the console. `.local` is an hidden folder. Ways to access hidden folders depends on your operating system.
