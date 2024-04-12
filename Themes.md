@@ -2,7 +2,7 @@ You can create your own theme by modifying the [configuration file](https://gith
 
 ## Use Shared Themes
 Use other's themes by replacing your configuration cart by the theme cart.  
-The `config.tic` files are in the `.local/<version_number>/` folder of the TIC-80 folder that you can access by typing `folder` in the console. `.local` is an hidden folder. Ways to access hidden folders depends on your operating system.
+The path to the `config.tic` file is displayed by the `config` command.
 
 You can also choose to use only part of the theme by using the `load` [function](https://github.com/nesbox/TIC-80/wiki/Console#cart-editing) to load only the code, sprites, palette... to your `config.tic` cart.
 
