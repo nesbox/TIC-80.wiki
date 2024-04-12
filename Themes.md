@@ -2,9 +2,11 @@ You can create your own theme by modifying the [configuration file](https://gith
 
 ## Use Shared Themes
 Use other's themes by replacing your configuration cart by the theme cart.  
-The path to the `config.tic` file is displayed by the `config` command.
+The path to the `config.tic` file is displayed by the `config` command. 
 
-You can also choose to use only part of the theme by using the `load` [function](https://github.com/nesbox/TIC-80/wiki/Console#cart-editing) to load only the code, sprites, palette... to your `config.tic` cart.
+![Use_theme](https://github.com/nesbox/TIC-80/assets/26139286/0e1188ac-850a-43b5-a741-ff4d43453165)
+
+You can also choose to use only part of the theme by using the `load` [function](https://github.com/nesbox/TIC-80/wiki/load) to load only the code, sprites, palette... to your `config.tic` cart.
 
 ## Example Themes
 Share your theme here.
