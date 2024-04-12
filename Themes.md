@@ -39,7 +39,7 @@ After canceling the Descriptive theme, I got this idea.
 
 Can't give the link, because in progress.
 
-## Editors as cover image
+## Editor screenshot as cover image
 Running a cart with an empty `TIC()` function will display the cover, or if there is no cover, it will keep the screen as it is.
 Therefore one can switch to the editor of choice, run the game with empty `TIC()` function to get the editor displayed in game and press F7 to get this editor as cover.
 ```lua
