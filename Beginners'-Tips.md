@@ -9,7 +9,7 @@ TIC-80 has a native screen resolution of 240 pixels wide by 136 pixels tall. The
 Here are some essential console commands:
 
 ```plaintext
-`new lua`           Create a new cart using Lua (works with lua, ruby, js, moon, fennel, scheme, squirrel, wren, wasm, janet, python).
+`new lua`           Create a new cart using Lua (works with lua, python, ruby, js, moon, fennel, scheme, squirrel, wren, wasm, janet).
 `save mycart`       Save and name the cart as "mycart" (Hotkey: CTRL+S).
 `run`               Run the cart (Hotkey: CTRL+R/ENTER).
 `folder`            Open the working directory in OS, where TIC files are saved.
