@@ -2,7 +2,7 @@
 
 ## Parameters
 Required:  
-* `<outfile>` output file name.
+* `<outfile>` output file name, with no file extension (especially not .tic).
 
 Options (choose 1):  
 * `win | winxp | linux | rpi | mac` export currently loaded cart as native build for the platform of your choice.
@@ -25,3 +25,5 @@ Fully optional:
 Export currently loaded cart to HTML or as a native build.  
 Export sprites, map or cover as image. Export sfx or music to wav files. Use [import](https://github.com/nesbox/TIC-80/wiki/import) to import these files to another cart or use [load](https://github.com/nesbox/TIC-80/wiki/load) to load data directly from a cart to an other one.  
 Export help in a markdown file.
+
+NOTE: Do not export over your saved cart you could loose the data. Exported files don't need `.tic` file extension.
