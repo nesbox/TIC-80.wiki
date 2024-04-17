@@ -12,7 +12,7 @@ Options (choose 1):
 * `map` export [map](https://github.com/nesbox/TIC-80/wiki/Map-Editor) as `.map` file.
 * `sfx | music` export [sfx](https://github.com/nesbox/TIC-80/wiki/SFX-editor) or [music](https://github.com/nesbox/TIC-80/wiki/Music-editor) as `.wav` file. Set `id` option to choose the sfx id or music track.
 * `screen` export [cover image](https://github.com/nesbox/TIC-80/wiki/Cover-image) as image.
-* `help` export help in a markdown file with console commands, API functions and much more.
+* `help` export help content in a markdown file with console commands, API functions and much more.
 
 Fully optional:  
 * `bank` Choose the [bank](https://github.com/nesbox/TIC-80/wiki/Bankswitching) from witch you want to export.
@@ -24,6 +24,8 @@ Fully optional:
 
 Export currently loaded cart to HTML or as a native build.  
 Export sprites, map or cover as image. Export sfx or music to wav files. Use [import](https://github.com/nesbox/TIC-80/wiki/import) to import these files to another cart or use [load](https://github.com/nesbox/TIC-80/wiki/load) to load data directly from a cart to an other one.  
-Export help in a markdown file.
+Export the help content about API functions, console command and more in a markdown file.
 
 NOTE: Do not export over your saved cart you could loose the data. Exported files don't need `.tic` file extension.
+
+Use `save <outfile>.png` to export your cart as a png file that can be loaded by TIC-80.
