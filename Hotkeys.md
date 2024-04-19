@@ -77,7 +77,7 @@ SCROLL                  Canvas zoom.
 ### Map Editor
 ```
 SHIFT                   Show tilesheet.
-CTRL+CLICK              Replace all identical tiles.
+CTRL+CLICK              Replace all identical tiles (when the Fill tool [4] is selected).
 `                       Show/hide grid.
 TAB/SCROLL              Switch to full world map.
 1                       Select draw.
