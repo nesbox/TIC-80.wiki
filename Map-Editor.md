@@ -24,7 +24,7 @@ The map can be up to 240 cells wide by 136 deep, each cell being 8×8 pixels. On
 ## Hotkeys
 ```
 SHIFT                   Show tilesheet.
-CTRL+CLICK              Replace all identical tiles.
+CTRL+CLICK              Replace all identical tiles (when the Fill tool [4] is selected).
 `                       Show/hide grid.
 TAB/SCROLL              Switch to full world map.
 1                       Select draw.
