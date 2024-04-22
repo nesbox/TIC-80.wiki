@@ -4,7 +4,7 @@
 
 ## Parameters
 Required:
-* `<cart>` input cart name. There is no need to type the `.tic` extension.
+* `<cart>` input cart name. `.tic` extension will be added if no extension is used. You can also load `.png` carts.
 
 Optional (1 max):
 * `code | tiles | sprites | map | sfx | music | palette | flags` load [code](https://github.com/nesbox/TIC-80/wiki/Code-Editor), [tiles](https://github.com/nesbox/TIC-80/wiki/Sprite-editor), [sprites](https://github.com/nesbox/TIC-80/wiki/Sprite-editor), [map](https://github.com/nesbox/TIC-80/wiki/Map-Editor), [sfx](https://github.com/nesbox/TIC-80/wiki/SFX-editor), [music](https://github.com/nesbox/TIC-80/wiki/Music-editor), [palette](https://github.com/nesbox/TIC-80/wiki/Sprite-editor), [flags](https://github.com/nesbox/TIC-80/wiki/Sprite-editor) from input cart.
