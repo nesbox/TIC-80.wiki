@@ -29,3 +29,9 @@ Export the help content about API functions, console command and more in a markd
 NOTE: Do not export over your saved cart you could loose the data. Exported files don't need `.tic` file extension.
 
 Use `save <outfile>.png` to export your cart as a png file that can be loaded by TIC-80.
+
+## Export music
+When you export music, there is no command parameter to choose to sustain notes between frames, but the sustain setting is taken from the editor (at the top right). 
+
+![screen3](https://github.com/nesbox/TIC-80/assets/26139286/c29b4c97-d259-4692-9ab6-c4ea2b81233e)
+
