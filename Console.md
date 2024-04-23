@@ -8,7 +8,7 @@
 |----------|------------------------------------------------------|-------------------------------------------------------------|
 | `new`    | Creates a new [Hello World cartridge](hello-world).  | `new  < lua \| python \| ruby \| js \| moon \| fennel \| scheme \| squirrel \| wren \| wasm \| janet >` |
 | `load`   | [Load](https://github.com/nesbox/TIC-80/wiki/load) cartridge <cart> from the local filesystem (there's no need to type the .tic extension). You can also load just the data (sprites, map etc) from another cart. | `load <cart> [ code \| tiles \| sprites \| map \| sfx \| music \| palette \| flags \| screen ]` |
-| `save`   | Save cartridge <cart> to the local filesystem, use `.lua .py .rb .js .moon .fnl .nut .wren .wasmp` cart extension to save it in text format to use an [external editor](https://github.com/nesbox/TIC-80/wiki/External-Editor) **[[PRO version](PRO-Version)]**. Use `.png` to save it in a png cartridge. | `save <cart>` |
+| `save`   | [Save](https://github.com/nesbox/TIC-80/wiki/save) cartridge <cart> to the local filesystem, use `.lua .py .rb .js .moon .fnl .nut .wren .wasmp` cart extension to save it in text format to use an [external editor](https://github.com/nesbox/TIC-80/wiki/External-Editor) **[[PRO version](PRO-Version)]**. Use `.png` to save it in a png cartridge. | `save <cart>` |
 | `edit`   | Switches to the code editor.                         | `edit`                                                      |
 | `run`    | Run current project.                                 | `run`                                                       |
 | `resume` | Resume last loaded project.                          | `resume`                                                    |
