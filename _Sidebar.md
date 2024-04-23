@@ -17,13 +17,13 @@
 
 > [All commands](https://github.com/nesbox/TIC-80/wiki/Console)
 
-> [config](https://github.com/nesbox/TIC-80/wiki/config)&nbsp;|
-[menu](https://github.com/nesbox/TIC-80/wiki/TIC%E2%80%9080-Menu)&nbsp;|
-[save](https://github.com/nesbox/TIC-80/wiki/save)&nbsp;|
-[surf](https://github.com/nesbox/TIC-80/wiki/surf)&nbsp;|
+> [save](https://github.com/nesbox/TIC-80/wiki/save)&nbsp;|
+[export](https://github.com/nesbox/TIC-80/wiki/export)&nbsp;|
 [load](https://github.com/nesbox/TIC-80/wiki/load)&nbsp;|
 [import](https://github.com/nesbox/TIC-80/wiki/import)&nbsp;|
-[export](https://github.com/nesbox/TIC-80/wiki/export)&nbsp;|
+[menu](https://github.com/nesbox/TIC-80/wiki/TIC%E2%80%9080-Menu)&nbsp;|
+[config](https://github.com/nesbox/TIC-80/wiki/config)&nbsp;|
+[surf](https://github.com/nesbox/TIC-80/wiki/surf)&nbsp;|
 [eval](https://github.com/nesbox/TIC-80/wiki/eval)&nbsp;
 
 * [Themes](https://github.com/nesbox/TIC-80/wiki/Themes)
