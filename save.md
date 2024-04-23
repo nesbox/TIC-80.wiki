@@ -3,7 +3,7 @@
 ## Parameters
 Required:
 * `<cart>` input cart name. `.tic` extension will be added if no extension is used.
-    * Use `.png` file extension to save as png cart.
+    * Use `.png` file extension to save as [png cart](https://github.com/nesbox/TIC-80/wiki/save#save-as-png-cart).
     * Use `.lua`, `.py` `.rb`, `.js`, `.moon`, `.fnl`, `.nut`, `.wren`, `.wasmp` cart extension to save it in text format to use an [external editor](https://github.com/nesbox/TIC-80/wiki/External-Editor) [[PRO version](https://github.com/nesbox/TIC-80/wiki/PRO-Version)]. See [supported languages](https://github.com/nesbox/TIC-80/wiki/Supported-Languages) page for the full list of languages.
 
 ## Description
