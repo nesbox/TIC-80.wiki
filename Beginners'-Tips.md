@@ -1,4 +1,5 @@
 People learn in different ways, and some enjoy finding things out on their own. This page aims to have the most important information everyone needs to begin well, a few tips that are easy to miss, not more.  
+If you are new to programming, have a look at the [beginners tutorials](https://github.com/nesbox/TIC-80/wiki/tutorials#beginners-tutorials) instead.
 
 ## Display
 TIC-80 has a native screen resolution of 240 pixels wide by 136 pixels tall. The screen origin is at top-left, with x coordinates running left to right and y coordinates from top to bottom.
