@@ -43,16 +43,11 @@ See the [Bits Per Pixel](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel) p
 If you don't like the default palette and would like to use a custom palette for all your projects, you can modify the default cart template and therefore its palette, using `config default` command.
 Do not forget to save.
 
-# Custom Colors in Code Editor
+# TIC-80 Themes
 
-Colors used in the code editor can be configured using the [configuration file](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge#color-parameters).
+Colors used in the code editor can be configured using the [configuration file](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge#color-parameters). One can also change the configuration file palette to customize all editors.
 
 ![config_color](https://github.com/nesbox/TIC-80/assets/26139286/392ea49d-d0ff-424c-a192-076448732435)
-
-See also:
-
-- online [TIC-80 palette-editing tool](https://aaronsnoswell.github.io/blog/tic-80-color-palette-tool).
-- Another [TIC-80 palette editor](https://childishgiant.github.io/tic-80-palette-editor/)
 
 # Palettes
 
@@ -92,3 +87,6 @@ Some old cartridges may still use this palette for backwards compatibility.
 
 ### Other palettes
 Find other palettes on [Lospec website](https://lospec.com/palette-list) where you can set the number of colors to be exactly 16 and download the hex file which content can be copy-pasted to the sprite editor.
+
+### Online palette editor
+[TIC-80 palette editor](https://childishgiant.github.io/tic-80-palette-editor/)
