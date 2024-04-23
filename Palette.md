@@ -45,7 +45,7 @@ Do not forget to save.
 
 # TIC-80 Themes
 
-Colors used in the code editor can be configured using the [configuration file](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge#color-parameters). One can also change the configuration file palette to customize all editors.
+Colors used in the code editor can be configured using the [configuration file](https://github.com/nesbox/TIC-80/wiki/config#themes). One can also change the configuration file palette to customize all editors.
 
 <img src="https://github.com/nesbox/TIC-80/assets/26139286/cfdad03e-a25c-41d8-befc-5c7c34f812a5" width="510">
 
