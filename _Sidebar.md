@@ -18,6 +18,7 @@
 
 > [config](https://github.com/nesbox/TIC-80/wiki/config)&nbsp;|
 [menu](https://github.com/nesbox/TIC-80/wiki/TIC%E2%80%9080-Menu)&nbsp;|
+[save](https://github.com/nesbox/TIC-80/wiki/save)&nbsp;|
 [surf](https://github.com/nesbox/TIC-80/wiki/surf)&nbsp;|
 [load](https://github.com/nesbox/TIC-80/wiki/load)&nbsp;|
 [import](https://github.com/nesbox/TIC-80/wiki/import)&nbsp;|
