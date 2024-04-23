@@ -1,4 +1,9 @@
-You can create your own theme by modifying the [configuration file](https://github.com/nesbox/TIC-80/wiki/config).
+You can create your own theme by modifying the [configuration file](https://github.com/nesbox/TIC-80/wiki/config).  
+It is possible to modify:
+* Sprites like: cursor, fonts, virtual keyboard, buttons, icons…
+* The palette
+* The SFX
+* The screen size…
 
 ## Use Shared Themes
 Use other's themes by replacing your configuration cart by the theme cart.  
