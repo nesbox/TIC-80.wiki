@@ -78,7 +78,7 @@ GAMEPAD=
 Sets the transparency of the gamepad buttons showing on screen on Android. The value can be [0,255], 0 is fully transparent and 255 is totally opaque.
 
 # Sprites and SFX
-You can also change TIC-80 sound effects and sprites like the cursor.
+You can also change TIC-80 sound effects and sprites like the cursor as well as the palette.
 
 ![config_editors_demo](https://github.com/nesbox/TIC-80/assets/26139286/b28b77fe-17ae-45ef-b366-d7dbb533555e)
 
@@ -92,7 +92,7 @@ If you are using indentation-sensitive languages like python, you might want the
 NOTE that it will change how tabs appear everywhere, not only in the code editor.
 
 # Themes
-You can deeply modify your configuration file to create a [theme](https://github.com/nesbox/TIC-80/wiki/Themes) that you can [share with others](https://github.com/nesbox/TIC-80/wiki/Themes#example-themes).
+You can deeply modify your configuration file by editing the palette, sprites and parameters to create a [theme](https://github.com/nesbox/TIC-80/wiki/Themes) that you can [share with others](https://github.com/nesbox/TIC-80/wiki/Themes#example-themes).
 
 <img src="https://github.com/nesbox/TIC-80/assets/26139286/cfdad03e-a25c-41d8-befc-5c7c34f812a5" width="510">
 
