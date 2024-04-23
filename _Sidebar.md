@@ -1,5 +1,6 @@
 [Home](Home)<br>
-
+[Beginners' Tips](https://github.com/nesbox/TIC-80/wiki/Beginners'-Tips)<br>
+ 
 **Built-in Editors**
 
 > [Code](https://github.com/nesbox/TIC-80/wiki/Code-Editor)&nbsp;|
@@ -44,8 +45,7 @@
 
 **Other**
 
-> [Beginners' Tips](https://github.com/nesbox/TIC-80/wiki/Beginners'-Tips)&nbsp;|
- [Tutorials](tutorials)&nbsp;|
+> [Tutorials](tutorials)&nbsp;|
  [Code Snippets](code-examples-and-snippets)&nbsp;|
  [Libraries](libraries)&nbsp;|
  [External Tools](tools)
