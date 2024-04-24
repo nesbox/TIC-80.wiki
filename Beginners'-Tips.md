@@ -71,7 +71,11 @@ ESC+F1              Switch to editor while in-game.
 F1/F2/F3/F4/F5      Show code/sprite/map/sfx/music editor.
 CTRL+R/ENTER        Run cart.
 CTRL+S              Save cart.
+CTRL+O              In code editor: show and navigate outline of code. One of the best ways to navigate through code in TIC-80.
 ```
+
+![outline](https://github.com/nesbox/TIC-80/assets/26139286/b95fd503-4cfa-4dee-b46e-42672f264ff3)
+
 
 [Find more hotkeys here.](https://github.com/nesbox/TIC-80/wiki/Hotkeys)
 
