@@ -50,7 +50,7 @@ CTRL+A                  Select all.
 CTRL+F1                 Bookmark current line.
 F1                      Move to next bookmark.
 CTRL+B                  Show bookmark list.
-CTRL+O                  Show code outline.
+CTRL+O                  Show code outline and navigate functions.
 CTRL+TAB                Indent line.
 CTRL+SHIFT+TAB          Unindent line.
 CTRL+/                  Comment/Uncomment line.
@@ -59,6 +59,10 @@ SCROLL WHEEL            Vertical scrolling.
 SHIFT+SCROLL WHEEL      Horizontal scrolling.
 CTRL+L                  Center screen on cursor.
 ```
+Outline usage:  
+![outline](https://github.com/nesbox/TIC-80/assets/26139286/c70c8cee-770b-4465-9698-69e699fcfc7f)
+
+
 ### Sprite Editor
 ```
 TAB                     Switch tiles/sprites.
