@@ -77,3 +77,8 @@ These tutorials are designed to teach programming with TIC-80 and therefore do n
 | Tutorial | Natural<br />Language | Programming<br />Language | Author | Screenshot |
 |:---:|:---:|:---:|:---:|:---:|
 | [Programmation en TIC80](https://www.youtube.com/watch?v=71xdbiTM7wk&list=PLUvvCAfoufvBxWwF_qXvqlDCntd6pvVk5)<br />Vidéo | Français | **Lua** | [@eric-studio40a](https://www.youtube.com/@eric-studio40a/about) | <img src="https://github.com/nesbox/TIC-80/assets/26139286/a1fa4178-a332-4fad-a8ae-16ea158e1ecd" width="240"> |
+
+## Tutorials non-specific to TIC-80
+| Tutorial | Comment | Author | Screenshot |
+|:---:|:---:|:---:|:---:|
+| [Platformer-toolkit](https://gmtk.itch.io/platformer-toolkit) | Interactive video essay about how platformer characters are designed. Adjust over 30 variables that drive the hero’s movement. | GMTK | <img src="https://github.com/nesbox/TIC-80/assets/26139286/c68f4d94-373e-440c-87e6-927ac10874a9" width="240"> |
