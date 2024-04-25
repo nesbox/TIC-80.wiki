@@ -78,7 +78,13 @@ These tutorials are designed to teach programming with TIC-80 and therefore do n
 |:---:|:---:|:---:|:---:|:---:|
 | [Programmation en TIC80](https://www.youtube.com/watch?v=71xdbiTM7wk&list=PLUvvCAfoufvBxWwF_qXvqlDCntd6pvVk5)<br />Vidéo | Français | **Lua** | [@eric-studio40a](https://www.youtube.com/@eric-studio40a/about) | <img src="https://github.com/nesbox/TIC-80/assets/26139286/a1fa4178-a332-4fad-a8ae-16ea158e1ecd" width="240"> |
 
-## Tutorials non-specific to TIC-80
+## Good tutorials non-specific to TIC-80
 | Tutorial | Comment | Author | Screenshot |
 |:---:|:---:|:---:|:---:|
 | [Platformer-toolkit](https://gmtk.itch.io/platformer-toolkit) | Interactive video essay about how platformer characters are designed. Adjust over 30 variables that drive the hero’s movement. | GMTK | <img src="https://github.com/nesbox/TIC-80/assets/26139286/c68f4d94-373e-440c-87e6-927ac10874a9" width="240"> |
+[Pixel Art Tutorials](https://lospec.com/pixel-art-tutorials/author/pedro-medeiros) | The biggest collection of pixel art tutorials on the net! | Pedro Medeiros | <img src="https://github.com/nesbox/TIC-80/assets/26139286/5608b1b6-b207-495e-b29f-b9c4d72eeb5e" width="240"> |
+| [Introduction to the A* Algorithm](https://www.redblobgames.com/pathfinding/a-star/introduction.html) | Tutorial about the A* pathfinding algorithm | Red Blob Games | <img src="https://github.com/nesbox/TIC-80/assets/26139286/61cf4f9b-c182-4cf9-8637-5166c506012f" width="240"> |
+| [The Guide to Implementing 2D Platformers](https://www.gamedev.net/tutorials/_/technical/game-programming/the-guide-to-implementing-2d-platformers-r2936/) | Great technical article explaining multiple in-depth collision approaches. | gdarchive | <img src="https://github.com/nesbox/TIC-80/assets/26139286/36f2228e-0497-44c8-af75-f33017a05707" width="240"> |
+| [Swept AABB Collision Detection and Response](https://www.gamedev.net/tutorials/programming/general-and-gameplay-programming/swept-aabb-collision-detection-and-response-r3084/) | Swept AABB collision detection tutorial assuming you understand the AABB algorithm | stu_pidd_cow | <img src="https://github.com/nesbox/TIC-80/assets/26139286/3e751276-7ee8-4af6-bb87-c2e639ea3f64" width="240"> |
+
+
