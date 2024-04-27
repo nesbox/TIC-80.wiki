@@ -19,6 +19,18 @@ This function will draw text to the screen using the foreground spritesheet as t
 * There may never be more than 128 ASCII characters within a single **font()** call. The first 32 ASCII characters, which serve as object characters, are unused by text, therefore effectively only 96 characters are available for text.
 
 For list of ASCII codes, please refer to [this link](https://simple.m.wikipedia.org/wiki/ASCII#Extended_ASCII).
+
+## Font color
+You can change the font color with `poke4` by swapping the color of the font sprites before using `font` and swapping back afterward.
+```lua
+sprite_color=12 --color of you font sprites in sprite editor
+new_color=3 --color you want to use
+poke4(0x3FF0*2+initial_color,new_color) -- swaps sprite_color and new_color
+font(...)
+poke4(0x3FF0*2+new_color,initial_sprite_color) -- change it back
+
+```
+
 ## Example
 ![Example](https://i.imgur.com/2DVaG8J.png)
 
