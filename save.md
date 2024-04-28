@@ -7,7 +7,8 @@ Required:
     * Use `.lua`, `.py` `.rb`, `.js`, `.moon`, `.fnl`, `.nut`, `.wren`, `.wasmp` cart extension to save it in text format to use an [external editor](https://github.com/nesbox/TIC-80/wiki/External-Editor) [[PRO version](https://github.com/nesbox/TIC-80/wiki/PRO-Version)]. See [supported languages](https://github.com/nesbox/TIC-80/wiki/Supported-Languages) page for the full list of languages.
 
 ## Description
-Save cartridge to the local filesystem.
+Save cartridge to the local filesystem.  
+Hotkey: `CTRL+S`
 
 ## Related commands
 
