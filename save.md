@@ -23,4 +23,4 @@ You can drag this cart to tic80.exe as an example:
 
 ![motion](https://github.com/nesbox/TIC-80/assets/26139286/7fe03dd1-4af7-420b-898b-369be200a567)
 
-The cart data are stored in the chunk of the png file.
+The cart data are stored in the chunk of the png file therefore you can create your own image too like https://github.com/nesbox/TIC-80/discussions/2549.
