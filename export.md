@@ -8,10 +8,10 @@ Options (choose 1):
 * `win | winxp | linux | rpi | mac` export currently loaded cart as native build for the platform of your choice.
 * `html` export cart to HTML.
 * `binary` export binary segment for WASM cartridges.
-* `tiles | sprites | mapimg` export [tiles](https://github.com/nesbox/TIC-80/wiki/Sprite-editor), [sprites](https://github.com/nesbox/TIC-80/wiki/Sprite-editor) or [map](https://github.com/nesbox/TIC-80/wiki/Map-Editor) as image.
+* `tiles | sprites | mapimg` export [tiles](https://github.com/nesbox/TIC-80/wiki/Sprite-editor), [sprites](https://github.com/nesbox/TIC-80/wiki/Sprite-editor) or [map](https://github.com/nesbox/TIC-80/wiki/Map-Editor) as png image.
 * `map` export [map](https://github.com/nesbox/TIC-80/wiki/Map-Editor) as `.map` file.
 * `sfx | music` export [sfx](https://github.com/nesbox/TIC-80/wiki/SFX-editor) or [music](https://github.com/nesbox/TIC-80/wiki/Music-editor) as `.wav` file. Set `id` option to choose the sfx id or music track. See [below](https://github.com/nesbox/TIC-80/wiki/export#export-music) to change the sustain music setting.
-* `screen` export [cover image](https://github.com/nesbox/TIC-80/wiki/Cover-image) as image.
+* `screen` export [cover image](https://github.com/nesbox/TIC-80/wiki/Cover-image) as png image.
 * `help` export help content in a markdown file with console commands, API functions and much more.
 
 Fully optional:  
