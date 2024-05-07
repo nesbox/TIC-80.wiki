@@ -1,4 +1,10 @@
-On this page you will find various tutorials by the community for TIC-80, from [beginners tutorials](https://github.com/nesbox/TIC-80/wiki/Tutorials#beginners-tutorials) to [full games tutorials](https://github.com/nesbox/TIC-80/wiki/Tutorials#full-games-tutorials), as well as [mechanics/tools tutorials](https://github.com/nesbox/TIC-80/wiki/Tutorials#mechanicstools-tutorials) and [non-English tutorials](https://github.com/nesbox/TIC-80/wiki/Tutorials#non-english-tutorials).  
+On this page you will find various tutorials by the community for TIC-80.
+* [Beginners tutorials](https://github.com/nesbox/TIC-80/wiki/Tutorials#beginners-tutorials)
+* [Full games tutorials](https://github.com/nesbox/TIC-80/wiki/Tutorials#full-games-tutorials)
+* [Mechanics/tools tutorials](https://github.com/nesbox/TIC-80/wiki/Tutorials#mechanicstools-tutorials)
+* [Non-English tutorials](https://github.com/nesbox/TIC-80/wiki/Tutorials#non-english-tutorials)
+* [Tutorials non specific to TIC-80](https://github.com/nesbox/TIC-80/wiki/tutorials#good-tutorials-non-specific-to-tic-80)
+
 If you have written a tutorial you'd like to share, please add it to the list below.
 
 If you have specific questions, you can find assistance on the [discord](https://discord.gg/HwZDw7n4dN), which is an active community, or on [telegram](https://t.me/tic80), [itch.io](https://nesbox.itch.io/tic80/community) and [github](https://github.com/nesbox/TIC-80/discussions).
