@@ -10,11 +10,11 @@ On mobile you might need to change the [input tag](https://github.com/nesbox/TIC
 You can also do it programmatically using `sync(128,0,true)` in your code.
 
 ## From an external image
-If you have an image you want to use as cover image, let's say `file.png` in your TIC-80 folder, then in the console use `import screen file.png` command.  
+Use [import](https://github.com/nesbox/TIC-80/wiki/import) command to import an image you want to use as cover image. To use `file.png` as cover, in the console use `import screen file.png` command. The image should be in png format and 240×136 pixels size.  
 Note that you can use [external tools](https://github.com/nesbox/TIC-80/wiki/Tools) to convert a high resolution image to TIC-80 format.
 
 ## From another cart
-Open your cart in TIC-80 and then load the cover of another cart with `load other_cart.tic screen`.
+Open your cart in TIC-80 and then [load](https://github.com/nesbox/TIC-80/wiki/load) the cover of another cart with `load other_cart.tic screen`.
 
 ## About import/load
 While importing images or loading from another cart, colors are merged to the closest color of the palette.  
