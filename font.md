@@ -31,6 +31,30 @@ poke4(0x3FF0*2+new_color,initial_color) -- change it back
 
 ```
 
+## 1 Bit Per Pixel
+Save sprite space by using the 1 [bit per pixel](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel) setting.
+
+* In sprite editor advanced mode chose the 1BPP setting and draw your font here.
+* Then define functions to switch to 1bpp or 4bpp:
+```lua
+function set1bpp()
+ poke4(2 * 0x3ffc, 8) -- 0b1000
+end
+
+function set4bpp()
+ poke4(2 * 0x3ffc, 2) -- 0b0010
+end
+```
+* Use these function before and after using font
+```lua
+set1bpp()
+font("Hello font!", 84, 84)
+set4bpp()
+```
+
+![video21](https://github.com/nesbox/TIC-80/assets/26139286/2b356fff-d76d-4719-ba75-8e053dd3d16c)
+
+
 ## Example
 ![Example](https://i.imgur.com/2DVaG8J.png)
 
@@ -62,25 +86,3 @@ function TIC()
 end
 ```
 
-## Use 1 bit per pixel
-Save sprite space by using the 1 [bit per pixel](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel) setting.
-
-* In sprite editor advanced mode chose the 1BPP setting and draw your font here.
-* Then define functions to switch to 1bpp or 4bpp:
-```lua
-function set1bpp()
- poke4(2 * 0x3ffc, 8) -- 0b1000
-end
-
-function set4bpp()
- poke4(2 * 0x3ffc, 2) -- 0b0010
-end
-```
-* Use these function before and after using font
-```lua
-set1bpp()
-font("Hello font!", 84, 84)
-set4bpp()
-```
-
-![video21](https://github.com/nesbox/TIC-80/assets/26139286/2b356fff-d76d-4719-ba75-8e053dd3d16c)
