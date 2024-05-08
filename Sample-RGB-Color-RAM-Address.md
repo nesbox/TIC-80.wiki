@@ -13,6 +13,17 @@ To learn more please see [RAM: Palette](ram#palette).
 
 ## Examples
 
+### Swapping two colors
+You can swap two colors of the palette to use an alternative version of a sprite or tile and swap it back afterward.
+```lua
+initial_color=12 --initial color of your sprite you want to change
+new_color=3 --color you want to use
+poke4(0x3FF0*2+initial_color,new_color) -- swaps initial_color and new_color
+sprite(...)
+poke4(0x3FF0*2+new_color,initial_color) -- change it back
+
+```
+
 ### Red
 
 ```lua
