@@ -32,11 +32,11 @@ See also:
 - [peek](peek) - Read from a memory address
 
 ## Examples
-- [Edit the palette.](https://github.com/nesbox/TIC-80/wiki/Sample-RGB-Color-RAM-Address)
-- [Change mouse cursor.](https://github.com/nesbox/TIC-80/issues/116#issuecomment-300217670)
-- [Change TIC-80 border color.](https://github.com/nesbox/TIC-80/wiki/display#border-color)  
-- [Change number of bits per pixels.](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel)
-- [Sky gradient.](https://github.com/nesbox/TIC-80/wiki/Sky-gradient)
+- [Edit the palette](https://github.com/nesbox/TIC-80/wiki/Sample-RGB-Color-RAM-Address)
+- [Change mouse cursor](https://github.com/nesbox/TIC-80/issues/116#issuecomment-300217670)
+- [Change TIC-80 border color](https://github.com/nesbox/TIC-80/wiki/display#border-color)  
+- [Change number of bits per pixels](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel)
+- [Sky gradient](https://github.com/nesbox/TIC-80/wiki/Sky-gradient)
 
 #### Glitch effect
 ![BDR_glich_effect](https://github.com/nesbox/TIC-80/assets/26139286/f9fa415f-0383-4a76-8e4b-0a81443c36d1)
