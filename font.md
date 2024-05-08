@@ -25,7 +25,7 @@ You can change the font color with `poke4` by swapping the color of the font spr
 ```lua
 initial_color=12 --color of your font sprites in sprite editor
 new_color=3 --color you want to use
-poke4(0x3FF0*2+initial_color,new_color) -- swaps sprite_color and new_color
+poke4(0x3FF0*2+initial_color,new_color) -- swaps initial_color and new_color in palette
 font(...)
 poke4(0x3FF0*2+new_color,initial_color) -- change it back
 
