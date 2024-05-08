@@ -61,5 +61,26 @@ function TIC()
 	-- scaled up by a factor of 3
 end
 ```
-## Blit Segment
-To use the **font()** function while keeping the tiles used by the custom font minimal, one may opt to manipulate RAM to draw sprites at a lower bit depth. Whichever blit segment local indexing parameter is set, the first foreground tile page relative to the local indexing parameter will be used to render the **font()** function. Positions of ASCII characters relative to a given sprite page remains the same as in 4 bits per pixel (i.e. if blit segment is set to 8, then the characters use sprites within a 16×16 tile perimeter starting with #1024).
+
+## Use 1 bit per pixel
+Save sprite space by using the 1 [bit per pixel](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel) setting.
+
+* In sprite editor advanced mode chose the 1BPP setting and draw your font here.
+* Then define functions to switch to 1bpp or 4bpp:
+```lua
+function set1bpp()
+ poke4(2 * 0x3ffc, 8) -- 0b1000
+end
+
+function set4bpp()
+ poke4(2 * 0x3ffc, 2) -- 0b0010
+end
+```
+* Use these function before and after using font
+```lua
+set1bpp()
+font("Hello font!", 84, 84)
+set4bpp()
+```
+
+![video21](https://github.com/nesbox/TIC-80/assets/26139286/2b356fff-d76d-4719-ba75-8e053dd3d16c)
