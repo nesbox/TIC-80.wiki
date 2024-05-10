@@ -1,5 +1,5 @@
 `menu`  
-or press ESC while in game (while DEV MODE is disabled).
+or press ESC while in game (if DEV MODE is disabled).
 
 # Description
 
