@@ -52,7 +52,7 @@
 
 * [Contributing](https://github.com/nesbox/TIC-80/wiki/Contributing)
 * [Changelog](https://github.com/nesbox/TIC-80/releases)
-* [Nightly Builds](https://nightly.link/nesbox/TIC-80/workflows/build/main)
+* [Current dev version](https://nightly.link/nesbox/TIC-80/workflows/build/main)
 
 ---
 
