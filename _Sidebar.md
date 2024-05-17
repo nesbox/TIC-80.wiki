@@ -42,7 +42,6 @@
 * [Command Line Arguments](https://github.com/nesbox/TIC-80/wiki/Command-line-arguments)
 * [Build Instructions](https://github.com/nesbox/TIC-80#build-instructions)
 
-
 **Other**
 
 > [Tutorials](tutorials)&nbsp;|
@@ -52,7 +51,8 @@
 
 * [Contributing](https://github.com/nesbox/TIC-80/wiki/Contributing)
 * [Changelog](https://github.com/nesbox/TIC-80/releases)
-* [Current dev version](https://nightly.link/nesbox/TIC-80/workflows/build/main)
+* [Current Dev Version](https://nightly.link/nesbox/TIC-80/workflows/build/main)
+* [PRO Version](https://github.com/nesbox/TIC-80/wiki/PRO-Version)
 
 ---
 
