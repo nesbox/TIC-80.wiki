@@ -105,7 +105,7 @@ CTRL+F                  Follow.
 Z,X,C,V,B,N,M           Play notes corresponding to one octave (bottom row of QWERTY layout) in tracker mode.
 S,D,G,H,J               Play notes corresponding to sharps and flats (home row of QWERTY layout) in tracker mode.
 A                       Insert note break (or "stop").
-DELELTE                 Delete selection / selected row.
+DELETE                  Delete selection / selected row.
 BACKSPACE               Delete the row above.
 INSERT                  Insert rows below.
 CTRL+F1                 Decrease notes by Semitone.
