@@ -1,4 +1,4 @@
-On this page you will find various tutorials by the community for TIC-80.
+``On this page you will find various tutorials by the community for TIC-80.
 * [Beginners tutorials](https://github.com/nesbox/TIC-80/wiki/Tutorials#beginners-tutorials)
 * [Full games tutorials](https://github.com/nesbox/TIC-80/wiki/Tutorials#full-games-tutorials)
 * [Mechanics/tools tutorials](https://github.com/nesbox/TIC-80/wiki/Tutorials#mechanicstools-tutorials)
@@ -79,6 +79,9 @@ These tutorials are designed to teach programming with TIC-80 and therefore do n
 | [How to make Scene Manager](https://github.com/ATSxp/My_games_in_TIC-80/wiki/Managing-Scenes)| **Lua** | [@ATS_xp](https://mobile.twitter.com/ATS_xp) |<img src = "https://user-images.githubusercontent.com/92697714/159183836-b9154a91-cc22-4408-b510-9c79f8d72c0d.gif" width = "300">|
 | [Crash course tracking music in TIC-80](https://www.youtube.com/watch?v=V9oAccwjeDA) | - | [psenough](https://www.youtube.com/@psenough/about) | <img src = "https://camo.githubusercontent.com/569cd6da73ebd7d0cbfe61bba4aafc4378fe97b754b8238ce9d4149cf180590c/68747470733a2f2f696d672e796f75747562652e636f6d2f76692f56396f416363776a6544412f302e6a7067" width = "210">|
 | [Managing Scenes](https://github.com/ATSxp/My_games_in_TIC-80/wiki/Managing-Scenes) | **lua** | [ATS](https://github.com/ATSxp) |  |
+|[Machine Learning: Simple Perceptron Learning](https://medium.com/@njihiadavid02/tic-80-machine-learning-perceptron-learning-bb0523cdca3d) | **lua** | [minidavid](https://medium.com/@njihiadavid02) | |
+| [Unit Testing Lua Code](https://medium.com/@njihiadavid02/tic-80-tests-e184f2abda80) | **lua** | [minidavid](https://medium.com/@njihiadavid02) | |
+
 
 ## Non-English Tutorials
 | Tutorial | Natural<br />Language | Programming<br />Language | Author | Screenshot |
