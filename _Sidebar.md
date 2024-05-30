@@ -47,7 +47,8 @@
 > [Tutorials](tutorials)&nbsp;|
  [Code Snippets](code-examples-and-snippets)&nbsp;|
  [Libraries](libraries)&nbsp;|
- [External Tools](tools)
+ [External Tools](tools)&nbsp;|
+ [FFT](fft)
 
 * [Contributing](https://github.com/nesbox/TIC-80/wiki/Contributing)
 * [Changelog](https://github.com/nesbox/TIC-80/releases)
