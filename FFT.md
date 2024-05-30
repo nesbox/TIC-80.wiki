@@ -6,7 +6,7 @@ This feature is off by default; you have to launch TIC-80 with the `--fft` CLI p
 
 Usually you want to capture the loopback, i.e. whatever's playing on your computer.
 
-On Windows, simply use `--fftuseplaybackdevices` to do so. Double-check the console output you're not accidentally capturing your microphone when running without it.
+On Windows, use `--fftuseplaybackdevices` to do so. Double-check the console output you're not accidentally capturing your microphone when running without it.
 
 On Mac, you'll need something like [BlackHole](https://existential.audio/blackhole/), as it's not built-in.
 
