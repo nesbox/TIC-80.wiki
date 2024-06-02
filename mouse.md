@@ -15,6 +15,11 @@ This function returns the mouse coordinates, a boolean value for the state of ea
 
 - [Mouse data in RAM](RAM#mouse)
 
+## Relative mode
+To enable capturing the mouse within the TIC-80 window, and making the coordinates that mouse() returns relative to the movement from the screen center. Useful for 3D games such as a first-person shooter.
+- Enable: `poke(0x7FC3F, 1, 1)`
+- Disable: `poke(0x7FC3F, 0, 1)` (default behavior)
+
 ## Input Tag
 Set the [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata#the-input-tag) `input` tag to `mouse` if you do not use [btn](https://github.com/nesbox/TIC-80/wiki/btn)/[btnp](https://github.com/nesbox/TIC-80/wiki/btnp) or [key](https://github.com/nesbox/TIC-80/wiki/key)/[keyp](https://github.com/nesbox/TIC-80/wiki/keyp) to hide the on-screen gamepad and keyboard on Android devices.
 
