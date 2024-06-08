@@ -11,7 +11,7 @@
 | `save`   | [Save](https://github.com/nesbox/TIC-80/wiki/save) cartridge <cart> to the local filesystem, use `.lua .py .rb .js .moon .fnl .nut .wren .wasmp` cart extension to save it in text format to use an [external editor](https://github.com/nesbox/TIC-80/wiki/External-Editor) **[[PRO version](PRO-Version)]**. Use `.png` to save it in a png cartridge. | `save <cart>` |
 | `edit`   | Switches to the code editor.                         | `edit`                                                      |
 | `run`    | Run current project.                                 | `run`                                                       |
-| `resume` | Resume last loaded project.                          | `resume`                                                    |
+| `resume` | Resume last loaded project. Accepts [reload](Reload) argument in 1.2 or later. | `resume [reload]`                   |
 | `import` | [Import](https://github.com/nesbox/TIC-80/wiki/import) code/images from an external file. See [Importing Images](#importing-images). Use `load` to import code/sprites/music/… from another cart. | `import [ binary \| tiles \| sprites \| map \| code \| screen] <file> [bank=0 x=0 y=0 w=0 h=0 vbank=0]` |
 | `eval` / `=` | Run code. See [Evaluating Code](#evaluating-code). | `eval` / `=`                                              |
 
