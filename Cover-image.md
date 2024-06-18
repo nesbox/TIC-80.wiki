@@ -1,4 +1,4 @@
-The cover image is the image that will be displayed in the [official website](tic80.com) or in the `surf` menu.
+The cover image is the image that will be displayed in the [official website](https://tic80.com/) or in the `surf` menu.
 
 It is necessary for your cart to have a cover image before being uploaded to the TIC-80 website, as well as `title` and `author` tags in the [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata).  
 
@@ -10,7 +10,7 @@ On mobile you might need to change the [input tag](https://github.com/nesbox/TIC
 You can also do it programmatically using `sync(128,0,true)` in your code.
 
 ## From an external image
-Use [import](https://github.com/nesbox/TIC-80/wiki/import) command to import an image you want to use as cover image. To use `file.png` as cover, in the console use `import screen file.png` command. The image should be in png format and 240×136 pixels size.  
+Use [import](https://github.com/nesbox/TIC-80/wiki/import) command to import an image you want to use as cover image. To use `file.png` as cover, in the console use `import screen file.png` command. The image should be in PNG format and 240×136 pixels size.  
 Note that you can use [external tools](https://github.com/nesbox/TIC-80/wiki/Tools) to convert a high resolution image to TIC-80 format.
 
 ## From another cart
