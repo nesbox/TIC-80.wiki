@@ -15,7 +15,7 @@ Fully optional:
 * `bank` Choose the [bank](https://github.com/nesbox/TIC-80/wiki/Bankswitching) to witch you want to import.
 * `x y` position where to import in tiles, sprites or map.
 * `w h` width and height you want to import from the image for tiles, sprites or map.
-* `vbank` Choose the [VRAM bank](https://github.com/nesbox/TIC-80/wiki/RAM#vram) to witch you want to import.
+* `vbank` Choose the [VRAM bank](https://github.com/nesbox/TIC-80/wiki/RAM#vram) to which you want to import.
 
 ## Description
 Import code/images from an external file (not a cart).
