@@ -16,15 +16,19 @@ This function returns the mouse coordinates, a boolean value for the state of ea
 - [Mouse data in RAM](RAM#mouse)
 
 ## Relative mode
-To enable capturing the mouse within the TIC-80 window, and making the coordinates that mouse() returns relative to the movement from the screen center. Useful for 3D games such as a first-person shooter.
+Useful for 3D games such as a first-person shooter. In relative mode the cursor is hidden, the mouse is captured to be kept within the TIC-80 window and `mouse()` returns the offset relative to its previous location. Works even if the mouse is at the edge of the window.
+`mouse()` will output (0,0) if mouse is pending.
+
 - Enable: `poke(0x7FC3F, 1, 1)`
 - Disable: `poke(0x7FC3F, 0, 1)` (default behavior)
-- [Reference](https://github.com/nesbox/TIC-80/issues/986)
+
+
+
 
 ## Input Tag
 Set the [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata#the-input-tag) `input` tag to `mouse` if you do not use [btn](https://github.com/nesbox/TIC-80/wiki/btn)/[btnp](https://github.com/nesbox/TIC-80/wiki/btnp) or [key](https://github.com/nesbox/TIC-80/wiki/key)/[keyp](https://github.com/nesbox/TIC-80/wiki/keyp) to hide the on-screen gamepad and keyboard on Android devices.
 
-## Example
+## Examples
 
 ![mouse_example1](https://github.com/nesbox/TIC-80/assets/26139286/c997c8d4-9969-48d1-8063-7ec355fe9b99)
 
@@ -63,7 +67,37 @@ function TIC()
 end
 ```
 
-## Example
+
+### Relative mode
+
+![video26](https://github.com/nesbox/TIC-80/assets/26139286/f1112dc8-10e1-42cd-9164-ee3080485e0d)
+
+```lua
+-- script:  lua
+
+abs_mode=true
+
+function flip(val)return val>0 and 0 or 1 end
+
+function TIC()
+  if btnp(4)then 
+    -- here we enable/disable relative mode bit 0x0FF84*8+7=0x7FC3F
+    poke(0x7FC3F,flip(peek(0x7FC3F,1)),1)
+    abs_mode= not abs_mode
+  end	
+		
+  cls()
+  if abs_mode then
+    print("Absolute mode",85,50,3)
+  else
+    print("Relative mode",85,50,3)
+  end
+  local x,y=mouse()
+  print("x : y = "..x.." : "..y,85,60,3)
+end
+```
+
+### Example
 
 ![Example 1](https://imgur.com/XIdyNN1.gif)
 
@@ -91,7 +125,7 @@ function TIC()
 end
 ```
 
-## Example
+### Example
 
 ![Example 2](https://imgur.com/JTDD67u.gif)
 
