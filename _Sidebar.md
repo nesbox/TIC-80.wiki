@@ -1,5 +1,5 @@
 [Home](Home)<br>
-[Beginners' Tips](https://github.com/nesbox/TIC-80/wiki/Beginners'-Tips)<br>
+[Tips for newcomers](https://github.com/nesbox/TIC-80/wiki/Tips-for-newcomers)<br>
  
 **Built-in Editors**
 
