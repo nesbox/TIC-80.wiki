@@ -1,4 +1,4 @@
-In addition to desktop and mobile operating systems, TIC-80 can run in some handhelds via RetroArch / libretro.
+In addition to desktop and mobile operating systems, TIC-80 can run in some handhelds via [RetroArch](https://www.retroarch.com/) / libretro.
 
 At the moment, these are the handhelds / operating systems that are known to work:
 
