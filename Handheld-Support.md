@@ -1,6 +1,6 @@
 In addition to desktop and mobile operating systems, TIC-80 can run in some handhelds via RetroArch / libretro.
 
-At the moment, these are the handhelds / operating systems that are know to work:
+At the moment, these are the handhelds / operating systems that are known to work:
 
 - [Miyoo Mini Plus](https://miyoo.aliexpress.com/), via [Onion OS](https://onionui.github.io/) (more details: <https://onionui.github.io/docs/emulators/tic-80>)
   - Performance is not great, but simple games are playable. As a benchmark, "8 Bit Panda" suffers from garbled sound and FPS slowdowns.
