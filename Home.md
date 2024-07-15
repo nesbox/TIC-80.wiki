@@ -126,7 +126,7 @@ TIC is developed in pure C, with SDL and Lua libraries. It works on all popular 
 - Raspberry Pi
 - Pocket CHIP
 - iOS (courtesy of CliffsDover and Bruno Philipe)
-- libretro
+- libretro (see more details on the [[Handheld Support]] page)
 
 Native versions of TIC support [command line arguments](command-line-arguments) when called from the command line or other programs (such as an [external editor](external-editor)).
 
