@@ -1,13 +1,13 @@
 TIC-80 Supports multiple scripting languages, including:
 
-* [Fennel](https://fennel-lang.org)
+* [Fennel](https://fennel-lang.org) (1.5.0)
 * [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) (ES2020 as of 1.1)
 * [Lua](https://www.lua.org) ([lua 5.3](https://github.com/lua/lua/tree/75ea9ccbea7c4886f30da147fb67b693b2624c26))
 * [Moonscript](https://moonscript.org)
 * [Ruby](https://www.ruby-lang.org/en/) ([mRuby](https://mruby.org/docs/api/) 3.0)
 * [Squirrel](http://www.squirrel-lang.org)
-* [Wren](http://wren.io/)
-* [Janet](https://janet-lang.org/)
+* [Wren](http://wren.io/) (0.4.0)
+* [Janet](https://janet-lang.org/) (1.31.0)
 * [Scheme](https://www.scheme.org/) ([s7](https://ccrma.stanford.edu/software/s7/s7.html))
 * [Python](https://www.python.org/) ([pocketpy](https://github.com/blueloveTH/pocketpy))
 
