@@ -174,7 +174,7 @@ The H and V scroll values are used for the horizontal and vertical mouse wheel d
 
 This data is most easily accessed using the [mouse](mouse) function.
 
-If the `relative` bit is set to 0 (default), the mouse will be in "absolute mode", meaning the mouse is not bound to the confines of the TIC-80 window returned mouse coordinates correspond to where the cursor is within that space. If it's set to 1, the mouse will go into "relative mode", meaning it's captured to be kept at a fixed point within the TIC-80 window, therefore cannot be moved out of the window and the returned mouse coordinates are relative to the cursor's location in the previous frame. This is also the only value not returned by the [mouse](mouse) function.
+If the `relative` bit is set to 0 (default), it will be in "absolute mode" and in "relative mode" if set to 1.
 
 ## Sound Registers
 ```
