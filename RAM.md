@@ -174,7 +174,7 @@ The H and V scroll values are used for the horizontal and vertical mouse wheel d
 
 This data is most easily accessed using the [mouse](mouse) function.
 
-If the `relative` bit is set to 0 (default), it will be in "absolute mode" and in "relative mode" if set to 1.
+If the `relative` bit is set to 0 (default), it will be in "absolute mode" and in "relative mode" if set to 1. This is also the only value not returned by the [mouse](mouse) function.
 
 ## Sound Registers
 ```
