@@ -165,7 +165,7 @@ The `MAP` is a grid of 240x136 tiles. Each byte represents a single tile of the 
 | right      | 1bit |
 | h scroll   | 6bit |
 | v scroll   | 6bit |
-| (reserved) | 1bit |
+| relative   | 1bit |
 '-------------------'
 ```
 The X and Y position values represent _where_ in the TIC-80 screen the mouse is pointing to, but they may exceed the 240x136 range of the screen.
@@ -173,6 +173,8 @@ The X and Y position values represent _where_ in the TIC-80 screen the mouse is 
 The H and V scroll values are used for the horizontal and vertical mouse wheel deltas. These represent the amount of "steps" they had moved in the last frame. These are two's complement numbers, with their sign indicating which direction they're scrolling.
 
 This data is most easily accessed using the [mouse](mouse) function.
+
+If the `relative` bit is set to 0 (default), the mouse will be in "absolute mode", meaning the mouse is not bound to the confines of the TIC-80 window returned mouse coordinates correspond to where the cursor is within that space. If it's set to 1, the mouse will go into "relative mode", meaning it's captured to be kept at a fixed point within the TIC-80 window, therefore cannot be moved out of the window and the returned mouse coordinates are relative to the cursor's location in the previous frame. This is also the only value not returned by the [mouse](mouse) function.
 
 ## Sound Registers
 ```
