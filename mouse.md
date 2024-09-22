@@ -15,16 +15,6 @@ This function returns the mouse coordinates, a boolean value for the state of ea
 
 - [Mouse data in RAM](RAM#mouse)
 
-## Relative mode
-Useful for 3D games such as a first-person shooter. In relative mode the cursor is hidden, the mouse is captured to be kept within the TIC-80 window and `mouse()` returns the offset relative to its previous location. Works even if the mouse is at the edge of the window.
-`mouse()` will output (0,0) if mouse is pending.
-
-- Enable: `poke(0x7FC3F, 1, 1)`
-- Disable: `poke(0x7FC3F, 0, 1)` (default behavior)
-
-
-
-
 ## Input Tag
 Set the [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata#the-input-tag) `input` tag to `mouse` if you do not use [btn](https://github.com/nesbox/TIC-80/wiki/btn)/[btnp](https://github.com/nesbox/TIC-80/wiki/btnp) or [key](https://github.com/nesbox/TIC-80/wiki/key)/[keyp](https://github.com/nesbox/TIC-80/wiki/keyp) to hide the on-screen gamepad and keyboard on Android devices.
 
@@ -69,6 +59,14 @@ end
 
 
 ### Relative mode
+
+If the `relative` bit is set to 0 (default), the mouse will be in "absolute mode", meaning the mouse is not bound to the confines of the TIC-80 window returned mouse coordinates correspond to where the cursor is within that space. If it's set to 1, the mouse will go into "relative mode", meaning it's captured to be kept at a fixed point within the TIC-80 window, therefore cannot be moved out of the window and the returned mouse coordinates are relative to the cursor's location in the previous frame. This is also the only value not returned by the [mouse](mouse) function.
+
+Useful for 3D games such as a first-person shooter. In relative mode the cursor is hidden, the mouse is captured to be kept within the TIC-80 window and `mouse()` returns the offset relative to its previous location. Works even if the mouse is at the edge of the window.
+`mouse()` will output (0,0) if mouse is pending.
+
+- Enable: `poke(0x7FC3F, 1, 1)`
+- Disable: `poke(0x7FC3F, 0, 1)` (default behavior)
 
 ![video26](https://github.com/nesbox/TIC-80/assets/26139286/f1112dc8-10e1-42cd-9164-ee3080485e0d)
 
