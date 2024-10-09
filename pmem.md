@@ -12,7 +12,7 @@
 * **val32** : the current/prior value saved to the specified memory slot.
 
 ## Description
-The name "pmem" means **persistent memory**. This function allows you to save and retrieve data in one of the 256 individual 32-bit slots available in the cartridge's persistent memory. This is useful for saving high-scores, level advancement or achievements. Data is stored as unsigned 32-bit integer (i.e. in the range 0 to 4294967295).
+The name "pmem" means **persistent memory**. This function allows you to save and retrieve data in one of the 256 individual 32-bit slots available in the cartridge's persistent memory. This is useful for saving high-scores, level advancement or achievements. Data is stored as unsigned 32-bit integer (i.e. in the range 0 to 4294967295, default is 0).
 
 When writing a new value, the previous value is returned.
 
