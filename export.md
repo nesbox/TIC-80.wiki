@@ -15,8 +15,8 @@ Options (choose 1):
 * `help` export help content in a markdown file with console commands, API functions and much more.
 
 Fully optional:  
-* `bank` Choose the [bank](https://github.com/nesbox/TIC-80/wiki/Bankswitching) from witch you want to export.
-* `vbank` Choose the [VRAM bank](https://github.com/nesbox/TIC-80/wiki/RAM#vram) from witch you want to export.
+* `bank` Choose the [bank](https://github.com/nesbox/TIC-80/wiki/Bankswitching) from which you want to export.
+* `vbank` Choose the [VRAM bank](https://github.com/nesbox/TIC-80/wiki/RAM#vram) from which you want to export.
 * `id` to choose the sfx id or music track you want to export.
 * `alone` Use `alone=1` to export the game without the editors [[PRO version](https://github.com/nesbox/TIC-80/wiki/PRO-Version)]. Users won't be able to see/edit your code/sprites/map/sfx/music.
 
