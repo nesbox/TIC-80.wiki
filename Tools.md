@@ -35,4 +35,4 @@ While the TIC-80 map editor is very functional, it can be nice to use external t
 
 * [TiledMapEditor-TIC-80](https://github.com/AlRado/TiledMapEditor-TIC-80): Converts between `.tmx` files to TIC-80 `.map` files
 * [Tic-Tiled Map Converter](https://github.com/Skaruts/tic-tiled-map-converter): A python script for converting maps between Tiled and TIC-80. 
-* [Fantasy Console Map Tool](https://monstersgoboom.itch.io/fcmt): Fills a gap between desktop 2D tilemap editing programs and fantasy consoles.
+* [tic2tiled](https://github.com/pixelbath/tic2tiled): An extension for Tiled to export `.ticmap` files, and a(nother) Python script for converting from TIC-80 to Tiled.
