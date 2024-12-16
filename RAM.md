@@ -370,7 +370,7 @@ Stores the left and right volumes of each channel.
 
 ## Sprite Flags
 
-Stores the sprite flags in RAM.  See [fset](fset) and [fget](fget).
+Stores the sprite flags in RAM.  Each byte corresponds to a sprite, in order, with the bits of each byte representing a flag.  While advanced mode is on in the sprite editor, the value under the sprite flag buttons is the value of the byte.  See [fset](fset) and [fget](fget).
 
 <a id="#font"></a>
 ## System Font
