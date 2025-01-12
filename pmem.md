@@ -18,7 +18,7 @@ When writing a new value, the previous value is returned.
 
 ### Memory Persistence
 * pmem depends on the cartridge hash (md5) and therefore **existing data will be erased if the script is changed**.
-* Specifiying *saveid:* with a personalized string in the header [metadata](https://github.com/nesbox/TIC-80/wiki/the-code#cartridge-metadata) will override the default MD5 calculation. This allows the user to update a script without losing saved data.
+* Specifiying *saveid:* with a personalized string in the header [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata) will override the default MD5 calculation. This allows the user to update a script without losing saved data.
 
 ## Example
 Use pmem to save how many times the cart has been started.
