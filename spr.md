@@ -113,13 +113,15 @@ function TIC()
 end
 ```
 
-### Swapping two colors
-You can swap two colors of the palette to use an alternative version of a sprite or tile and swap it back afterward.
+### Color Swapping Sprites
+You can substitute one color of the palette for another to use an alternative version of a sprite or tile.
+> [!Tip]
+> Make sure to set the palette back to how it was afterwards.
 ```lua
 initial_color=12 --initial color of your sprite you want to change
 new_color=3 --color you want to use
-poke4(0x3FF0*2+initial_color,new_color) -- swaps initial_color and new_color
-sprite(...)
-poke4(0x3FF0*2+new_color,initial_color) -- change it back
+poke4(0x3FF0*2+initial_color,new_color) -- set new_color in place of initial_color
+spr(...)
+poke4(0x3FF0*2+initial_color,initial_color) -- change it back
 
 ```
