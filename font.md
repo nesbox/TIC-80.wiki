@@ -1,4 +1,4 @@
-`font(text, x, y, [transcolor], [char width], [char height], [fixed=false], [scale=1], [alt=false]) -> text width`
+`font(text, x, y, [transcolor], [char width=8], [char height=8], [fixed=false], [scale=1], [alt=false]) -> text width`
 
 ## Parameters
 * **text** : The string to be printed.
