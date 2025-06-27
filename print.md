@@ -1,4 +1,4 @@
-`print(text, [x=0], [y=0], [color=15], [fixed=false], [scale=1], [smallfont=false]) -> text width`
+`print(text[,x=0][,y=0][,color=15][,fixed=false][,scale=1][,smallfont=false]) -> width`
 
 ## Parameters
 * **text** : any string to be printed to the screen
@@ -9,7 +9,7 @@
 * **smallfont** : use small font if true
 
 ## Returns
-* **text width** : returns the width of the text in pixels.
+* **width** : returns the width of the text in pixels.
 
 ## Description
 This will simply print text to the screen using the font defined in config. When set to true, the fixed width option ensures that each character will be printed in a 'box' of the same size, so the character 'i' will occupy the same width as the character 'w' for example. When fixed width is false, there will be a single space between each character. Refer to the examples for an illustration.
