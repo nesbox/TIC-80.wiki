@@ -17,7 +17,7 @@ many times during a single `TIC` (though this isn't common) - this is not true f
 
 The banks are rendered to the screen simultaneously with any opaque portions of bank 1 appearing on "top" of bank 0.  Bank 0 data is rendered using the bank 0 palette and bank 1 is rendered using the bank 1 palette. This effectively increases the number of possible colors per line to 31 (though that's not commonly used).
 
-`OVR TRANSPARENCY` (0x03FF8) controls which palette index of bank 1 is considered transparent. This can be used to mask rendered graphics on VRAM bank 1 via graphics that use the palette index that's assigned to that address.
+`OVR TRANSPARENCY` (0x03FF8) controls which palette index of bank 1 is considered transparent. This can be used to mask rendered graphics on VRAM bank 1 by drawing graphics that use the palette index that's assigned to that address.
 
 Currently this behavior cannot be modified.
 ### OVR vs VRAM bank 1
