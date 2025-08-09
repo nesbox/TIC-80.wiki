@@ -75,4 +75,4 @@ val | bin  | target memory segment
 14  | 1110 |    "  " page 2
 15  | 1111 |    "  " page 3
 ```
-If `blit_segment` is set to either 0 or 1, it will result in the system font graphics showing in the tiles area and no graphics at all in the sprite area.
+If `blit_segment` value is set to either 0 or 1, it will result in the system font graphics showing in the tiles area and no graphics at all in the sprite area.
