@@ -130,6 +130,7 @@ See [Blit Segment](blit-segment) and [BPP](https://github.com/nesbox/TIC-80/wiki
 130 = IBEAM
 131...255 = Reserved
 ```
+It gets reset to 128 on vblank, so if you want to use a custom cursor you need to `poke()` it on every call to `TIC`; setting it on `BOOT` is not sufficient.
 
 ## Tiles/Sprites
 SPRITES: Each sprite/tile is laid out sequentially in memory. Each sprite/tile is 32 bytes long, so sprite #i starts at `0x4000+(32*i)`. Each byte in the sprite represents a pair of pixels (since each pixel is 4 bits). The low 4 bits are the _left_ pixel, and the high 4 bits are the _right_ pixel. Pixels are laid out from left to right, top to bottom row.
