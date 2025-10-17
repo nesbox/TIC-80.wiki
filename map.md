@@ -6,7 +6,31 @@
 * **sx, sy** : The screen coordinates where drawing of the map section will start.
 * **colorkey** : index (or array of indexes 0.80.0) of the color that will be used as transparent color. Not setting this parameter will make the map opaque.
 * **scale** : Map scaling.
-* **remap**: An optional function called before every tile is drawn. Using this callback function you can show or hide tiles, create tile animations or flip/rotate tiles during the map rendering stage: `callback [tile [x y] ] -> [tile [flip [rotate] ] ]`
+* **remap**: An optional function called before every tile is drawn. 
+
+### Remap Function
+Using this callback function you can show or hide tiles, create tile animations or flip/rotate tiles during the map rendering stage.
+``` lua
+callback [intile [x y] ] -> [outtile [flip [rotate] ] ]
+```
+#### Parameters:
+* **intile** : The sprite number from the map
+* **x, y** : The coordinates of the map cell
+
+#### Return Values:
+* **outtile** : The sprite number to be drawn
+* **flip** :  
+  * 0 - no flipping
+  * 1 - flip horizontal
+  * 2 - flip vertical
+  * 3 - flip both
+* **rotate** :
+  * 0 - no rotation
+  * 1 - 90 deg right
+  * 2 - 180 deg
+  * 3 - 270 deg right (90 deg left)
+
+***
 
 ## Description
 
