@@ -20,6 +20,12 @@ When writing a new value, the previous value is returned.
 * pmem depends on the cartridge hash (md5) and therefore **existing data will be erased if the script is changed**.
 * Specifiying *saveid:* with a personalized string in the header [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata) will override the default MD5 calculation. This allows the user to update a script without losing saved data.
 
+### Memory Save Location
+pmem saves the data in a folder on the user's computer, which is different depending on the host operating system;
+* Windows: `%APPDATA%\com.nesbox.tic\TIC-80\.local`
+* MacOS: `~/Library/Application Support/com.nesbox.tic/TIC-80/.local`
+* Linux: `~/.local/share/com.nesbox.tic/TIC-80/.local`
+
 ## Example
 Use pmem to save how many times the cart has been started.
 
