@@ -36,7 +36,7 @@ Gamepad X               Open Surf menu.
 
 ### Code Editor
 ```
-CTRL+F                  Find.
+CTRL+F                  Find. Note: while the Find bar is open, arrow keys will navigate to previous/next results.
 CTRL+G                  Go to line.
 CTRL+P/N                Move to previous/next line.
 ALT/CTRL+LEFT           Move to previous word.
