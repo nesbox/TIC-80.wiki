@@ -46,4 +46,20 @@ end
 
 ## Examples
 
-None yet.
+
+### Transparent Circle Mask
+```lua
+t=0
+function TIC()
+    vbank(0)
+    cls(13)
+    spr(1+t%60//30*2,95,20,14,3,0,0,2,2) --draw usual defaut tic80 sprite
+    print("HELLO WORLD!",84,84) -- draw some text
+
+    vbank(1) -- switch to vbank1
+    cls(3)  -- clear this bank by another colour 
+    -- draw a transparent circle mask on vbank 1
+    circ(120,50,80+80*math.cos(t/30),0)
+    t=t+1
+end
+```
