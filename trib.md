@@ -11,4 +11,4 @@ _This was added to the API in version 0.90._
 
 ## Description
 
-This function draws a triangle border with **color**, using the supplied vertices.
+This function draws a triangle with **color**, using the supplied vertices. But unlike tri, trib only draws an outline (border).
