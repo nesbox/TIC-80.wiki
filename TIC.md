@@ -70,5 +70,5 @@ end
 
 ``` python
 # script: python
-def TIC:
+def TIC():
   # Put your stuff here
