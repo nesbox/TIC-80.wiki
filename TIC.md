@@ -67,3 +67,8 @@ end
   # put your stuff here
 )
 ```
+
+``` python
+# script: python
+def TIC:
+  # Put your stuff here
