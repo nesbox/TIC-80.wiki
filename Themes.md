@@ -41,11 +41,6 @@ In addition to changing colour numbers used by the code editor, this theme also 
 <img src="https://github.com/nesbox/TIC-80/assets/45672221/60485836-2003-4676-bb5c-36c9dca05d4b" width="410">
 </p>
 
-### Invert by Luke
-After canceling the Descriptive theme, I got this idea.
-
-Can't give the link, because in progress.
-
 ## Editor screenshot as cover image
 Running a cart with an empty `TIC()` function will display the cover, or if there is no cover, it will keep the screen as it is.
 Therefore one can switch to the editor of choice, run the game with empty `TIC()` function to get the editor displayed in game and press F7 to get this editor as cover.
