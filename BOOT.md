@@ -76,3 +76,8 @@ end
   # put your stuff here
   (set t 10))
 ```
+
+``` python
+# script: python
+def BOOT():
+  # Put your code here
