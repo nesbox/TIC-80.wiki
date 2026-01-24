@@ -26,6 +26,8 @@ pmem saves the data in a folder on the user's computer, which is different depen
 * MacOS: `~/Library/Application Support/com.nesbox.tic/TIC-80/.local`
 * Linux: `~/.local/share/com.nesbox.tic/TIC-80/.local`
 
+The filename will be the MD5 hash either computed from the file or of the saveid.
+
 ## Example
 Use pmem to save how many times the cart has been started.
 
