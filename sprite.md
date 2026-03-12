@@ -12,5 +12,5 @@ A sprite can be directly draw in the screen using the [spr](spr) function or use
 
 **See also:**
 
-- [BPP](bpp)
+- [Bits Per Pixel](Bits-Per-Pixel)
 - [BLIT Segment](blit-segment)
