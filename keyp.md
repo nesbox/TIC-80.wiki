@@ -1,4 +1,4 @@
-`keyp([code, [hold period]]) -> pressed`
+`keyp([code, [hold], [period]) -> pressed`
 
 ## Parameters
 * **code** : the key code we want to check (1..65) (see codes [here](https://github.com/nesbox/TIC-80/wiki/key#parameters))
