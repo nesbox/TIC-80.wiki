@@ -2,7 +2,7 @@
 
 ## Parameters
 
-* **x1, y1** : The screen [coordinates](coordinates) of the first vertex.
+* **x1, y1** : The screen coordinates of the first vertex.
 * **x2, y2** : The screen coordinates of the second vertex.
 * **x3, y3** : The screen coordinates of the third vertex.
 * **u1, v1** : The [UV coordinates](#a-note-on-uv-coordinates) for the first vertex.
