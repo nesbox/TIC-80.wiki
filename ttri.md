@@ -10,7 +10,7 @@
 * **u3, v3** : The UV coordinates for the third vertex.
 * **texsrc** : If set to 0 (default), the triangle's texture is read from [`TILES`](https://github.com/nesbox/TIC-80/wiki/RAM#tilessprites) RAM.<br>
 If set to 1, the texture comes from the [`MAP`](https://github.com/nesbox/TIC-80/wiki/RAM#map) RAM.<br>
-If set to 2, the texture comes from the [screen](https://github.com/nesbox/TIC-80/wiki/RAM#vram) RAM in the [VBANK](https://github.com/nesbox/TIC-80/wiki/vbank) for which the function isn't being called – that is, a `ttri()` drawn to `vbank(0)`'s screen with the `texsrc` set to 2 will use `vbank(1)`'s screen as its texture and vice versa.
+If set to 2, the texture comes from the [screen](https://github.com/nesbox/TIC-80/wiki/RAM#vram) RAM in the [VBANK](https://github.com/nesbox/TIC-80/wiki/vbank) for which the function isn't being called – that is, a `ttri()` triangle that's drawn to `vbank(0)`'s screen with the `texsrc` value set to 2 will use `vbank(1)`'s screen as its texture and vice versa.
 * **chromakey** : The palette index (or array of palette indices 0.80) that will be used as transparent.
 * **z1, z2, z3** : Depth parameters for perspective correction and depth buffer
 
