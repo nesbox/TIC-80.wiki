@@ -4,9 +4,9 @@ _This was added to the API in version 0.90._
 
 ## Parameters
 
-* **x1, y1** : the [coordinates](coordinate) of the first triangle corner
-* **x2, y2** : the coordinates of the second corner
-* **x3, y3** : the coordinates of the third corner
+* **x1, y1** : the [coordinates](coordinate) of the first vertex
+* **x2, y2** : the coordinates of the second vertex
+* **x3, y3** : the coordinates of the third vertex
 * **color**: the index of the desired color in the current [palette](palette)
 
 ## Description
