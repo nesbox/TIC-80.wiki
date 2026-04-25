@@ -27,7 +27,7 @@ TIC-80 does not support loading external code files, so having multiple files an
 * [tic80-typescript](https://github.com/scambier/tic80-typescript): write your games in TypeScript. Handles transpilation, bundling, and minification.
 * [tic80cc](https://github.com/MineRobber9000/tic80cc): Simple bundler/preprocessor for Lua projects.
 * [SyllogisTIC](https://bitbucket.org/AMcBain/syllogistic): A CLI build system for packaging files into a cart; currently only supports Lua.
-
+* [tic-80-cartridge-tool](https://github.com/HanamileH/TIC-80-vscode-plugin): Combine multiple code files and synchronize resource changes in one click using this VS code plugin; currently only supports Lua.
 ## Maps
 
 While the TIC-80 map editor is very functional, it can be nice to use external tools to enhance the map creation experience.
