@@ -191,7 +191,7 @@ The frequency value is converted to a period value (clamped to 10...4096) suited
 
 TIC-80 updates the volume value in correspondence with SFX volume envelopes only, independent of the `sfx()` volume parameter and `Mxy` commands in the tracker.
 
-Noise output occurs when the waveform is either empty (zero-filled) or full (fifteen-filled). This produces a pseudo-random binary output sequence, with a length of 32,767 samples.<br>The first noise sequence is white noise and is the same as the NES/Famicom's "white noise" mode. The second noise sequence is periodic noise. Filling the waveform with any other value will produce a flat waveform.
+Noise output occurs when the waveform is either empty (zero-filled) or full (fifteen-filled). This produces a pseudo-random binary output sequence, with a length of 32,767 samples.<br>The first noise sequence is white noise and is the same as the NES/Famicom's "white noise" mode. The second noise sequence is periodic noise. Filling the waveform with any other value will produce a flat waveform, playing an audible click if played after silence.
 
 You can update the Sound Registers every tick (60 times per second) to generate sound independently from the built-in API functions. To read the frequency and volume, use the following code:
 ```lua
