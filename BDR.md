@@ -104,7 +104,8 @@ The following example displays 4224 colors on screen at once!
 
 ![color_test](https://wiki.breece-code.dev/color_test.png)
 
-```-- title:   color test with BDR
+``` lua
+-- title:   color test with BDR
 -- author:  Bebop
 -- desc:    4224 colors on-screen!
 -- license: MIT License
