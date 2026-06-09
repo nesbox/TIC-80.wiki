@@ -99,3 +99,44 @@ function TIC()
  palette = 0
 end
 ```
+### Example Maximum Colors
+The following example displays 4224 colors on screen at once!
+
+![color_test](https://wiki.breece-code.dev/color_test.png)
+
+```-- title:   color test with BDR
+-- author:  Bebop
+-- desc:    4224 colors on-screen!
+-- license: MIT License
+-- version: 0.1
+-- script:  lua
+
+PAL_MAP=0X3FC0
+
+function set_color(idx, col)
+-- col is {red,green,blue}
+ poke(PAL_MAP + 3 * idx + 0, col[1])
+ poke(PAL_MAP + 3 * idx + 1, col[2])
+ poke(PAL_MAP + 3 * idx + 2, col[3])
+end
+
+function BDR(scan_line)
+ red=(scan_line//12)*21
+ green=(scan_line%12)*21
+ for j=0,1 do
+  vbank(j)
+  for i=0,15 do
+   blue=i*8+j*128
+   set_color(i,{red, green, blue})
+  end
+ end
+end
+
+function TIC()
+ for j=0,1 do
+  vbank(j)
+  for i=0,14 do
+   rect(i*16+8*j,0,8,136,i+1)
+  end
+ end
+end```
