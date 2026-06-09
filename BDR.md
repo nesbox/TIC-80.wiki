@@ -102,7 +102,7 @@ end
 ### Example Maximum Colors
 The following example displays 4224 colors on screen at once!
 
-![color_test](https://wiki.breece-code.dev/color_test.png)
+![color_test](https://github.com/user-attachments/assets/a90e197d-206b-4004-90bb-855e11d4bee1)
 
 ``` lua
 -- title:   color test with BDR
