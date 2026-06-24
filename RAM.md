@@ -28,7 +28,7 @@ The TIC-80 has a limited amount of "hardware" memory, mostly dedicated to memory
 | 0x14404 | SPRITE FLAGS      | 512    |
 | 0x14604 | SYSTEM FONT       | 2,048  | 256 8x8 1-bit font (used by print)
 | 0x14E04 | GAMEPAD MAPPING   | 32     | keycodes for gamepad mappings
-| 0x14E36 | ** RESERVED **    | 12,764 |
+| 0x14E24 | ** RESERVED **    | 12,764 |
 '--------------------------------------'
 ```
 
