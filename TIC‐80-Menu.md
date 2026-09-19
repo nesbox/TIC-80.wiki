@@ -1,5 +1,8 @@
-`menu`  
-or press ESC while in game (if DEV MODE is disabled).
+`menu` or press Escape while in-game.
+
+Prior to 1.2, the menu could be disabled by toggling `DEV MODE` in the menu. As of version 1.2, this mode is context-dependent: a game started from `Ctrl+R` (`Cmd+R` on Mac) or `run` exits the game and returns to the editor/console, and when launched directly (or on the web), Escape pauses the game and opens the menu.
+
+Custom menu items can be added using the [MENU](https://github.com/nesbox/TIC-80/wiki/MENU) [metatag](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata).
 
 # Description
 
@@ -16,7 +19,7 @@ The TIC-80 menu is composed of the following options:
 
 ## OPTIONS
 * **CRT MONITOR** Turns on the CRT (cathode-Ray Tube) filter for a retro look. Note: The CRT filter does not show on the TIC-80 screen capture GIFs. Also it does not work when SOFTWARE_RENDERING option of the [configuration file](https://github.com/nesbox/TIC-80/wiki/System-Configuration-Cartridge#others) is set to `true`.
-* **DEV MODE** Disable TIC-80 menu so that you can switch from game to editor with escape. To access the menu while dev mode is on, for instance to unset the dev mode, use the `menu` console command.
+* **DEV MODE** (no longer present as of 1.2) Disable TIC-80 menu so that you can switch from game to editor with escape. To access the menu while dev mode is on, for instance to unset the dev mode, use the `menu` console command.
 * **VSYNC** Vsync aligns your game's graphics with your screen's refresh rate, preventing tearing and flickering. With Vsync on, your game waits for the screen to start refreshing, then displays a complete frame, ensuring smoother visuals.
 * **FULLSCREEN** Enables full screen.
 * **INTEGER SCALE** If set to ON, the TIC-80 screen size can only be a multiple of 240×136 pixels. Set it OFF for small screens like playing on smartphones to use the full screen.
