@@ -4,6 +4,7 @@ TIC-80 Supports multiple scripting languages, including:
 * [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) (ES2020 as of 1.1)
 * [Lua](https://www.lua.org) ([lua 5.3](https://github.com/lua/lua/tree/75ea9ccbea7c4886f30da147fb67b693b2624c26))
 * [Moonscript](https://moonscript.org)
+* [YueScript](https://yuescript.org)
 * [Ruby](https://www.ruby-lang.org/en/) ([mRuby](https://mruby.org/docs/api/) 3.0)
 * [Squirrel](http://www.squirrel-lang.org)
 * [Wren](http://wren.io/) (0.4.0)
@@ -23,6 +24,7 @@ You need to specify the language you use by adding one the following to the [met
 | For Javascript | `// script: js`       |
 | For Lua        | `-- script: lua`      |
 | For Moonscript | `-- script: moon`     |
+| For YueScript  | `-- script: yue`      |
 | For Ruby       | `# script:  ruby`     |
 | For Squirrel   | `// script: squirrel` |
 | For Wren       | `// script: wren`     |
