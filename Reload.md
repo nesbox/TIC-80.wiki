@@ -23,7 +23,7 @@ If you do this, then the reload will replace your game state with a
 newly-initialized `state` table, wiping out your original game
 state. A reload-friendly approach would look more like this:
 
-```
+```lua
 local state
 if _G.state then
   state = _G.state
