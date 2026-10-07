@@ -28,7 +28,8 @@ The TIC-80 has a limited amount of "hardware" memory, mostly dedicated to memory
 | 0x14404 | SPRITE FLAGS      | 512    |
 | 0x14604 | SYSTEM FONT       | 2,048  | 256 8x8 1-bit font (used by print)
 | 0x14E04 | GAMEPAD MAPPING   | 32     | keycodes for gamepad mappings
-| 0x14E24 | ** RESERVED **    | 12,764 |
+| 0x14E24 | PCM SAMPLES       | 128    |
+| 0x14EA4 | ** RESERVED **    | 12,636 |
 '--------------------------------------'
 ```
 
@@ -406,3 +407,9 @@ This memory can also be retrieved and updating using the [pmem](pmem) function. 
 ## Gamepad Mappings
 
 This memory stores the [keycodes](key#returns) of the [gamepad button mappings](key-map). Games can read this section of memory to determine what keyboard buttons are assigned to which gamepad buttons.
+
+## PCM Samples
+
+This memory area contains 128 unsigned 8-bit samples to play during the current frame. Because there are 60 frames in a second, this plays sound at 7.68 KHz.
+
+It is recommended to use this for generative audio, due to the limited TIC-80 storage size.
