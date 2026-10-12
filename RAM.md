@@ -26,7 +26,10 @@ The TIC-80 has a limited amount of "hardware" memory, mostly dedicated to memory
 | 0x14000 | STEREO VOLUME     | 4      |
 | 0x14004 | PERSISTENT MEMORY | 1,024  | persistent RAM, per cartridge
 | 0x14404 | SPRITE FLAGS      | 512    |
-| 0x14604 | SYSTEM FONT       | 2,048  | 256 8x8 1-bit font (used by print)
+| 0x14604 | FONT              | 1,016  | 127-character 8x8 1-bit font (used by print)
+| 0x149FC | FONT PARAMS       | 8      | 
+| 0x14A04 | ALT FONT          | 1,016  | 127-character 8x8 1-bit small font (used by print)
+| 0x14DFC | ALT FONT PARAMS   | 8      | 
 | 0x14E04 | GAMEPAD MAPPING   | 32     | keycodes for gamepad mappings
 | 0x14E24 | PCM SAMPLES       | 128    |
 | 0x14EA4 | ** RESERVED **    | 12,636 |
@@ -377,6 +380,8 @@ Stores the sprite flags in RAM.  Each byte corresponds to a sprite, in order, wi
 <a id="#font"></a>
 ## System Font
 
+This memory area also plays whatever is its last state for the current frame indefinitely until overwritten either in the same frame or on the next one (such when using the PCM SAMPLES area as a buffer for arbitrary data before either writing a PCM sample to it for playback or clearing it completely so that it plays nothing).
+
 Stores the default system font which is used by [print](print).  A game can modify this font by simply updating this area of RAM.
 
 * 256 characters (default includes two fonts, the second in ASCII 128-255)
@@ -396,6 +401,17 @@ The letter 'A'.
 00000000       ........
 ```
 
+The data for ASCII character 127 for `FONT` and `ALT FONT` is used to store attributes such as the horizontal and vertical distance in pixels between each character.
+```
+.-------------------------------.
+| FONT PARAMS / ALT FONT PARAMS |
+|-------------------------------|
+|  char width    | 8bit 	|
+|  char height   | 8bit 	|
+|  reserved	 | 48bit 	|
+'-------------------------------'
+```
+
 See the [font demo](system-font).
 
 ## Persistent Memory
@@ -411,5 +427,6 @@ This memory stores the [keycodes](key#returns) of the [gamepad button mappings](
 ## PCM Samples
 
 This memory area contains 128 unsigned 8-bit samples to play during the current frame. Because there are 60 frames in a second, this plays sound at 7.68 KHz.
+The sample that the `PCM SAMPLES` area plays is whatever is its last state for the current frame indefinitely until overwritten either in the same frame or on the next one (such when using the `PCM SAMPLES` area as a buffer for arbitrary data before either writing a PCM sample to it for playback or clearing it completely so that it plays nothing).
 
 It is recommended to use this for generative audio, due to the limited TIC-80 storage size.
