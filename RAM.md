@@ -406,9 +406,9 @@ The data for ASCII character 127 for `FONT` and `ALT FONT` is used to store attr
 .-------------------------------.
 | FONT PARAMS / ALT FONT PARAMS |
 |-------------------------------|
-|  char width    | 8bit 	|
-|  char height   | 8bit 	|
-|  reserved	 | 48bit 	|
+|  char width    | 8bit         |
+|  char height   | 8bit         |
+|  reserved      | 48bit        |
 '-------------------------------'
 ```
 
