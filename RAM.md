@@ -380,8 +380,6 @@ Stores the sprite flags in RAM.  Each byte corresponds to a sprite, in order, wi
 <a id="#font"></a>
 ## System Font
 
-This memory area also plays whatever is its last state for the current frame indefinitely until overwritten either in the same frame or on the next one (such when using the PCM SAMPLES area as a buffer for arbitrary data before either writing a PCM sample to it for playback or clearing it completely so that it plays nothing).
-
 Stores the default system font which is used by [print](print).  A game can modify this font by simply updating this area of RAM.
 
 * 256 characters (default includes two fonts, the second in ASCII 128-255)
