@@ -30,7 +30,7 @@ The TIC-80 has a limited amount of "hardware" memory, mostly dedicated to memory
 | 0x149FC | FONT PARAMS       | 8      | 
 | 0x14A04 | ALT FONT          | 1,016  | 127-character 8x8 1-bit small font (used by print)
 | 0x14DFC | ALT FONT PARAMS   | 8      | 
-| 0x14E04 | GAMEPAD MAPPING   | 32     | keycodes for gamepad mappings
+| 0x14E04 | BUTTONS MAPPING   | 32     | keycodes for gamepad mappings
 | 0x14E24 | PCM SAMPLES       | 128    |
 | 0x14EA4 | ** RESERVED **    | 12,636 |
 '--------------------------------------'
@@ -418,7 +418,7 @@ Every cartridge has 1 KB of persistent memory.  This is useful for saving high-s
 
 This memory can also be retrieved and updating using the [pmem](pmem) function.  The pmem function divides this RAM into 256 individual 32-bit slots storing unsigned integers (from 0 to 4294967295).
 
-## Gamepad Mappings
+## Buttons Mapping (Gamepad Mappings)
 
 This memory stores the [keycodes](key#returns) of the [gamepad button mappings](key-map). Games can read this section of memory to determine what keyboard buttons are assigned to which gamepad buttons.
 
