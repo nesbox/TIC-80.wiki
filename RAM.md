@@ -424,8 +424,7 @@ This memory stores the [keycodes](key#returns) of the [gamepad button mappings](
 
 ## PCM Samples
 
-This memory area contains 128 unsigned 8-bit samples to play during the current frame. Because there are 60 frames in a second, this plays sound at 7.68 KHz.
-
+This memory area contains 128 unsigned 8-bit samples to play during the current frame. Because there are 60 frames in a second, this plays sound at 7.68 KHz.<br>
 The sample that the `PCM SAMPLES` area plays is whatever is its last state for the current frame indefinitely until overwritten either in the same frame or on the next one (such when using the `PCM SAMPLES` area as a buffer for arbitrary data before either writing a PCM sample to it for playback or clearing it completely so that it plays nothing).
 
 It is recommended to use this for generative audio, due to the limited TIC-80 storage size.
