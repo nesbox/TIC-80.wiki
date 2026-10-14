@@ -11,6 +11,8 @@ TIC-80 Supports multiple scripting languages, including:
 * [Janet](https://janet-lang.org/) (1.31.0)
 * [Scheme](https://www.scheme.org/) ([s7](https://ccrma.stanford.edu/software/s7/s7.html))
 * [Python](https://www.python.org/) ([pocketpy](https://github.com/blueloveTH/pocketpy))
+* [Forth](https://forth-standard.org/) ([pforth](https://github.com/philburk/pforth))
+* [MiniScript](https://miniscript.org/) ([MiniScript 2](https://github.com/JoeStrout/miniscript2))
 
 
 TIC-80 also supports compiled languages via
@@ -18,19 +20,21 @@ our [WASM support](wasm).  If your compiled language of choice can compile to We
 
 You need to specify the language you use by adding one the following to the [metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata):
 
-| Language       | Tag                   |
-|----------------|-----------------------|
-| For Fennel     | `;; script: fennel`   |
-| For Javascript | `// script: js`       |
-| For Lua        | `-- script: lua`      |
-| For Moonscript | `-- script: moon`     |
-| For YueScript  | `-- script: yue`      |
-| For Ruby       | `# script:  ruby`     |
-| For Squirrel   | `// script: squirrel` |
-| For Wren       | `// script: wren`     |
-| For Janet      | `# script: janet`     |
-| For Scheme     | `;; script:  scheme`  |
-| For Python     | `# script: python`    |
+| Language       | Tag                     |
+|----------------|-------------------------|
+| For Fennel     | `;; script: fennel`     |
+| For Javascript | `// script: js`         |
+| For Lua        | `-- script: lua`        |
+| For Moonscript | `-- script: moon`       |
+| For YueScript  | `-- script: yue`        |
+| For Ruby       | `# script:  ruby`       |
+| For Squirrel   | `// script: squirrel`   |
+| For Wren       | `// script: wren`       |
+| For Janet      | `# script: janet`       |
+| For Scheme     | `;; script:  scheme`    |
+| For Python     | `# script: python`      |
+| For Forth      | `\ script: forth`       |
+| For MiniScript | `// script: miniscript` |
 
 Note: If no script tag is added it will be considered as a Lua cart.
 
