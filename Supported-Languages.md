@@ -11,7 +11,7 @@ TIC-80 Supports multiple scripting languages, including:
 * [Janet](https://janet-lang.org/) (1.31.0)
 * [Scheme](https://www.scheme.org/) ([s7](https://ccrma.stanford.edu/software/s7/s7.html))
 * [Python](https://www.python.org/) ([pocketpy](https://github.com/blueloveTH/pocketpy))
-* [Forth](https://forth-standard.org/) ([pforth](https://github.com/philburk/pforth))
+* [Forth](https://forth-standard.org/) ([pforth](https://github.com/philburk/pforth)) (off by default)
 * [MiniScript](https://miniscript.org/) ([MiniScript 2](https://github.com/JoeStrout/miniscript2))
 
 
