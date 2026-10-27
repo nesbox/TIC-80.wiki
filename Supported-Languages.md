@@ -13,6 +13,7 @@ TIC-80 Supports multiple scripting languages, including:
 * [Python](https://www.python.org/) ([pocketpy](https://github.com/blueloveTH/pocketpy))
 * [Forth](https://forth-standard.org/) ([pforth](https://github.com/philburk/pforth)) (off by default)
 * [MiniScript](https://miniscript.org/) ([MiniScript 2](https://github.com/JoeStrout/miniscript2))
+* [Gravity](https://marcobambini.github.io/gravity/#/README)
 
 
 TIC-80 also supports compiled languages via
@@ -35,6 +36,7 @@ You need to specify the language you use by adding one the following to the [met
 | For Python     | `# script: python`      |
 | For Forth      | `\ script: forth`       |
 | For MiniScript | `// script: miniscript` |
+| For Gravity    | `// script: gravity`    |
 
 Note: If no script tag is added it will be considered as a Lua cart.
 
