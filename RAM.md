@@ -40,7 +40,7 @@ The TIC-80 has a limited amount of "hardware" memory, mostly dedicated to memory
 
 ## WASM cartridges
 
-When running [WASM cartridges](wasm) the "hardware" memory is increased to 272kb, of which 256kb is directly addressable and 160kb is free for cartridge use.  This difference accounts for the fact that there is no separate "runtime" vs "hardware" memory available with WASM... only a single large address space.
+When running [WASM cartridges](wasm) the "hardware" memory is increased to 256kb, of which 96kb is directly addressable and 160kb is free for cartridge use.  This difference accounts for the fact that there is no separate "runtime" vs "hardware" memory available with WASM... only a single large address space.
 
 ```
 .---------------------------------------.
