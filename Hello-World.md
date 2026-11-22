@@ -1,8 +1,16 @@
-The Hello World cartridge is the default cart created by the `new` command.
+The Hello World cartridge is the demo cart created by the `new` command. With several runtimes in the build, `new` needs the language name: `new lua`, `new python`, `new wren`, and so on. The **NEW** submenu of the [TIC-80 menu](Menu-Bar) lists the same languages.
 
 ## Code
 ### Lua
 ```lua
+-- title:   game title
+-- author:  game developer, email, etc.
+-- desc:    short description
+-- site:    website link
+-- license: MIT License (change this to your license of choice)
+-- version: 0.1
+-- script:  lua
+
 t=0
 x=96
 y=24
@@ -44,4 +52,4 @@ So `t%60//30` will be 0 when `t%60`<30 and 1 else.
 Therefore `1+t%60//30*2` switches between 1 and 3.
 
 ## Edit Hello World Template
-The default Hello World cartridge template can be modified using `config default` command. That can be used to use a custom palette for all your projects. Do not forget to save.
+The default cart template can be modified using the `config default` command. That can be used to use a custom palette for all your projects. Do not forget to save.

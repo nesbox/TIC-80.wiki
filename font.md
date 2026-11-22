@@ -14,7 +14,7 @@
 ## Description
 This function will draw text to the screen using the foreground spritesheet as the font. Sprite #256 is used for ASCII code 0, #257 for code 1 and so on. The character 'A' has the ASCII code 65 so will be drawn using the sprite with sprite #321 (256+65). See the example below or check out the [In-Browser Demo](https://tic80.com/play?cart=20).
 
-* To simply print text to the screen using the [system font](ram#font), please see [print](print).
+* To simply print text to the screen using the [system font](RAM#system-font), please see [print](print).
 * To print to the console, please see [trace](trace).
 * There may never be more than 128 ASCII characters within a single **font()** call. The first 32 ASCII characters, which serve as object characters, are unused by text, therefore effectively only 96 characters are available for text.
 
@@ -34,7 +34,7 @@ poke4(0x3FF0*2+initial_color,initial_color) -- change it back
 ## 1 Bit Per Pixel
 Save sprite space by using the 1 [bit per pixel](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel) setting.
 
-* In sprite editor advanced mode chose the 1BPP setting and draw your font here.
+* In the sprite editor choose the 1BPP setting in the TILESET menu and draw your font here.
 * Then define functions to switch to 1bpp or 4bpp:
 ```lua
 function set1bpp()

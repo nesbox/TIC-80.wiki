@@ -2,7 +2,7 @@
 
 ![BPP_demo](https://github.com/nesbox/TIC-80/assets/26139286/cd5326da-c61d-47a5-980a-e5efc33e8987)
 
-**BPP** is a setting in the **TIC-80** [Sprite Editor advanced mode](https://github.com/nesbox/TIC-80/wiki/Sprite-editor#advanced-mode).
+**BPP** is a setting in the **TIC-80** [Sprite Editor](Sprite-Editor#bit-depth-and-pages): the TILESET menu (and the map editor's TILESET menu) selects 4, 2 or 1 bits per pixel.
 Lowering the number of Bits Per Pixel reduces the number of colors but allows to store more sprites and tiles.
 
 BPP Values:

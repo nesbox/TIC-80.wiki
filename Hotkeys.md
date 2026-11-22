@@ -1,6 +1,6 @@
 ### General
 ```
-CTRL+R/ENTER            Run current project.
+CTRL+R/CTRL+ENTER       Run current project.
 CTRL+S                  Save cart.
 CTRL+X/C/V              Cut/copy/paste in the editors.
 CTRL+Z/Y                Undo/redo changes in the editors.
@@ -8,6 +8,7 @@ F6                      Toggle CRT filter.
 F7                      Assign cover image while in game.
 F8                      Take a screenshot.
 F9                      Start/stop GIF video recording.
+F10                     Focus the menu bar.
 F11/ALT+ENTER           Fullscreen/window mode.
 CTRL+Q                  Quit the application.
 ```
@@ -16,7 +17,7 @@ More about CRT filter description [here](https://github.com/nesbox/TIC-80/wiki/T
 
 ### Navigation
 ```
-ESC                     Switch console/editor or open menu while in game.
+ESC                     Switch console/editor; in a player run (or a cart with a menu: tag) it opens the game menu.
 ESC+F1                  Switch to code editor while in game.
 ALT+~                   Show console.
 ALT+1/F1                Show code editor.
@@ -28,6 +29,15 @@ CTRL+PGUP/PGDOWN        Switch to previous/next editor mode.
 ```
 
 All the F1-F5 hotkeys for editors work in the menu: ESC+F2, ESC+F3, ESC+F4, ESC+F5 switch to sprite, map, sfx, music editors respectively while in game.
+
+### Menu bar
+```
+F10                     Focus the menu bar and open the TIC-80 menu.
+ARROWS/HOME/END/PGUP/PGDOWN  Move through titles, rows and submenus.
+ENTER/SPACE             Run the selected item.
+ESC                     Step back: submenu, popup, bar focus, editor.
+```
+See [Menu Bar](Menu-Bar).
 
 <!-- ### Console
 ```
@@ -47,13 +57,17 @@ CTRL+K                  Delete end of line.
 CTRL+D                  Duplicate current line.
 CTRL+J                  Newline.
 CTRL+A                  Select all.
-CTRL+F1                 Bookmark current line.
-F1                      Move to next bookmark.
+CTRL+F1                 Insert or remove a bookmark line.
+F1                      Move to the next bookmark line.
+SHIFT+F1                Move to the previous bookmark line.
 CTRL+B                  Show bookmark list.
 CTRL+O                  Show code outline and navigate functions.
 CTRL+TAB                Indent line.
 CTRL+SHIFT+TAB          Unindent line.
 CTRL+/                  Comment/Uncomment line.
+ALT+F                   Toggle the tiny font (VI mode).
+ALT+S                   Toggle the text shadow (VI mode).
+ALT+L                   Toggle line numbers.
 RIGHT CLICK             Drag.
 SCROLL WHEEL            Vertical scrolling.
 SHIFT+SCROLL WHEEL      Horizontal scrolling.
@@ -66,9 +80,13 @@ Outline usage:
 ### Sprite Editor
 ```
 TAB                     Switch tiles/sprites.
+CTRL+SHIFT+LEFT/RIGHT   Switch sheet page.
+CTRL+ARROWS             Move the cursor by the canvas size.
+CTRL+RIGHT CLICK        Pick the color under the pointer (brush tool).
+CTRL+C/X/V              Copy, cut or paste the selection; the right-click color stays empty.
 []                      Choose previous/next palette color.
 -/=                     Change brush size.
-SCROLL                  Canvas zoom.
+SCROLL                  Change the canvas size (8x8, 16x16, 32x32, 64x64).
 1                       Select brush.
 2                       Select color picker.
 3                       Select selection tool.
@@ -77,12 +95,15 @@ SCROLL                  Canvas zoom.
 6                       Flip vertically.
 7                       Rotate.
 8/DELETE                Erase.
+H                       Toggle horizontal symmetry.
+V                       Toggle vertical symmetry.
 ```
 ### Map Editor
 ```
 SHIFT                   Show tilesheet.
 CTRL+CLICK              Replace all identical tiles (when the Fill tool [4] is selected).
 `                       Show/hide grid.
+R                       Toggle random tile placement.
 TAB/SCROLL              Switch to full world map.
 1                       Select draw.
 2                       Select drag map.
@@ -101,6 +122,7 @@ S,D,G,H,J               Play notes corresponding to sharps and flats (home row o
 SHIFT+ENTER             Play pattern from cursor position in the music editor.
 ENTER                   Play frame.
 SPACE                   Play track.
+SHIFT+SPACE             Reset track.
 CTRL+F                  Follow.
 Z,X,C,V,B,N,M           Play notes corresponding to one octave (bottom row of QWERTY layout) in tracker mode.
 S,D,G,H,J               Play notes corresponding to sharps and flats (home row of QWERTY layout) in tracker mode.
@@ -140,7 +162,7 @@ N                       No
 With some 3rd party software it's also possible to [use these same keys on Android](https://github.com/nesbox/TIC-80/wiki/Hotkeys-Android).
 
 # Keybind Modes
-Keybind modes bring some of the most commonly used key bindings from Emacs or VI to the TIC-80 code editor. They can be turned on from the [menu](https://github.com/nesbox/TIC-80/wiki/TIC%E2%80%9080-Menu#editor-options).
+Keybind modes bring some of the most commonly used key bindings from Emacs or VI to the TIC-80 code editor. They can be turned on from the [menu bar](Menu-Bar#code) under the code editor's OPTIONS submenu.
 
 ## Emacs Mode
 [Emacs](https://www.gnu.org/software/emacs/) is a very powerful code editor, which boast good productivity through a large set of keyboard bindings (among other things). Here is a list of the bindings that are supported:

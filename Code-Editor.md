@@ -2,17 +2,14 @@
 
 TIC-80 includes a powerful built-in code editor to assist with game development. It's entirely possible to design, code, and maintain a game without ever leaving the TIC-80 environment.
 
-On top right of the code editor several buttons allow to:
-* **Switch font**. The code editor uses two [fonts](https://github.com/nesbox/TIC-80/wiki/system-font) and allows to switch from the default larger font to the alternative smaller one.
-* **Show shadow** of the font.
-* **Run** cart (hotkey: CTRL+R).
-* **Drag** tool.
-* **Find** provided text.
-* **Go to line** number provided.
-* Show **Bookmark** list.
-* Show code **Outline**.
+The editor's actions are in the [menu bar](Menu-Bar): the CODE app menu has **FIND**, **GOTO**, **BOOKMARKS**, **OUTLINE**, the view toggles **TINY FONT**, **SHADOW**, **LINES** (`ALT+L`), **SIDEBAR**, **STATUSBAR**, **MINIMAP**, and the **OPTIONS** submenu with TAB SIZE, TAB MODE and KEYBIND MODE. TINY FONT and SHADOW have the `ALT+F`/`ALT+S` shortcuts only in VI mode; in the standard keybind ALT+F moves a word.
 
-## Custom Colors
+* **LINES** adds the line-number gutter; without it, the gutter narrows to the bookmark strip, and hovering it still previews and toggles a bookmark.
+* **BOOKMARKS** lists the bookmark lines; `CTRL+F1` inserts a bookmark line above the current line (or removes it), `F1` and `SHIFT+F1` jump to the next and previous one, and clicking the gutter toggles a bookmark too.
+* A bookmark line is a column-0 comment: `<comment> @@@ <note>`, for example `-- @@@ bookmark` in Lua or `// @@@ bookmark` in JS. The note is free text and is what the bookmark list shows.
+* **OUTLINE** navigates the functions and definitions of the current script.
+
+# Custom Colors
 
 Colors used in the code editor can be customized using the [configuration file](https://github.com/nesbox/TIC-80/wiki/config#color-parameters).
 
@@ -52,14 +49,18 @@ Please see [API Reference](API) for a full list of built-in functions or to down
 CTRL+F                  Find.
 CTRL+G                  Go to line.
 CTRL+P/N                Move to previous/next line.
-CTRL+F1                 Bookmark current line.
-F1                      Move to next bookmark.
+CTRL+F1                 Insert or remove a bookmark line.
+F1                      Move to the next bookmark line.
+SHIFT+F1                Move to the previous bookmark line.
 CTRL+B                  Show bookmark list.
 CTRL+O                  Show code outline.
 RIGHT CLICK             Drag.
 CTRL+TAB                Indent line.
 CTRL+SHIFT+TAB          Unindent line.
 CTRL+/                  Comment/Uncomment line.
+ALT+F                   Toggle the tiny font (VI mode).
+ALT+S                   Toggle the text shadow (VI mode).
+ALT+L                   Toggle line numbers.
 ```
 The [general hotkeys](https://github.com/nesbox/TIC-80/wiki/Hotkeys#general) are available in the code editor too.
 

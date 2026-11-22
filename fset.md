@@ -13,7 +13,7 @@ _This API was added in version 0.80._
 This function sets the sprite flag to a given boolean value. Each sprite has eight flags which can be used to store information or signal different conditions. For example, flag 0 might be used to indicate that the sprite is invisible, flag 6 might indicate that the sprite should be drawn scaled etc.
 
 To read the value of sprite flags, see [fget](fget).  
-Persistent flags can also be set from the [sprite editor advanced mode](https://github.com/nesbox/TIC-80/wiki/Sprite-editor#advanced-mode).
+Persistent flags can also be set from the sprite editor's TOOLS > FLAGS editor.
 
 
 ## Example

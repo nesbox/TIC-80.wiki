@@ -18,7 +18,7 @@ _This function was added to the API in version 0.80._
 
 Returns `true` if the specified flag of the sprite is set. Each sprite has eight flags which can be used to store information or signal different conditions. For example, flag 0 might be used to indicate that the sprite is invisible, flag 6 might indicate that the sprite should be drawn scaled etc.
 
-To set the value of sprite flags, see [fset](https://github.com/nesbox/TIC-80/wiki/fset) or the [sprite editor advanced mode](https://github.com/nesbox/TIC-80/wiki/Sprite-editor#advanced-mode).
+To set the value of sprite flags, see [fset](https://github.com/nesbox/TIC-80/wiki/fset) or the sprite editor's TOOLS > FLAGS editor.
 
 See also:
 

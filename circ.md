@@ -4,7 +4,7 @@
 
 * **x, y** : the [coordinates](coordinate) of the circle's center
 * **radius** : the radius of the circle in pixels
-* **color**: the index of the desired color in the current [palette](palette)
+* **color**: the index of the desired color in the current [palette](palette); it may also carry a [fill pattern](fill-patterns)
 
 ## Description
 

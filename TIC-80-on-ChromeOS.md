@@ -79,9 +79,9 @@ The ChromeOS installed on your system cannot run Linux.
 
 ### Fullscreen breaks ChromeOS rendering
 
-Enabling full screen causes a problem with rendering ChromeOS.
+Enabling full screen causes a problem with rendering ChromeOS in the older SDL builds. The default desktop build now draws through sokol, and the SDL2 incompatibility described below does not apply to it; if you are running an SDL build, the workaround remains.
 
-**Bug in TIC-80?** Yes.
+**Bug in TIC-80?** Yes, in the SDL build.
 
 #### Possible fix
 

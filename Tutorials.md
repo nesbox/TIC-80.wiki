@@ -19,7 +19,7 @@ These tutorials are short introductions to TIC-80, coding and game programming.
 | [A Step-by-step Introduction to TIC-80, Part 1: The Default Cart](https://github.com/nesbox/TIC-80/wiki/A-step-by-step-introduction-to-TIC-80,-Part-1---The-Default-Cart)<br />No prior coding knowledge | **Lua** | [Borb](https://www.twitter.com/oggborbis) |<img src="https://user-images.githubusercontent.com/19384640/46820546-1fa93380-cd8f-11e8-85f7-2f7dcb6169a0.gif" width="240"> |
 | [A step by step introduction to TIC 80, Part 2: Workflow](https://github.com/nesbox/TIC-80/wiki/A-step-by-step-introduction-to-TIC-80,-Part-2---Workflow)<br />No prior coding knowledge | - | [Borb](https://www.twitter.com/borbware) |
 | [An Introduction to Programming with Lua, TIC-80, and Animations](https://medium.com/@potatoimaginator/jumpstart-your-coding-journey-an-introduction-to-programming-with-lua-tic-80-and-animations-efa2a297ade9)<br />No prior coding knowledge | **Lua** | [Potato Imaginator](https://www.youtube.com/@PotatoImaginator/about) |
-| [Intro to Game Programming in TIC-80](https://github.com/nesbox/tic.computer/wiki/Intro-to-Game-Programming-in-TIC-80) | **Lua** | [@BearThorne](https://github.com/bearthorne) |<img src="https://user-images.githubusercontent.com/1007007/31355054-07d94320-ad39-11e7-987e-3f78ab5d686c.png" width="240"> |
+| [Intro to Game Programming in TIC-80](Intro-to-Game-Programming-in-TIC-80) | **Lua** | [@BearThorne](https://github.com/bearthorne) |<img src="https://user-images.githubusercontent.com/1007007/31355054-07d94320-ad39-11e7-987e-3f78ab5d686c.png" width="240"> |
 
 ### Extensive Content
 These tutorials are designed to teach programming with TIC-80 and therefore do not require any prior knowledge.
@@ -76,6 +76,8 @@ These tutorials are designed to teach programming with TIC-80 and therefore do n
 | [Accessing carts from multiple computers](https://github.com/nesbox/TIC-80/wiki/Accessing-carts-from-multiple-computers-with-symlink) | - | [Borb](https://www.twitter.com/borbware)
 | [How to make Text Box](https://github.com/nesbox/TIC-80/wiki/How-to-make-Text-box) | **Lua** | [@ATS_xp](https://mobile.twitter.com/ATS_xp) | <img src="https://raw.githubusercontent.com/ATSxp/My_games_in_TIC-80/main/ImagesWiki/video3.gif" width="300"> |
 | [Splitting a TIC 80 project into multiple files](https://github.com/nesbox/TIC-80/wiki/Splitting-a-TIC-80-project-into-multiple-files) | - | [Borb](https://www.twitter.com/borbware) |
+| [Console program example](Console-program-example) | **Lua** | - | |
+| [Timer example](Timer-Example) | **Lua** | - | |
 | [How to make Scene Manager](https://github.com/ATSxp/My_games_in_TIC-80/wiki/Managing-Scenes)| **Lua** | [@ATS_xp](https://mobile.twitter.com/ATS_xp) |<img src = "https://user-images.githubusercontent.com/92697714/159183836-b9154a91-cc22-4408-b510-9c79f8d72c0d.gif" width = "300">|
 | [Crash course tracking music in TIC-80](https://www.youtube.com/watch?v=V9oAccwjeDA) | - | [psenough](https://www.youtube.com/@psenough/about) | <img src = "https://camo.githubusercontent.com/569cd6da73ebd7d0cbfe61bba4aafc4378fe97b754b8238ce9d4149cf180590c/68747470733a2f2f696d672e796f75747562652e636f6d2f76692f56396f416363776a6544412f302e6a7067" width = "210">|
 | [Managing Scenes](https://github.com/ATSxp/My_games_in_TIC-80/wiki/Managing-Scenes) | **lua** | [ATS](https://github.com/ATSxp) |  |

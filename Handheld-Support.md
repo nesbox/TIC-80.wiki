@@ -1,4 +1,6 @@
-In addition to desktop and mobile operating systems, TIC-80 can run in some handhelds via [RetroArch](https://www.retroarch.com/) / libretro.
+In addition to desktop and mobile operating systems, TIC-80 has native builds for the Nintendo 3DS and Nintendo Switch (`DEVKITPRO` toolchain, see the build workflow) and for the Tanmatsu / Konsool badges (`src/system/tanmatsu` and `cmake/tanmatsu.cmake`, ESP-IDF; Lua only).
+
+It also runs on many retro handhelds via [RetroArch](https://www.retroarch.com/) / libretro.
 
 At the moment, these are the handhelds / operating systems that are known to work:
 

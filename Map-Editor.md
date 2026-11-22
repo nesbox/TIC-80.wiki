@@ -1,16 +1,18 @@
 ![Map Editor Demo](https://user-images.githubusercontent.com/1101448/105969223-11cf6780-6099-11eb-9dbb-48609c43c568.gif)
 
-The map editor provides a set of tools to design and customize your game world efficiently. They are localized on the top right of the screen.
+The map editor provides a set of tools to design and customize your game world efficiently. They live in the [menu bar](Menu-Bar)'s MAP menu.
 
 * **Draw** enables you to place tiles or sprites onto the map canvas.
 * **Drag map** lets you move around the map canvas. You can also use the arrow keys of your keyboard.
 * **Selection tool** allows you to select specific areas of the map. This is useful for copying, moving, or modifying groups of tiles.
 * **Filling tool** often referred to as the paint bucket tool, lets you fill an enclosed area with a chosen tile or sprite, making it efficient for creating large sections of uniform terrain.
-* **Tiles preview** displays a preview of the available tiles in the tilesheet, showing the graphical elements that you can select and place on the map. It allows to switch from tilesheet to spritesheet as well as from 4 [bits per pixel](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel) to 2 or 1.
+* **Tileset** opens the tilesheet preview and switches between the tilesheet and spritesheet, the 4/2/1 [bits per pixel](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel) depth and the sheet pages.
 
-More on the left there are two other options:
-- **Show/Hide Grid** toggle the visibility of the grid overlay on the map.
-- **Full World Map** switch to a full world map view for a broader perspective.
+The rest of the MAP menu holds the view options:
+- **Grid** (`) toggles the visibility of the grid overlay on the map.
+- **Random** (`R`) toggles random tile placement: each drawn cell gets a random tile.
+- **Show tiles** (`SHIFT`) shows the tilesheet.
+- **World map** (`TAB`) switches to a full world map view for a broader perspective.
 
 ## Map coordinates
 The map can be up to 240 cells wide by 136 deep, each cell being 8×8 pixels. Only 30x17 cells appear on screen at a time.

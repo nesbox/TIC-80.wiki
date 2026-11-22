@@ -7,7 +7,7 @@
 Run code in the console.
 Use [trace](https://github.com/nesbox/TIC-80/wiki/trace) to log the results.
 
-You need to run a cart first to launch the virtual machine, otherwise you'll get an empty string.
+You need to run a cart first to launch the virtual machine. Without one the console answers `no cart is running, RUN one first`; an empty input answers `nothing to eval`, and a runtime without eval support answers `'eval' not implemented for the script`.
 
 ## Example
 

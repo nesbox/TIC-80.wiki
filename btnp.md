@@ -8,7 +8,7 @@
 
 ## Returns
 * **is_pressed** : button is pressed now but not in previous frame (true/false)
-* **GAMEPADS data** : 32-bit value that represents a bitwise AND of the current and prior state of GAMEPADS data (see [RAM](RAM)).  Ie, a bitmask of buttons that were released in the prior frame yet currently held.
+* **GAMEPADS data** : 32-bit mask of the buttons that were pressed in this frame and were not held in the previous one (`~previous & current`, see [RAM](RAM)).
 
 ## Description
 This function allows you to read the status of one of TIC's buttons. It returns `true` only if the key has been pressed since the last frame.

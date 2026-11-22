@@ -1,16 +1,12 @@
 # init
 
-TIC's core API does not include any type of initialization function that is called a single time when your cartridge is first started.  Luckily, it's very easy to add this yourself:
-
+TIC-80 calls the [BOOT](BOOT) callback once when the cartridge is first started, before the first `TIC()` frame. Put your one-time setup there:
 
 ```lua
-function init()
-   --init your stuff here
-    t=0
+function BOOT()
+    -- init your stuff here
+    t = 0
 end
-
--- executed only once
-init()
 
 -- executed 60 times every second
 function TIC()
@@ -20,4 +16,4 @@ function TIC()
 end
 ```
 
-Basically it's enough to define a function (with the name you prefer), and call it outside your `TIC` function.
+Code outside the callbacks also runs once when the cart starts, so a plain `t = 0` at the top of the file works too. `BOOT` is the callback the runtime itself calls, and it works the same in every supported language.

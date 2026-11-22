@@ -7,7 +7,7 @@ _This was added to the API in version 0.90._
 * **x, y** : the [coordinates](coordinate) of the ellipse's center
 * **a** : the horizontal radius of the ellipse in pixels
 * **b** : the vertical radius of the ellipse in pixels
-* **color**: the index of the desired color in the current [palette](palette)
+* **color**: the index of the desired color in the current [palette](palette); it may also carry a [fill pattern](fill-patterns)
 
 ## Description
 

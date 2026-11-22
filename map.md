@@ -10,15 +10,25 @@
 
 ### Remap Function
 Using this callback function you can show or hide tiles, create tile animations or flip/rotate tiles during the map rendering stage.
-``` lua
-callback [intile [x y] ] -> [outtile [flip [rotate] ] ]
-```
+
+The arguments and the return value are binding-specific:
+
+| Language | Callback | Returns |
+|---|---|---|
+| Lua, Fennel, MoonScript, YueScript | `remap(tile, x, y)` | `tile, flip, rotate` |
+| JavaScript, Ruby, Wren | `remap(tile, x, y)` | `tile` or `[tile, flip, rotate]` |
+| Python (PocketPy) | `remap(x, y)` | a `(tile, flip, rotate)` tuple |
+| Janet | `remap(tile, x, y)` | `tile` or an indexed collection `tile, flip, rotate` |
+| Scheme | `remap(tile, x, y)` | a list `(tile flip rotate)` |
+| Squirrel | `remap(tile, x, y)` | an indexed object with `tile, flip, rotate` |
+| WASM | a low-level callback | updates the `RemapResult` structure in place |
+
 #### Parameters:
-* **intile** : The sprite number from the map
+* **tile** : The sprite number from the map (not passed by Python, which receives only the coordinates)
 * **x, y** : The coordinates of the map cell
 
 #### Return Values:
-* **outtile** : The sprite number to be drawn
+* **tile** : The sprite number to be drawn
 * **flip** :  
   * 0 - no flipping
   * 1 - flip horizontal

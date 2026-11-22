@@ -28,7 +28,7 @@ The full list of metadata tags:
 
 ### The `title` and `author` Tags
 
-The `title` and `author` tags (as well as a [cover image](https://github.com/nesbox/TIC-80/wiki/Cover-image)) are **required** for uploading to the official [website](tic80.com).
+The `title` and `author` tags (as well as a [cover image](https://github.com/nesbox/TIC-80/wiki/Cover-image)) are **required** for uploading to the official [website](https://tic80.com).
 
 ### The `desc` Tags
 
@@ -39,18 +39,25 @@ Should include a short description of your game.
 It is required to run the cart, the virtual machine needs to know the programming language. If not specified, Lua will be used.  
 You can use any of the other scripting languages that TIC-80 supports by adding one the following to the metadata:
 
-| Language       | Tag                   |
-|----------------|-----------------------|
-| For Fennel     | `;; script: fennel`   |
-| For Javascript | `// script: js`       |
-| For Lua        | `-- script: lua`      |
-| For Moonscript | `-- script: moon`     |
-| For Ruby       | `# script:  ruby`     |
-| For Squirrel   | `// script: squirrel` |
-| For Wren       | `// script: wren`     |
-| For Janet      | `# script: janet`     |
-| For Scheme     | `;; script:  scheme`  |
-| For Python     | `# script: python`    |
+| Language       | Tag                     |
+|----------------|-------------------------|
+| For Fennel     | `;; script: fennel`     |
+| For Javascript | `// script: js`         |
+| For Lua        | `-- script: lua`        |
+| For Moonscript | `-- script: moon`       |
+| For YueScript  | `-- script: yue`        |
+| For Ruby       | `# script:  ruby`       |
+| For Squirrel   | `// script: squirrel`   |
+| For Wren       | `// script: wren`       |
+| For Janet      | `# script: janet`       |
+| For Scheme     | `;; script:  scheme`    |
+| For Python     | `# script: python`      |
+| For MiniScript | `// script: miniscript` |
+| For Gravity    | `// script: gravity`    |
+| For Forth      | `\ script: forth`       |
+| For WASM       | `-- script: wasm`       |
+
+The same table, with the runtime versions, is on the [supported languages](Supported-Languages) page.
 
 ### The `input` Tag
 
@@ -72,4 +79,8 @@ More details in the [MENU](MENU) page.
 
 ### The Fennel `strict` Tag
 
-[TODO](https://github.com/nesbox/TIC-80/pull/1653)
+Adding `;; strict: true` to a Fennel cart's header turns on checking against the globals that already exist, so an undefined name is reported instead of being silently created.
+
+```fennel
+;; strict: true
+```

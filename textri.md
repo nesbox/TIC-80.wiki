@@ -1,6 +1,6 @@
 # textri
 
-_This API was added in version 0.46._
+_This API was added in version 0.46 and deprecated in 1.0. Use [ttri](ttri) instead._
 
 `textri(x1, y1, x2, y2, x3, y3, u1, v1, u2, v2, u3, v3, [use_map=false], [trans=-1])`
 

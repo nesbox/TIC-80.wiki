@@ -10,9 +10,9 @@ TIC-80 has a native screen resolution of 240 pixels wide by 136 pixels tall. The
 Here are some essential console commands:
 
 ```plaintext
-`new lua`           Create a new cart using Lua (works with lua, python, ruby, js, moon, fennel, scheme, squirrel, wren, wasm, janet).
+`new lua`           Create a new cart using Lua (works with lua, python, ruby, js, moon, yue, fennel, scheme, squirrel, wren, wasm, janet, miniscript, gravity, forth).
 `save mycart`       Save and name the cart as "mycart" (Hotkey: CTRL+S).
-`run`               Run the cart (Hotkey: CTRL+R/ENTER).
+`run`               Run the cart (Hotkey: CTRL+R/CTRL+ENTER).
 `folder`            Open the working directory in OS, where TIC files are saved.
 `surf`              Open carts browser.
 `eval`              Execute provided code.
@@ -69,7 +69,7 @@ Useful hotkeys:
 ESC                 Switch between console/editor or open menu while in-game.
 ESC+F1              Switch to editor while in-game.
 F1/F2/F3/F4/F5      Show code/sprite/map/sfx/music editor.
-CTRL+R/ENTER        Run cart.
+CTRL+R/CTRL+ENTER   Run cart.
 CTRL+S              Save cart.
 CTRL+O              In code editor: show and navigate outline of code. One of the best ways to navigate through code in TIC-80.
 ```

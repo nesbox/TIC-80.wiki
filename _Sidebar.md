@@ -1,102 +1,145 @@
 [Home](Home)<br>
-[Tips for newcomers](https://github.com/nesbox/TIC-80/wiki/Tips-for-newcomers)<br>
+[Tips for newcomers](Tips-for-newcomers)<br>
  
 **Built-in Editors**
 
-> [Code](https://github.com/nesbox/TIC-80/wiki/Code-Editor)&nbsp;|
-[Sprites](https://github.com/nesbox/TIC-80/wiki/Sprite-editor)&nbsp;|
-[Maps](https://github.com/nesbox/TIC-80/wiki/Map-Editor)&nbsp;|
-[SFX](https://github.com/nesbox/TIC-80/wiki/SFX-editor)&nbsp;|
-[Music](https://github.com/nesbox/TIC-80/wiki/Music-editor)
+> [Code](Code-Editor)&nbsp;|
+[Sprites](Sprite-Editor)&nbsp;|
+[Maps](Map-Editor)&nbsp;|
+[SFX](SFX-Editor)&nbsp;|
+[Music](Music-Editor)
 
-* [Metadata](https://github.com/nesbox/TIC-80/wiki/Cartridge-Metadata)
-* [Cover Image](https://github.com/nesbox/TIC-80/wiki/Cover-image)
-* [Hotkeys](https://github.com/nesbox/TIC-80/wiki/Hotkeys)
+* [Menu bar](Menu-Bar)
+* [Metadata](Cartridge-Metadata)
+* [Cover Image](Cover-image)
+* [Hotkeys](Hotkeys)
 
 **Console**
 
-> [All commands](https://github.com/nesbox/TIC-80/wiki/Console)
+> [All commands](Console)
 
-> [save](https://github.com/nesbox/TIC-80/wiki/save)&nbsp;|
-[export](https://github.com/nesbox/TIC-80/wiki/export)&nbsp;|
-[load](https://github.com/nesbox/TIC-80/wiki/load)&nbsp;|
-[import](https://github.com/nesbox/TIC-80/wiki/import)&nbsp;|
-[menu](https://github.com/nesbox/TIC-80/wiki/TIC%E2%80%9080-Menu)&nbsp;|
-[config](https://github.com/nesbox/TIC-80/wiki/config)&nbsp;|
-[surf](https://github.com/nesbox/TIC-80/wiki/surf)&nbsp;|
-[eval](https://github.com/nesbox/TIC-80/wiki/eval)&nbsp;
+> [save](save)&nbsp;|
+[export](export)&nbsp;|
+[load](load)&nbsp;|
+[import](import)&nbsp;|
+[menu](TIC%E2%80%9080-Menu)&nbsp;|
+[config](config)&nbsp;|
+[surf](surf)&nbsp;|
+[shelf](shelf)&nbsp;|
+[demo](demo)&nbsp;|
+[eval](eval)&nbsp;
 
-* [Themes](https://github.com/nesbox/TIC-80/wiki/Themes)
+* [Themes](Themes)
 
 
 **Platform**
 
-> [RAM](https://github.com/nesbox/TIC-80/wiki/RAM)&nbsp;&
- [VRAM](https://github.com/nesbox/TIC-80/wiki/RAM)&nbsp;|
- [Display](https://github.com/nesbox/TIC-80/wiki/display)&nbsp;|
- [Palette](https://github.com/nesbox/TIC-80/wiki/palette)&nbsp;|
- [Bits per Pixel (BPP)](https://github.com/nesbox/TIC-80/wiki/Bits-Per-Pixel) &nbsp;|
- [`.tic` Format](https://github.com/nesbox/TIC-80/wiki/.tic-File-Format)&nbsp;|
- [Supported Languages](https://github.com/nesbox/TIC-80/wiki/Supported-Languages)
+> [RAM](RAM)&nbsp;|
+ [VRAM](RAM#vram)&nbsp;|
+ [Display](Display)&nbsp;|
+ [Palette](Palette)&nbsp;|
+ [Bits per Pixel (BPP)](Bits-Per-Pixel)&nbsp;|
+ [`.tic` Format](.tic-File-Format)&nbsp;|
+ [Supported Languages](Supported-Languages)
 
-* [Command Line Arguments](https://github.com/nesbox/TIC-80/wiki/Command-line-arguments)
+* [Command Line Arguments](Command-Line-Arguments)
+* [Controls](Controls)
+* [Key Map](Key-Map)
 * [Build Instructions](https://github.com/nesbox/TIC-80#build-instructions)
 
 **Other**
 
-> [Tutorials](tutorials)&nbsp;|
- [Code Snippets](code-examples-and-snippets)&nbsp;|
- [Libraries](libraries)&nbsp;|
- [External Tools](tools)&nbsp;|
- [FFT](fft)
+> [Tutorials](Tutorials)&nbsp;|
+ [Code Snippets](Code-examples-and-snippets)&nbsp;|
+ [Libraries](Libraries)&nbsp;|
+ [External Tools](Tools)&nbsp;|
+ [FFT](FFT)
 
-* [Contributing](https://github.com/nesbox/TIC-80/wiki/Contributing)
+* [Contributing](Contributing)
 * [Changelog](https://github.com/nesbox/TIC-80/releases)
 * [Nightly Build (Current Dev Version)](https://nightly.link/nesbox/TIC-80/workflows/build/main)
-* [PRO Version](https://github.com/nesbox/TIC-80/wiki/PRO-Version)
+* [PRO Version](PRO-Version)
+* [ChromeOS](TIC-80-on-ChromeOS)
 
 ---
 
 **API**
 
-> [All API functions](https://github.com/nesbox/TIC-80/wiki/API)
+> [All API functions](API)
 
-* [BDR](BDR) (0.90)
-* [BOOT](BOOT) (1.0)
-* [MENU](MENU)
-* [OVR](OVR) (*deprecated*)
+**Callbacks**
+
+> [TIC](TIC)&nbsp;|
+ [BOOT](BOOT)&nbsp;|
+ [MENU](MENU)&nbsp;|
+ [BDR](BDR)
+
 * [SCN](SCN) (*deprecated*)
-* [TIC](TIC)
-* [btn](btn) & [btnp](btnp)
-* [circ](circ) & [circb](circb)
-* [clip](clip)
-* [cls](cls)
-* [elli](elli) & [ellib](ellib) (0.90)
-* [exit](exit)
+* [OVR](OVR) (*deprecated*)
+
+**Input**
+
+> [btn](btn)&nbsp;|
+ [btnp](btnp)&nbsp;|
+ [btnr](btnr)&nbsp;|
+ [key](key)&nbsp;|
+ [keyp](keyp)&nbsp;|
+ [keyr](keyr)&nbsp;|
+ [mouse](mouse)
+
+**Drawing**
+
+> [circ](circ)&nbsp;|
+ [circb](circb)&nbsp;|
+ [clip](clip)&nbsp;|
+ [cls](cls)&nbsp;|
+ [elli](elli)&nbsp;|
+ [ellib](ellib)&nbsp;|
+ [font](font)&nbsp;|
+ [line](line)&nbsp;|
+ [map](map)&nbsp;|
+ [paint](paint)&nbsp;|
+ [pix](pix)&nbsp;|
+ [print](print)&nbsp;|
+ [rect](rect)&nbsp;|
+ [rectb](rectb)&nbsp;|
+ [rrect](rrect)&nbsp;|
+ [rrectb](rrectb)&nbsp;|
+ [spr](spr)&nbsp;|
+ [tri](tri)&nbsp;|
+ [trib](trib)&nbsp;|
+ [ttri](ttri)&nbsp;|
+ [fill patterns](fill-patterns)
+
+* [textri](textri) (*deprecated*)
+
+**Sound**
+
+> [music](music)&nbsp;|
+ [sfx](sfx)&nbsp;|
+ [FFT](FFT)&nbsp;|
+ [VQT](vqt)
+
+**Memory**
+
+> [memcpy](memcpy)&nbsp;|
+ [memset](memset)&nbsp;|
+ [mget](mget)&nbsp;|
+ [mset](mset)&nbsp;|
+ [peek](peek)&nbsp;|
+ [poke](poke)&nbsp;|
+ [pmem](pmem)&nbsp;|
+ [sync](sync)&nbsp;|
+ [vbank](vbank)
+
+* [peek1](peek), [peek2](peek), [peek4](peek) (1.0)
+* [poke1](poke), [poke2](poke), [poke4](poke) (1.0)
 * [fget](fget) & [fset](fset) (0.80)
-* [font](font)
-* [key](key) & [keyp](keyp) 
-* [line](line)
-* [map](map)
-* [memcpy](memcpy) & [memset](memset)
-* [mget](mget) & [mset](mset)
-* [mouse](mouse)
-* [music](music)
-* [peek](peek), [peek4](peek)
-* [peek1](peek), [peek2](peek) (1.0)
-* [pix](pix)
-* [pmem](pmem)
-* [poke](poke), [poke4](poke)
-* [poke1](poke), [poke2](poke) (1.0)
-* [print](print)
-* [rect](rect) & [rectb](rectb)
-* [reset](reset) 
-* [sfx](sfx)
-* [spr](spr)
-* [sync](sync)
-* [ttri](ttri) (1.0) 
-* [time](time)
-* [trace](trace)
-* [tri](tri) & [trib](trib) (0.90)
-* [tstamp](tstamp) (0.80)
-* [vbank](vbank) (1.0)
+
+**System**
+
+> [exit](exit)&nbsp;|
+ [reset](reset)&nbsp;|
+ [time](time)&nbsp;|
+ [tstamp](tstamp)&nbsp;|
+ [trace](trace)

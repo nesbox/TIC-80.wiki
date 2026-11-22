@@ -1,7 +1,9 @@
 All TIC-80 games use a palette of 16 colors drawn from 24-bit colorspace (16 million possible colors).  The TIC-80 default palette for all new cartridges is [SWEETIE-16](https://lospec.com/palette-list/sweetie-16).  
-The game's starting palette can be modified using the [Sprite Editor](sprite-editor#advanced-mode) in advanced mode.
+The game's starting palette can be modified in the [Sprite Editor](Sprite-Editor#palette): the PALETTE menu selects `VBANK0`/`VBANK1`, opens the palette editor with **COLORS**, and offers the built-in palette presets.
 
 ![Palette_demo](https://github.com/nesbox/TIC-80/assets/26139286/3662f1ce-9192-40a0-ad23-47cfd8b07dd3)
+
+More tricks are collected in [Advanced Drawing Techniques](Advanced-Drawing-Techniques).
 
 # Alter Palette at Runtime
 
@@ -20,7 +22,7 @@ poke4(PALETTE_MAP * 2 + blue, red) -- swap the colors
 poke4(PALETTE_MAP * 2 + blue, blue) -- swap them back
 ```
 
-See also [PALETTE MAP](RAM#PALETTE-MAP).
+See also [PALETTE MAP](RAM#palette-map).
 
 ### More than 16 Colors
 
@@ -77,7 +79,7 @@ Colors used in the code editor can be configured using the [configuration file](
 
 Or in a form that can be pasted in the palette editor:
 `1a1c2c5d275db13e53ef7d57ffcd75a7f07038b76425717929366f3b5dc941a6f673eff7f4f4f494b0c2566c86333c57`  
-The palette editor is accessible in the advanced mode of the sprite editor, with the icon on the right of the palette. The paste icon is on the right of the palette editor.
+The palette editor opens from the sprite editor's PALETTE menu with **COLORS**; copy and paste a palette with `CTRL+C`/`CTRL+V` while it is open, or pick one of the presets in the same menu.
 
 ### DB16
 

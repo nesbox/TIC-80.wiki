@@ -1,6 +1,9 @@
-The `demo` command displays a list of demo games, one of which has flashing lights. `benchmark.tic` contains a warning about this because it is that game with this content. The `demo` command cannot load a demo, instead, use `load ()` without the `.tic` extension.
+The `demo` command installs the bundled demo carts into the current directory and lists what it added. It writes one demo per scripting language (for example `luademo.tic`, `jsdemo.tic`, `fenneldemo.tic`) and a `bunny/` folder with the per-language "bunny mark" tests.
 
-Here is a list of the demos (WIP):
-* [`benchmark.tic`](Benchmark) (with flashing lights)
-* `sfx.tic`
-* Please help add more demos!
+Use [load](load) without the `.tic` extension to open one of them:
+
+```
+load luademo
+```
+
+One of the demos, `benchmark.tic`, contains flashing lights and says so in its description. See [Benchmark](Benchmark).

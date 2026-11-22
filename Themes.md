@@ -7,7 +7,7 @@ It is possible to modify:
 
 ## Use Shared Themes
 Use other's themes by replacing your configuration cart by the theme cart.  
-The path to the `config.tic` file is displayed by the `config` command. 
+Run `folder` in the console to open the storage folder; the configuration cart is `.local/<build-hash>/config.tic` inside it.
 
 ![Use_theme](https://github.com/nesbox/TIC-80/assets/26139286/0e1188ac-850a-43b5-a741-ff4d43453165)
 

@@ -284,7 +284,7 @@ Please also see the source for [tic_track_row](https://github.com/nesbox/TIC-80/
 4...15 = Notes C...B
 ```
 
-`command` is a SFX command (such as volume, slide, pitch, etc). [See the source](https://github.com/nesbox/TIC-80/blob/master/src/tic.h#L228).
+`command` is a SFX command (such as volume, slide, pitch, etc). [See the source](https://github.com/nesbox/TIC-80/blob/main/src/tic.h).
 
 `param1` and `param2` are the `X` and `Y` parameters for the various SFX commands.
 
@@ -375,7 +375,7 @@ Stores the left and right volumes of each channel.
 
 ## Sprite Flags
 
-Stores the sprite flags in RAM.  Each byte corresponds to a sprite, in order, with the bits of each byte representing a flag.  While advanced mode is on in the sprite editor, the value under the sprite flag buttons is the value of the byte.  See [fset](fset) and [fget](fget).
+Stores the sprite flags in RAM.  Each byte corresponds to a sprite, in order, with the bits of each byte representing a flag.  With FLAGS open in the sprite editor, the value under the sprite flag buttons is the value of the byte.  See [fset](fset) and [fget](fget).
 
 <a id="#font"></a>
 ## System Font

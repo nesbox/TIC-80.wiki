@@ -4,7 +4,7 @@ For one of my projects, (a dungeon crawler) I decided I wanted a minimap to help
 Here's a screenshot of what I wanted:
 ![dungeon_minimap](https://user-images.githubusercontent.com/32113404/32416086-e2433f32-c208-11e7-8854-b4448905f326.gif)
 
-The levels are generated using the [Drunk Walk](https://github.com/nesbox/TIC-80/wiki/Level-Generation:-Drunk-Walk) algorithm so I wasn't going to be able to draw them beforehand.
+The levels are generated using the [Drunk Walk](https://github.com/nesbox/TIC-80/wiki/Level-Generation%EA%9E%89-Drunk-Walk) algorithm so I wasn't going to be able to draw them beforehand.
 I needed a way to read the map and draw a minimap based on the layout.
 Immediately I thought of the ```pix()``` function.
 

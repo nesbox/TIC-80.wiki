@@ -1,7 +1,7 @@
 `keyp([code, [hold], [period]) -> pressed`
 
 ## Parameters
-* **code** : the key code we want to check (1..65) (see codes [here](https://github.com/nesbox/TIC-80/wiki/key#parameters))
+* **code** : the key code we want to check (1..94) (see codes [here](https://github.com/nesbox/TIC-80/wiki/key#parameters))
 * **hold** : time in ticks before autorepeat
 * **period** : time in ticks for autorepeat interval
 

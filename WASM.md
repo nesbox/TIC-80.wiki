@@ -1,7 +1,7 @@
 # Web Assembly (WASM) Support
 
 TIC-80 supports compiled languages via our WASM binary support. Compile a `.wasm` file using an external compiler toolchain and then import
-that binary (up to to 256kb) into your TIC-80 cartridge.  Many modern
+that binary (up to to 256KB) into your TIC-80 cartridge.  Many modern
 languages support compiling to WASM.
 
 ### Unique WASM workflow/behavior
@@ -13,10 +13,10 @@ languages support compiling to WASM.
 
 #### WASM "hardware" limits
 
-- a 256KB [`BINARY` chunk](.tic-File-Format#binary) stores compiled code
+- the compiled code is stored in up to four 64KB [`BINARY` chunks](.tic-File-Format#binary), 256KB in total
   - binary `.wasm` files up to 256KB may be imported
-- 256KB addressable memory
-  - 112KB base [RAM](ram) for memory mapped I/O, SFX, VRAM, etc.
+- 256KB addressable memory (four 64KB WASM pages)
+  - 96KB base [RAM](ram) for memory mapped I/O, SFX, VRAM, etc.
   - 160KB of [RAM](ram) free for cartridge use
 
 ### Starting a new compiled from source project
@@ -25,11 +25,11 @@ Copying one of the built-in project templates we provide is the best way to get 
 
 
 - [C](https://github.com/nesbox/TIC-80/tree/main/templates/c)
-- C++ ([help wanted](https://github.com/nesbox/TIC-80/issues/1784))
+- [C++](https://github.com/nesbox/TIC-80/tree/main/templates/cpp)
 - [D](https://github.com/nesbox/TIC-80/tree/main/templates/d)
-- Go ([help wanted](https://github.com/nesbox/TIC-80/issues/1784))
+- [Go](https://github.com/nesbox/TIC-80/tree/main/templates/go)
 - NeLua ([help wanted](https://github.com/nesbox/TIC-80/issues/1784))
-- Nim ([help wanted](https://github.com/nesbox/TIC-80/issues/1784))
+- [Nim](https://github.com/nesbox/TIC-80/tree/main/templates/nim)
 - Odin ([help wanted](https://github.com/nesbox/TIC-80/issues/1784))
 - [Rust](https://github.com/nesbox/TIC-80/tree/main/templates/rust)
 - other? ([help wanted](https://github.com/nesbox/TIC-80/issues/1784))

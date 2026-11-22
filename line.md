@@ -4,7 +4,7 @@
 
 * **x0, y0** : the [coordinates](coordinate) of the start of the line
 * **x1, y1** : the [coordinates](coordinate) of the end of the line
-* **color**: the index of the color in the current [palette](palette)
+* **color**: the index of the color in the current [palette](palette); it may also carry a [fill pattern](fill-patterns)
 
 ## Description
 Draws a straight line from point (x0,y0) to point (x1,y1) in the specified color.

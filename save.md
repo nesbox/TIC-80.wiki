@@ -2,19 +2,25 @@
 
 ## Parameters
 Required:
-* `<cart>` input cart name. `.tic` extension will be added if no extension is used.
-    * Use `.png` file extension to save as [png cart](https://github.com/nesbox/TIC-80/wiki/save#save-as-png-cart).
-    * Use `.lua`, `.py` `.rb`, `.js`, `.moon`, `.fnl`, `.nut`, `.wren`, `.wasmp` cart extension to save it in text format to use an [external editor](https://github.com/nesbox/TIC-80/wiki/External-Editor) [[PRO version](https://github.com/nesbox/TIC-80/wiki/PRO-Version)]. See [supported languages](https://github.com/nesbox/TIC-80/wiki/Supported-Languages) page for the full list of languages.
+* `<cart>` output cart name. `.tic` extension will be added if no extension is used.
+    * Use `.png` file extension to save as a [png cart](https://github.com/nesbox/TIC-80/wiki/save#save-as-png-cart).
+    * Use any scripting language extension (`.lua`, `.py`, `.rb`, `.js`, `.moon`, `.yue`, `.fnl`, `.nut`, `.wren`, `.janet`, `.scm`, `.ms`, `.fth`, `.gravity`, `.wasmp`) to save it as a text project for an [external editor](https://github.com/nesbox/TIC-80/wiki/External-Editor) [[PRO version](https://github.com/nesbox/TIC-80/wiki/PRO-Version)]. See [supported languages](https://github.com/nesbox/TIC-80/wiki/Supported-Languages) for the full list.
 
 ## Description
 Save cartridge to the local filesystem.  
 Hotkey: `CTRL+S`
 
+## Text / project carts
+
+A text cart is a source file with the code at the top and the binary resources appended as tagged comment sections: `TILES`, `SPRITES`, `MAP`, `WAVES`, `SFX`, `PATTERNS`, `TRACKS`, `FLAGS`, `SCREEN`, `PALETTE` and `LANG`. Edit the code above the sections; TIC-80 reads the rest back when the file is loaded. The compiled `BINARY` of a WASM cart is not part of the text project.
+
+To load a project, use [load](load) — a `.lua`/`.py`/… file is recognized as a project, not only as plain code. See [external editor](External-Editor) for the workflow.
+
 ## Related commands
 
-Use [load](https://github.com/nesbox/TIC-80/wiki/load) command to load saved cartridge.
+Use [load](load) command to load saved cartridge.
 
-Use [export](https://github.com/nesbox/TIC-80/wiki/export) command to export cartridge as native build, HTML or to export part of the data.
+Use [export](export) command to export cartridge as native build, HTML or to export part of the data.
 
 ## Save as png cart
 

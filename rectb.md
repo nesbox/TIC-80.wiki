@@ -4,7 +4,7 @@
 * **x, y** : [coordinates](coordinate) of the top left corner of the rectangle
 * **width** : the width the rectangle in pixels
 * **height** : the height of the rectangle in pixels
-* **color** : the index of the color in the [palette](palette) that will be used to color the rectangle's border.
+* **color** : the index of the color in the [palette](palette) that will be used to color the rectangle's border; it may also carry a [fill pattern](fill-patterns).
 
 ## Description
 

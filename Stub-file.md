@@ -25,6 +25,12 @@ def btnp(id: int, hold: int = -1, period: int = -1) -> bool:
     ...
 
 
+def btnr(id: int = -1) -> bool:
+    """This function returns true only if the button has been released since the last frame.
+    Without an id it returns the 32-bit mask of the buttons released in this frame."""
+    ...
+
+
 def circ(x: int, y: int, radius: int, color: int) -> None:
     """This function draws a filled circle of the desired radius and color with its center at x, y.
     It uses the Bresenham algorithm."""
@@ -37,7 +43,12 @@ def circb(x: int, y: int, radius: int, color: int) -> None:
     ...
 
 
-def clip(x: int, y: int, width: int, height: int) -> None:
+def clip(
+    x: int | None = None,
+    y: int | None = None,
+    width: int | None = None,
+    height: int | None = None,
+) -> None:
     """This function limits drawing to a clipping region or `viewport` defined by x,y,w,h.
     Things drawn outside of this area will not be visible.
     Calling clip() with no parameters will reset the drawing area to the entire screen.
@@ -66,6 +77,28 @@ def ellib(x: int, y: int, a: int, b: int, color: int) -> None:
 
 def exit() -> None:
     """Interrupts program execution and returns to the console when the TIC function ends."""
+    ...
+
+
+def fft(start_freq: int, end_freq: int = -1) -> float:
+    """Retrieves a value from 1024 buckets that map to a region of audible frequencies.
+    Amplified and peak-normalized. Without end_freq, returns one bucket; with it, the sum of the range.
+    Requires TIC-80 started with --fft."""
+    ...
+
+
+def ffts(start_freq: int, end_freq: int = -1) -> float:
+    """Smoothed version of fft(). Requires TIC-80 started with --fft."""
+    ...
+
+
+def fftr(start_freq: int, end_freq: int = -1) -> float:
+    """Raw FFT magnitude before amplification and peak normalization. Requires TIC-80 started with --fft."""
+    ...
+
+
+def fftrs(start_freq: int, end_freq: int = -1) -> float:
+    """Smoothed raw FFT magnitude. Requires TIC-80 started with --fft."""
     ...
 
 
@@ -103,9 +136,15 @@ def key(code: int = -1) -> bool:
     ...
 
 
-def keyp(code: int = -1, hold: int = -1, period: int = -17) -> int:
+def keyp(code: int = -1, hold: int = -1, period: int = -1) -> bool:
     """This function returns true if the given key is pressed but wasn't pressed in the previous frame.
     Refer to `btnp()` for an explanation of the optional hold and period parameters."""
+    ...
+
+
+def keyr(code: int = -1) -> bool:
+    """This function returns true if the given key was pressed in the previous frame and is not pressed now.
+    Without a code it returns true if any key was released since the previous frame."""
     ...
 
 
@@ -123,7 +162,7 @@ def map(
     sy: int = 0,
     colorkey: int = -1,
     scale: int = 1,
-    remap: Callable[[int, int, int], tuple[int, int, int]] | None = None,
+    remap: Callable[[int, int], tuple[int, int, int]] | None = None,
 ) -> None:
     """The map consists of cells of 8x8 pixels, each of which can be filled with a sprite using the map editor.
     The map can be up to 240 cells wide by 136 deep.
@@ -180,6 +219,12 @@ def music(
 ):
     """This function starts playing a track created in the Music Editor.
     Call without arguments to stop the music."""
+    ...
+
+
+def paint(x: int, y: int, color: int, bordercolor: int = -1) -> None:
+    """This function fills a contiguous area with a new color.
+    If bordercolor is given, the fill extends to that color boundary."""
     ...
 
 
@@ -269,7 +314,7 @@ def print(
     fixed: bool = False,
     scale: int = 1,
     alt: bool = False,
-) -> None:
+) -> int:
     """This will simply print text to the screen using the font defined in config.
     When set to true, the fixed width option ensures that each character will be printed in a `box` of the same size, so the character `i` will occupy the same width as the character `w` for example.
     When fixed width is false, there will be a single space between each character.
@@ -290,6 +335,34 @@ def rect(x: int, y: int, w: int, h: int, color: int) -> None:
 def rectb(x: int, y: int, w: int, h: int, color: int) -> None:
     """This function draws a one pixel thick rectangle border at the position requested.
     If you need to fill the rectangle with a color, see `rect()` instead."""
+    ...
+
+
+def rrect(
+    x: int,
+    y: int,
+    w: int,
+    h: int,
+    color: int,
+    radius: int = -1,
+    exponent: float = 2,
+) -> None:
+    """This function draws a filled rounded rectangle (superellipse capsule).
+    radius -1 uses half the shorter side; 0 draws a plain rect(); exponent 2 is a circle."""
+    ...
+
+
+def rrectb(
+    x: int,
+    y: int,
+    w: int,
+    h: int,
+    color: int,
+    radius: int = -1,
+    exponent: float = 2,
+) -> None:
+    """This function draws a one pixel thick rounded rectangle border.
+    radius -1 uses half the shorter side; 0 draws a plain rectb(); exponent 2 is a circle."""
     ...
 
 
@@ -390,7 +463,7 @@ def ttri(
     ...
 
 
-def time() -> int:
+def time() -> float:
     """This function returns the number of milliseconds elapsed since the cartridge began execution.
     Useful for keeping track of time, animating items and triggering events."""
     ...
@@ -428,5 +501,46 @@ def tstamp() -> int:
 
 def vbank(bank: int | None = None) -> int:
     """VRAM contains 2x16K memory chips, use vbank(0) or vbank(1) to switch between them."""
+    ...
+
+
+def vqt(bin: int) -> float:
+    """Peak-normalized VQT magnitude for one of 120 bins (0..119).
+    Bin frequency is 19.445 * 2^(bin/12) Hz; bin 0 is D#0/Eb0. Requires TIC-80 started with --fft."""
+    ...
+
+
+def vqts(bin: int) -> float:
+    """Smoothed peak-normalized VQT magnitude. Requires TIC-80 started with --fft."""
+    ...
+
+
+def vqtr(bin: int) -> float:
+    """Raw (non-normalized) VQT magnitude. Requires TIC-80 started with --fft."""
+    ...
+
+
+def vqtrs(bin: int) -> float:
+    """Raw smoothed VQT magnitude. Requires TIC-80 started with --fft."""
+    ...
+
+
+def vqtw(bin: int) -> float:
+    """Peak-normalized whitened VQT magnitude; whitening evens out the spectral envelope. Requires TIC-80 started with --fft."""
+    ...
+
+
+def vqtsw(bin: int) -> float:
+    """Smoothed peak-normalized whitened VQT magnitude. Requires TIC-80 started with --fft."""
+    ...
+
+
+def vqtrw(bin: int) -> float:
+    """Raw whitened VQT magnitude, without peak auto-gain. Requires TIC-80 started with --fft."""
+    ...
+
+
+def vqtrsw(bin: int) -> float:
+    """Raw smoothed whitened VQT magnitude. Requires TIC-80 started with --fft."""
     ...
 ```

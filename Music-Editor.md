@@ -1,11 +1,13 @@
-The Music Editor has two separate views that can be toggled using the top buttons in the top right: Piano Mode and Tracker Mode. Both views can be used to create music: there are no functional differences between the two, just the visual representation differs.
+The Music Editor has two separate views: **Piano** and **Tracker**. Both views can be used to create music: there are no functional differences between the two, just the visual representation differs. The MUSIC menu in the [menu bar](Menu-Bar) switches between them and remembers the last choice.
 
 * TIC-80 can store up to 8 **tracks** (0 to 7) that act like separate pieces of music.  
 * A track is composed from 1 to 16 **frames**, each of which can hold 1 to 4 **patterns** on the four sound **channels**.
 * The **tempo** and **spd** parameters define together how fast the music will play back, with `tempo = 120` and `spd = 3` resulting in 120 beats per minute. See [this](#Calculating-the-BPM) for a more thorough explanation.
 * The number of **rows** determines how many notes can be played on every pattern of a given track, to a maximum of 64.
 
-Tracks created in the Music Editor can be played using the [music](music) command.
+The MUSIC menu also holds FOLLOW (`CTRL+F`), LOOP, SUSTAIN, PLAY FROM NOW (`SHIFT+ENTER`), PLAY FRAME (`ENTER`), PLAY TRACK (`SPACE`), RESET TRACK (`SHIFT+SPACE`) and STOP (`SPACE`).
+
+Tracks created in the Music Editor can be played using the [music](music) function.
 
 ## Piano Mode
 ![Music Editor Screen Capture - Piano Mode](https://i.imgur.com/LvHS62i.png)

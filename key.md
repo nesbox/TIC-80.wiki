@@ -2,7 +2,7 @@
 - `key() -> is_any_pressed`
 
 ## Parameters
-* **code** : the key code to check (1..65), see the table below or type `help keys` in console.
+* **code** : the key code to check (1..94), see the table below or type `help keys` in console.
 
 ## Returns
 * **pressed** : a Boolean value which indicates whether or not the specified key is **currently** pressed. 

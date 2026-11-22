@@ -6,7 +6,7 @@ This page is intended to provide many ideas for possible contributions to the TI
 ## Content Curation
 This part is accessible to everyone, requires no investment and is already very useful since it is most often lacking.
 
-📖 🕑 Test and like carts on the [official website](tic80.com) to showcase the ones that will appeal most to the community. A cart needs two likes to appear on the home page.
+📖 🕑 Test and like carts on the [official website](https://tic80.com) to showcase the ones that will appeal most to the community. A cart needs two likes to appear on the home page.
 
 📖 🕑 When you encounter a problem and you notice there already is an open issue about it, always like the issue!
 
@@ -32,7 +32,7 @@ Review or improve our [wiki](https://github.com/nesbox/TIC-80/wiki).
 
 Here are suggestions on how to find what to improve:
 - Check that the additions of the [latest release](https://github.com/nesbox/TIC-80/releases) have been implemented to the wiki.
-- Improve the [Beginner's Tips](https://github.com/nesbox/TIC-80/wiki/Beginners'-Tips) page, especially if you are new to TIC-80.
+- Improve the [Beginner's Tips](Tips-for-newcomers) page, especially if you are new to TIC-80.
 - 📖 When you struggle understanding something on the wiki, others will struggle too: Open an [issue](https://github.com/nesbox/TIC-80/issues) to ask for clarifications/improvement of the wiki page, explain what is not clear to you.
 - Take a look at questions from the community on [discord](https://discord.gg/HwZDw7n4dN), [telegram](https://t.me/tic80) or elsewhere and improve the wiki to have them answered.
 - Improve the [Music Editor](https://github.com/nesbox/TIC-80/wiki/Music-editor) documentation to answer [these questions](https://github.com/nesbox/TIC-80/issues/2153).

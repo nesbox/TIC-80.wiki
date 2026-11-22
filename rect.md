@@ -4,7 +4,7 @@
 * **x, y** : [coordinates](coordinate) of the top left corner of the rectangle
 * **width** : the width the rectangle in pixels
 * **height** : the height of the rectangle in pixels
-* **color** : the index of the color in the [palette](palette) that will be used to fill the rectangle
+* **color** : the index of the color in the [palette](palette) that will be used to fill the rectangle; it may also carry a [fill pattern](fill-patterns)
 
 ## Description
 
@@ -13,6 +13,7 @@ This function draws a filled rectangle at the specified position.
 See also:
 
 - [rectb](rectb) - draw only the border of the rectangle
+- [rect (en español)](rect-(traducido-al-espa%C3%B1ol))
 
 ## Example
 

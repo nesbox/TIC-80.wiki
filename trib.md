@@ -7,7 +7,7 @@ _This was added to the API in version 0.90._
 * **x1, y1** : the [coordinates](coordinate) of the first vertex
 * **x2, y2** : the coordinates of the second vertex
 * **x3, y3** : the coordinates of the third vertex
-* **color**: the index of the desired color in the current [palette](palette)
+* **color**: the index of the desired color in the current [palette](palette); it may also carry a [fill pattern](fill-patterns)
 
 ## Description
 

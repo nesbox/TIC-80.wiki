@@ -8,7 +8,7 @@ The SFX editor is divided into the following sections: SFX Library, Wave Library
 
 In the three Editor sections, the playhead speed is controlled by the SPD value in the Library. All editor sections support looping, with the left loop control defining the start point, and the second defining the loop length. All editors support independent loop points from each other.
 
-Each SFX can be cut, copied, and pasted using the buttons at the top of the editor window or with the normal copy and paste keyboard shortcuts.
+Each SFX can be cut, copied, and pasted from the [menu bar](Menu-Bar)'s EDIT menu or with the normal keyboard shortcuts. The editor's own buttons cut, copy and paste waves inside the Wave Library.
 
 ## SFX Library
 

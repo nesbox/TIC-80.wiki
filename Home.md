@@ -14,11 +14,11 @@ To make a retro styled game, the whole process of creation takes place under som
 | Resolution | 240x136 pixel [display](display#coordinate-system) |
 | Color | 16 color [palette](palette) (chosen from 24-bit colorspace) |
 | Input | 4 gamepads with 8 buttons / mouse / keyboard |
-| Sprites | 256 foreground sprites and 256 background tiles (8x8 pixel) |
+| Sprites | 256 foreground sprites and 256 background tiles (8x8 pixel, 4bpp; more at lower [BPP](Bits-Per-Pixel)) |
 | Map | 240x136 tiles (ie, 1920x1088 pixels) |
 | Sound | 4 channels (with editable waveform envelopes) |
-| Code | 512KB of source or 256KB [compiled](wasm) `BINARY` size |
-| Memory | Up to 272kb of [RAM](ram) (including 32KB of [VRAM](ram)) |
+| Code | 64KB of source per bank (512KB with the 8 banks of the [PRO version](pro-version)) or 256KB compiled `BINARY` |
+| Memory | 96KB of addressable RAM (80KB + 16KB of [VRAM](ram)); a second 16KB VRAM bank is available through [vbank](vbank) |
 | Bankswitching |  Up to 8 [banks](Bankswitching) in cart ([PRO version](pro-version) only) |
 
 
@@ -48,6 +48,8 @@ The Console provides a command line interface to many common commands such as ch
 
 [Learn more about the Console](Console).
 
+The studio's own actions are in the [menu bar](Menu-Bar) at the top of every editor.
+
 
 
 ## Code Editor
@@ -56,17 +58,21 @@ The Console provides a command line interface to many common commands such as ch
 
 TIC-80 includes a powerful built-in code editor to assist with game development. It's entirely possible to design, code, and maintain a game without ever leaving the TIC-80 environment.
 
-TIC-80 Supports [multiple scripting languages](https://github.com/nesbox/TIC-80/wiki/supported-languages), including:
+TIC-80 supports [multiple scripting languages](https://github.com/nesbox/TIC-80/wiki/supported-languages), including:
   * [Lua](https://www.lua.org)
   * [MoonScript](https://moonscript.org)
+  * [YueScript](https://yuescript.org)
   * [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-  * [Wren](http://wren.io/)
   * [Fennel](https://fennel-lang.org)
+  * [Scheme](https://www.scheme.org/)
   * [Squirrel](http://www.squirrel-lang.org)
   * [Ruby](https://www.ruby-lang.org/en/)
+  * [Wren](http://wren.io/)
   * [Janet](https://janet-lang.org/)
-  * [Scheme](https://www.scheme.org/)
   * [Python](https://www.python.org/)
+  * [MiniScript](https://miniscript.org/)
+  * [Gravity](https://marcobambini.github.io/gravity/#/README)
+  * [Forth](https://forth-standard.org/)
 
 It's also easy to use an [external editor](external-editor) such as VS Code, Atom, etc. if that is your preference.
 
@@ -115,22 +121,25 @@ The built-in editor makes it easy to compose and edit a soundtrack for your game
 
 ## Supported Platforms
 
-TIC is developed in pure C, with SDL and Lua libraries. It works on all popular platforms, including:
+TIC-80 is written in C and C++. The default desktop and web system layer is [sokol](https://github.com/floooh/sokol); the Nintendo Switch and FreeBSD use SDL2, the 3DS and bare-metal Raspberry Pi have their own native layers, and Android ships both SDL and sokol builds. Scripting runtimes are optional at build time, so a build can be as small as a Lua-only player.
 
-- HTML5
-- Windows
-- Windows 10 UWP
-- Linux 32/64bit
+Native builds are available for:
+
+- HTML5 (WebGL and WebGPU players)
+- Windows (x64)
+- Linux (x64 and arm64; both draw through GLES)
+- macOS (Apple Silicon and Intel; an optional native Metal backend is also available)
 - Android
-- Mac OS
-- Raspberry Pi
-- Pocket CHIP
-- iOS (courtesy of CliffsDover and Bruno Philipe)
-- libretro (see more details on the [[Handheld Support]] page)
+- FreeBSD
+- Raspberry Pi (bare metal)
+- Nintendo 3DS
+- Nintendo Switch
+- Tanmatsu / Konsool badges (ESP32-P4)
+- libretro handhelds (see the [Handheld Support](Handheld-Support) page)
 
 Native versions of TIC support [command line arguments](command-line-arguments) when called from the command line or other programs (such as an [external editor](external-editor)).
 
-You can find the iOS/tvOS versions here:
+There is no iOS or tvOS build in the releases: the native Apple backend is macOS only, and the community forks below were built from much older versions.
 
 - 0.60.3: https://github.com/brunophilipe/TIC-80
 - 0.45.0: https://github.com/CliffsDover/TIC-80
@@ -140,7 +149,7 @@ You can find the iOS/tvOS versions here:
 You can download compiled versions for the major operating systems directly from our [releases page](https://github.com/nesbox/TIC-80/releases).
 
 ## Nightly Builds
-These can be downloaded from our [nightly builds](https://nightly.link/nesbox/TIC-80/workflows/build/main) page or the [Github Actions](https://github.com/nesbox/TIC-80/actions?query=branch%3Amaster) page.
+These can be downloaded from our [nightly builds](https://nightly.link/nesbox/TIC-80/workflows/build/main) page or the [Github Actions](https://github.com/nesbox/TIC-80/actions?query=branch%3Amain) page.
 
 
 ## Pro Version
@@ -161,6 +170,5 @@ There is a fork of TIC-80 made for byte jams and byte battle sessions where you 
 
 ## Translators
 
-* French translation (WIP)         : [GitHub @Red-Rapious](https://github.com/Red-Rapious/TIC-80/blob/master/README.md)
 * Chinese translation              : [GitHub @Ark2000](https://github.com/Ark2000/TIC-80/blob/master/README.md)
 * Brazilian Portuguese translation : [GitHub @h3nr1ke](https://github.com/h3nr1ke/TIC-80/blob/master/README.md)

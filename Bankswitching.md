@@ -20,9 +20,9 @@ To switch banks in code, see [sync](sync).
 ## Switching banks in the editors
 This is a feature of the [PRO version](PRO-Version).  
 
-You can edit contents of different banks by pressing the "Switch bank" button on the top bar of the TIC-80 pro editor and then choosing bank 0-7.
+You can edit contents of different banks from the [menu bar](Menu-Bar)'s **BANK** menu and then choosing bank 0-7.
 
-On the right side of bank numbers, there's a **pin button**. When the pin button is pressed (red), switching the bank will set all the editors (sprites, map, etc) to the chosen bank. When it's not pressed (gray), only the bank of the currently viewed editor will change. This will allow for e.g. editing multiple map banks with the tiles of just one sprite sheet bank.
+**CHAIN** in the same menu is the old pin: when it is on, switching the bank sets all the editors (sprites, map, etc) to the chosen bank; when it is off, only the bank of the currently viewed editor changes. This allows for e.g. editing multiple map banks with the tiles of just one sprite sheet bank.
 
 ![pin button usage in the editor](https://user-images.githubusercontent.com/1101448/34250447-ebe1b32a-e64d-11e7-8e66-436e84ae433f.gif)
 

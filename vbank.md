@@ -1,10 +1,17 @@
+`vbank(bank) -> previous bank`
+`vbank() -> current bank`
+
 `vbank(0)` Switch to bank 0 of VRAM
 
 `vbank(1)` Switch to bank 1 of VRAM ("overlay" VRAM)
 
 ## Parameters
 
-* **id** : the VRAM bank ID to switch to (0 or 1)
+* **bank** : the VRAM bank ID to switch to (0 or 1)
+
+## Returns
+
+* **previous bank** : the bank that was active before the switch; without an argument, the current bank
 
 ## Description
 
