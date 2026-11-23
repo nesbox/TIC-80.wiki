@@ -89,6 +89,7 @@ These tutorials are designed to teach programming with TIC-80 and therefore do n
 | Tutorial | Natural<br />Language | Programming<br />Language | Author | Screenshot |
 |:---:|:---:|:---:|:---:|:---:|
 | [Programmation en TIC80](https://www.youtube.com/watch?v=71xdbiTM7wk&list=PLUvvCAfoufvBxWwF_qXvqlDCntd6pvVk5)<br />Vidéo | Français | **Lua** | [@eric-studio40a](https://www.youtube.com/@eric-studio40a/about) | <img src="https://github.com/nesbox/TIC-80/assets/26139286/a1fa4178-a332-4fad-a8ae-16ea158e1ecd" width="240"> |
+| [Финиш в один кадр: как засчитать ничью в гонке на TIC-80](https://github.com/nesbox/TIC-80/wiki/%D0%A4%D0%B8%D0%BD%D0%B8%D1%88-%D0%B2-%D0%BE%D0%B4%D0%B8%D0%BD-%D0%BA%D0%B0%D0%B4%D1%80:-%D0%BA%D0%B0%D0%BA-%D0%B7%D0%B0%D1%81%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C-%D0%BD%D0%B8%D1%87%D1%8C%D1%8E-%D0%B2-%D0%B3%D0%BE%D0%BD%D0%BA%D0%B5-%D0%BD%D0%B0-TIC%E2%80%9080) | Русский | **Lua** | Редакция ARTCORE | |
 
 ## Good tutorials non-specific to TIC-80
 | Tutorial | Comment | Author | Screenshot |
