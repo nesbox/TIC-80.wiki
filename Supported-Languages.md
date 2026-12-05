@@ -56,7 +56,7 @@ Type `help new` to print arguments for each language.
 for some on-screen guidance.
 
 ## Python Integration
-Python integration is based on [pocketpy](https://github.com/blueloveTH/pocketpy), the list of available modules can be found in the [documentation](https://pocketpy.dev/).
+Python integration is based on [pocketpy](https://github.com/blueloveTH/pocketpy), the list of available modules can be found in the [documentation](https://pocketpy.github.io/modules/).
 
 You can use this stub file or [this more detailed one](https://github.com/nesbox/TIC-80/wiki/Stub-file) for vscode's intellisense.
 ```python
