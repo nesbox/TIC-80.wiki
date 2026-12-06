@@ -82,7 +82,7 @@ function addLight()
 end
 
 function BDR(scnline)
- if scnline % 8 == 0 then
+ if (4+scnline) % 8 == 0 then
   addLight()
  end
 end

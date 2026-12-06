@@ -90,7 +90,7 @@ the first step is to write a function for checking the map cell ahead of the pla
     U={x= 0,y=-1}, --up
     D={x= 0,y=+1}, --down
     L={x=-1,y= 0}, --left
-    R={x=+1,y= 0}} --right
+    R={x=+1,y= 0} --right
 
 ```
 now we can write our function. We'll feed it the player's direction and it will check the cell ahead for obstacles.
