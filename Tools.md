@@ -35,3 +35,9 @@ While the TIC-80 map editor is very functional, it can be nice to use external t
 * [TiledMapEditor-TIC-80](https://github.com/AlRado/TiledMapEditor-TIC-80): Converts between `.tmx` files to TIC-80 `.map` files
 * [Tic-Tiled Map Converter](https://github.com/Skaruts/tic-tiled-map-converter): A python script for converting maps between Tiled and TIC-80. 
 * [tic2tiled](https://github.com/pixelbath/tic2tiled): An extension for Tiled to export `.ticmap` files, and a(nother) Python script for converting from TIC-80 to Tiled.
+
+## Frontends & Runners
+
+Alternative frontends and launchers for running TIC-80 cartridges outside the default app.
+
+* [tic80-tui](https://github.com/await-ovo/tic80-tui): Terminal frontend and arcade browser powered by the TIC-80 libretro core, with native pixel graphics and built-in audio.
