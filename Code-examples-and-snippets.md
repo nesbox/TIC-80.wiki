@@ -43,6 +43,7 @@
 - [Mute one channel of a music track](#mute-one-channel-of-a-music-track)
 - [Set stereo volume for a channel](#set-stereo-volume-for-a-channel)
 - [Set sound register volume for a channel](#set-sound-register-volume-for-a-channel)
+- [Pause and resume the music](#pause-and-resume-the-music)
 
 ## Input
 
@@ -1191,6 +1192,31 @@ You can also update the volume of channel in the sound register, which happens i
         new-volume (math/round (* volume volume-percent))]
     (tic80/poke4 mem-location new-volume)))
 ```
+## Pause and resume the music
+
+The music engine keeps the playing position in RAM: `0x13FFD` is the frame, `0x13FFE` the row, and `0x13FFF` holds the flags (the loop bit is bit 0, the status bits 1-2, sustain bit 3). Poking the row address does not move the song — the row is derived from the engine's ticks — but you can save the frame and the row, stop the music with `music()`, and restart it at the same place with `music(track, frame, row, loop)`.
+
+```lua
+-- title:  Pause and resume the music
+-- script: lua
+
+local track = 0
+local pausedFrame, pausedRow, pausedLoop
+
+function pauseMusic()
+    pausedFrame = peek(0x13FFD)
+    pausedRow = peek(0x13FFE)
+    pausedLoop = (peek(0x13FFF) & 1) ~= 0
+    music() -- stop
+end
+
+function resumeMusic()
+    music(track, pausedFrame, pausedRow, pausedLoop)
+end
+```
+
+`music()` with no arguments stops the music (its default track is -1). The song resumes from the start of the saved row rather than mid-row, which is not noticeable for an ordinary pause.
+
 ## Sample RGB Color RAM Address
 Go to page here [RGB Address Page](https://github.com/nesbox/TIC-80/wiki/Sample-RGB-Color-RAM-Address)
 
